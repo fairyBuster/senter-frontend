@@ -1,0 +1,7 @@
+check-flows: 76 halaman, 9 overlay (+popup-login)
+masalah target/aksi: 0
+elemen belum terpetakan: 0
+peringatan: 0
+
+Belum terpetakan (link/button/clickable):
+  (tidak ada)

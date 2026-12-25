@@ -1,0 +1,7076 @@
+{
+ "pages": {
+  "absen-harian": {
+   "dir": "Absen harian-SNTR",
+   "slug": "absen-harian",
+   "group": "beranda",
+   "path": "/absen-harian",
+   "comp": "AbsenHarianPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "history-link",
+     "text": "Riwayat",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "absen-btn",
+     "type": "",
+     "id": "",
+     "text": "Absen Sekarang"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "nav-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "nav-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "absen-btn-overlay",
+     "id": "",
+     "text": "class=\"absen-btn-overlay\""
+    }
+   ]
+  },
+  "authenticator": {
+   "dir": "Authenticator-SNTR",
+   "slug": "authenticator",
+   "group": "auth",
+   "path": "/profil/authenticator",
+   "comp": "AuthenticatorPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "copy-btn",
+     "type": "",
+     "id": "",
+     "text": "Salin"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "primary-btn",
+     "type": "",
+     "id": "",
+     "text": "Hubungkan"
+    }
+   ]
+  },
+  "bahasa": {
+   "dir": "Bahasa-SNTR",
+   "slug": "bahasa",
+   "group": "profil",
+   "path": "/profil/bahasa",
+   "comp": "BahasaPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "save-btn",
+     "type": "",
+     "id": "",
+     "text": "Simpan"
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "radio-btn selected",
+     "id": "",
+     "text": "class=\"radio-btn selected\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "radio-btn",
+     "id": "",
+     "text": "class=\"radio-btn\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "radio-btn",
+     "id": "",
+     "text": "class=\"radio-btn\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "radio-btn",
+     "id": "",
+     "text": "class=\"radio-btn\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "radio-btn",
+     "id": "",
+     "text": "class=\"radio-btn\""
+    }
+   ]
+  },
+  "beranda": {
+   "dir": "Beranda-SNTR",
+   "slug": "beranda",
+   "group": "beranda",
+   "path": "/beranda",
+   "comp": "BerandaPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "history-link",
+     "text": "Lihat riwayat transaksi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item active",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Instrumen",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Milik saya",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Review",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Profil",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "hide-balance-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Isi ulang"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-secondary",
+     "type": "",
+     "id": "",
+     "text": "Tarik saldo"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-dark-gradient",
+     "type": "",
+     "id": "",
+     "text": "Lihat persediaan komoditas"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-light-small",
+     "type": "",
+     "id": "",
+     "text": "Baca"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-light-small",
+     "type": "",
+     "id": "",
+     "text": "Mulai"
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "action-btn",
+     "id": "",
+     "text": "class=\"action-btn\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "action-btn",
+     "id": "",
+     "text": "class=\"action-btn\""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "search-input",
+     "placeholder": "Emas sedang ramai dipelajari",
+     "id": ""
+    }
+   ]
+  },
+  "berita": {
+   "dir": "Berita di landing page-SNTR",
+   "slug": "berita",
+   "group": "landing",
+   "path": "/berita",
+   "comp": "BeritaPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "crumb",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "newsletter-btn",
+     "type": "",
+     "id": "",
+     "text": "Langganan"
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "email",
+     "cls": "newsletter-input",
+     "placeholder": "Alamat email kamu",
+     "id": ""
+    }
+   ]
+  },
+  "daftar-webinar": {
+   "dir": "Daftar webinar-SNTR",
+   "slug": "daftar-webinar",
+   "group": "webinar",
+   "path": "/webinar/daftar",
+   "comp": "DaftarWebinarPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "breadcrumb-link",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "submit-btn",
+     "type": "button",
+     "id": "",
+     "text": "Daftar Sekarang"
+    },
+    {
+     "kind": "icon",
+     "tag": "img",
+     "cls": "dropdown-icon",
+     "id": "",
+     "text": "dropdown"
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "form-input",
+     "placeholder": "Nama kamu",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "email",
+     "cls": "form-input",
+     "placeholder": "Masukkan email aktif",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "tel",
+     "cls": "form-input",
+     "placeholder": "812 3456 7890",
+     "id": ""
+    }
+   ]
+  },
+  "daftar": {
+   "dir": "Daftar-SNTR",
+   "slug": "daftar",
+   "group": "auth",
+   "path": "/daftar",
+   "comp": "DaftarPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat Penggunaan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Masuk",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Daftar Sekarang"
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "checkbox-group",
+     "id": "",
+     "text": "class=\"checkbox-group\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "checkbox-item",
+     "id": "",
+     "text": "class=\"checkbox-item\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "checkbox-item",
+     "id": "",
+     "text": "class=\"checkbox-item\""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "",
+     "placeholder": "Masukkan nomor ponsel",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "",
+     "placeholder": "Masukkan kode",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "",
+     "placeholder": "Nama depan",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "",
+     "placeholder": "Nama belakang",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "",
+     "placeholder": "Buat username",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "email",
+     "cls": "",
+     "placeholder": "nama@email.com",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "password",
+     "cls": "",
+     "placeholder": "Minimal 8 karakter",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "",
+     "placeholder": "",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "checkbox",
+     "cls": "",
+     "placeholder": "",
+     "id": "agree1"
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "checkbox",
+     "cls": "",
+     "placeholder": "",
+     "id": "agree2"
+    }
+   ]
+  },
+  "data-pribadi": {
+   "dir": "Data pribadi-SNTR",
+   "slug": "data-pribadi",
+   "group": "profil",
+   "path": "/profil/data-pribadi",
+   "comp": "DataPribadiPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-delete",
+     "type": "",
+     "id": "",
+     "text": "Hapus"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Simpan Perubahan"
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "toggle-group",
+     "id": "",
+     "text": "class=\"toggle-group\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "toggle-option active",
+     "id": "",
+     "text": "class=\"toggle-option active\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "toggle-option",
+     "id": "",
+     "text": "class=\"toggle-option\""
+    }
+   ]
+  },
+  "detail-berita-beranda": {
+   "dir": "Detail berita di beranda-SNTR",
+   "slug": "detail-berita-beranda",
+   "group": "beranda",
+   "path": "/beranda/berita",
+   "comp": "DetailBeritaBerandaPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "more-articles-link",
+     "text": "Artikel lain →",
+     "href": "#"
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "back-button",
+     "id": "",
+     "text": "class=\"back-button\""
+    }
+   ]
+  },
+  "detail-berita": {
+   "dir": "Detail berita di landing page-SNTR",
+   "slug": "detail-berita",
+   "group": "landing",
+   "path": "/berita/detail",
+   "comp": "DetailBeritaPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    }
+   ]
+  },
+  "karir-frontend": {
+   "dir": "Detail karir frontend-SNTR",
+   "slug": "karir-frontend",
+   "group": "karir",
+   "path": "/karir/frontend-engineer",
+   "comp": "KarirFrontendPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-400 text-sm",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-400 text-sm",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "job-card",
+     "text": "Penulis Materi Edukasi Konten · Remote · Kontrak",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "job-card",
+     "text": "Community Specialist Komunitas · Jakarta · Penuh waktu",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-slate-500 text-sm",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Lamar Sekarang"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-icon",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-icon",
+     "type": "",
+     "id": "",
+     "text": ""
+    }
+   ]
+  },
+  "karir-penulis": {
+   "dir": "Detail karir penulis-SNTR",
+   "slug": "karir-penulis",
+   "group": "karir",
+   "path": "/karir/penulis",
+   "comp": "KarirPenulisPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "breadcrumb-link",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "breadcrumb-link",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "btn-primary",
+     "text": "Lamar Sekarang",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "job-card",
+     "text": "Community Specialist Komunitas · Jakarta · Penuh waktu",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "job-card",
+     "text": "UI/UX Designer Desain · Jakarta · Hybrid · Penuh waktu",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-small-dark",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-small-dark",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-small-dark",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-small-dark",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-icon",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-icon",
+     "type": "",
+     "id": "",
+     "text": ""
+    }
+   ]
+  },
+  "karir-specialist": {
+   "dir": "Detail karir specialist-SNTr",
+   "slug": "karir-specialist",
+   "group": "karir",
+   "path": "/karir/specialist",
+   "comp": "KarirSpecialistPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "job-card",
+     "text": "UI/UX Designer Desain · Jakarta · Hybrid · Penuh waktu",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "job-card",
+     "text": "Frontend Engineer Teknologi · Jakarta · Hybrid · Penuh waktu",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Lamar Sekarang"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-icon",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-icon",
+     "type": "",
+     "id": "",
+     "text": ""
+    }
+   ]
+  },
+  "karir-ui-ux": {
+   "dir": "Detail karir UI-UX-SNTR",
+   "slug": "karir-ui-ux",
+   "group": "karir",
+   "path": "/karir/ui-ux",
+   "comp": "KarirUiUxPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "job-card",
+     "text": "Frontend Engineer Teknologi · Jakarta · Hybrid · Penuh waktu \">",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "job-card",
+     "text": "Penulis Materi Edukasi Konten · Remote · Kontrak \">",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Lamar Sekarang"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-icon",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-icon",
+     "type": "",
+     "id": "",
+     "text": ""
+    }
+   ]
+  },
+  "detail-komoditi": {
+   "dir": "Detail komoditi-SNTR",
+   "slug": "detail-komoditi",
+   "group": "komoditas",
+   "path": "/komoditi/detail",
+   "comp": "DetailKomoditiPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "icon-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "icon-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "time-btn",
+     "type": "",
+     "id": "",
+     "text": "1J"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "time-btn active",
+     "type": "",
+     "id": "",
+     "text": "1H"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "time-btn",
+     "type": "",
+     "id": "",
+     "text": "1M"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "time-btn",
+     "type": "",
+     "id": "",
+     "text": "1B"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "time-btn",
+     "type": "",
+     "id": "",
+     "text": "1T"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "time-btn",
+     "type": "",
+     "id": "",
+     "text": "Semua"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "primary-btn",
+     "type": "",
+     "id": "",
+     "text": "Mulai Transaksi"
+    }
+   ]
+  },
+  "detail-teman-lengkap": {
+   "dir": "Detail teman lengkap-SNTR",
+   "slug": "detail-teman-lengkap",
+   "group": "undangan",
+   "path": "/detail-teman/lengkap",
+   "comp": "DetailTemanLengkapPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "icon-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "icon-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    }
+   ]
+  },
+  "detail-teman": {
+   "dir": "Detail teman-SNTR",
+   "slug": "detail-teman",
+   "group": "undangan",
+   "path": "/detail-teman",
+   "comp": "DetailTemanPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "icon-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "icon-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "copy-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "invite-btn",
+     "type": "",
+     "id": "",
+     "text": "Undang Teman"
+    }
+   ]
+  },
+  "disclaimer": {
+   "dir": "Disclaimer-SNTR",
+   "slug": "disclaimer",
+   "group": "legal",
+   "path": "/disclaimer",
+   "comp": "DisclaimerPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "breadcrumb-link text-light",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-link text-body",
+     "text": "Bukan pialang atau penasihat investasi",
+     "href": "#article-1"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-link text-body",
+     "text": "Konten untuk edukasi",
+     "href": "#article-2"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-link text-body",
+     "text": "Akun demo",
+     "href": "#article-3"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-link text-body",
+     "text": "Risiko perdagangan",
+     "href": "#article-4"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-link text-body",
+     "text": "Harga dan data",
+     "href": "#article-5"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "footer-link text-gray",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "bottom-link text-footer-link",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "bottom-link text-footer-link",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "bottom-link text-footer-link",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "bottom-link text-footer-link",
+     "text": "Peta Situs",
+     "href": "#"
+    }
+   ]
+  },
+  "faq": {
+   "dir": "FAQ-SNTR",
+   "slug": "faq",
+   "group": "bantuan",
+   "path": "/faq",
+   "comp": "FaqPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#section-faq"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    }
+   ]
+  },
+  "hubungi-kami": {
+   "dir": "Hubungi kami-SNTR",
+   "slug": "hubungi-kami",
+   "group": "bantuan",
+   "path": "/hubungi-kami",
+   "comp": "HubungiKamiPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "breadcrumb-link",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Hubungi Kami",
+     "href": "#section-hero"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-item",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "submit-btn",
+     "type": "submit",
+     "id": "",
+     "text": "Kirim Pesan"
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "form-input",
+     "placeholder": "Nama kamu",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "email",
+     "cls": "form-input",
+     "placeholder": "Masukkan email aktif",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "select",
+     "type": "",
+     "cls": "form-input form-select",
+     "placeholder": "",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "textarea",
+     "type": "",
+     "cls": "form-textarea",
+     "placeholder": "Tulis pesanmu di sini",
+     "id": ""
+    }
+   ]
+  },
+  "isi-ulang-1": {
+   "dir": "Icon isi ulang 1-SNTR",
+   "slug": "isi-ulang-1",
+   "group": "isi-ulang",
+   "path": "/isi-ulang",
+   "comp": "IsiUlang1Page",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Lanjut"
+    }
+   ]
+  },
+  "isi-ulang-2": {
+   "dir": "Icon isi ulang 2-SNTR",
+   "slug": "isi-ulang-2",
+   "group": "isi-ulang",
+   "path": "/isi-ulang/metode",
+   "comp": "IsiUlang2Page",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "deposit-change",
+     "text": "Ubah",
+     "href": "#section-deposit"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "primary-btn",
+     "type": "",
+     "id": "",
+     "text": "Lanjut ke Pembayaran"
+    }
+   ]
+  },
+  "isi-ulang-3": {
+   "dir": "Icon isi ulang 3-SNTR",
+   "slug": "isi-ulang-3",
+   "group": "isi-ulang",
+   "path": "/isi-ulang/qr",
+   "comp": "IsiUlang3Page",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "action-btn",
+     "type": "",
+     "id": "",
+     "text": "Simpan QR"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "action-btn",
+     "type": "",
+     "id": "",
+     "text": "Bagikan"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Saya Sudah Bayar"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-secondary",
+     "type": "",
+     "id": "",
+     "text": "Ganti Metode"
+    }
+   ]
+  },
+  "kontak-bantuan": {
+   "dir": "Icon jam di beranda-SNTR",
+   "slug": "kontak-bantuan",
+   "group": "bantuan",
+   "path": "/bantuan",
+   "comp": "KontakBantuanPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "list-item",
+     "text": "CS online Balasan rata-rata 2 menit",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "list-item",
+     "text": "CS Telegram @lorem_cs",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "list-item",
+     "text": "Telepon (021) 0000 0000",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "list-item",
+     "text": "Email cs@lorem.co.id",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "list-item",
+     "text": "Saluran Telegram Info, materi, dan jadwal webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "list-item",
+     "text": "Saluran WhatsApp Kabar terbaru langsung di WhatsApp",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "list-item",
+     "text": "Pusat bantuan Cari jawaban sendiri",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "list-item",
+     "text": "Laporkan masalah Kirim laporan error atau bug",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    }
+   ]
+  },
+  "notifikasi": {
+   "dir": "Icon lonceng di beranda-SNTR",
+   "slug": "notifikasi",
+   "group": "beranda",
+   "path": "/notifikasi",
+   "comp": "NotifikasiPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-button",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    }
+   ]
+  },
+  "chat-bantuan": {
+   "dir": "Icon tanda seru-SNTR",
+   "slug": "chat-bantuan",
+   "group": "bantuan",
+   "path": "/bantuan/chat",
+   "comp": "ChatBantuanPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "attach-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Attach file]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "send-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Send message]"
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "message-input",
+     "placeholder": "Tulis pesan…",
+     "id": ""
+    }
+   ]
+  },
+  "ikat-bank-1": {
+   "dir": "Ikat bank 1-SNTR",
+   "slug": "ikat-bank-1",
+   "group": "isi-ulang",
+   "path": "/ikat-bank",
+   "comp": "IkatBank1Page",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    }
+   ]
+  },
+  "ikat-bank-2": {
+   "dir": "Ikat bank 2-SNTR",
+   "slug": "ikat-bank-2",
+   "group": "isi-ulang",
+   "path": "/ikat-bank/form",
+   "comp": "IkatBank2Page",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "submit-btn",
+     "type": "",
+     "id": "",
+     "text": "Simpan Rekening"
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "form-input-wrapper dropdown",
+     "id": "",
+     "text": "class=\"form-input-wrapper dropdown\""
+    }
+   ]
+  },
+  "ikat-bank-3": {
+   "dir": "Ikat bank 3-SNTR",
+   "slug": "ikat-bank-3",
+   "group": "isi-ulang",
+   "path": "/ikat-bank/verifikasi",
+   "comp": "IkatBank3Page",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "icon-btn back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "view-more-btn",
+     "type": "",
+     "id": "",
+     "text": "Lihat bank lainnya"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "primary-action-btn",
+     "type": "",
+     "id": "",
+     "text": "Simpan Rekening"
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "dropdown-list",
+     "id": "",
+     "text": "class=\"dropdown-list\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "dropdown-item active",
+     "id": "",
+     "text": "class=\"dropdown-item active\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "dropdown-item",
+     "id": "",
+     "text": "class=\"dropdown-item\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "dropdown-item",
+     "id": "",
+     "text": "class=\"dropdown-item\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "dropdown-item",
+     "id": "",
+     "text": "class=\"dropdown-item\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "dropdown-item",
+     "id": "",
+     "text": "class=\"dropdown-item\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "dropdown-item",
+     "id": "",
+     "text": "class=\"dropdown-item\""
+    }
+   ]
+  },
+  "kamus-istilah": {
+   "dir": "Kamus istliah-SNTR",
+   "slug": "kamus-istilah",
+   "group": "bantuan",
+   "path": "/kamus-istilah",
+   "comp": "KamusIstilahPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "",
+     "placeholder": "Cari istilah",
+     "id": ""
+    }
+   ]
+  },
+  "kamus": {
+   "dir": "Kamus-SNTR",
+   "slug": "kamus",
+   "group": "bantuan",
+   "path": "/kamus",
+   "comp": "KamusPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    }
+   ]
+  },
+  "karir": {
+   "dir": "Karir-SNTR",
+   "slug": "karir",
+   "group": "karir",
+   "path": "/karir",
+   "comp": "KarirPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-gray",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "job-link",
+     "text": "Lihat detail \">",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "job-link",
+     "text": "Lihat detail \">",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "job-link",
+     "text": "Lihat detail \">",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "job-link",
+     "text": "Lihat detail \">",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "cta-button",
+     "text": "Kirim CV",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#section-hero"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    }
+   ]
+  },
+  "keamanan": {
+   "dir": "Keamanan-SNTR",
+   "slug": "keamanan",
+   "group": "profil",
+   "path": "/profil/keamanan",
+   "comp": "KeamananPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "primary-btn",
+     "type": "",
+     "id": "",
+     "text": "Simpan Kata Sandi"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "secondary-btn",
+     "type": "",
+     "id": "",
+     "text": "Hubungkan"
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "toggle-switch",
+     "id": "",
+     "text": "class=\"toggle-switch\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "toggle-knob",
+     "id": "",
+     "text": "class=\"toggle-knob\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "toggle-switch active",
+     "id": "",
+     "text": "class=\"toggle-switch active\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "toggle-knob",
+     "id": "",
+     "text": "class=\"toggle-knob\""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "password",
+     "cls": "",
+     "placeholder": "",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "password",
+     "cls": "",
+     "placeholder": "Masukkan kata sandi baru",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "password",
+     "cls": "",
+     "placeholder": "Ulangi kata sandi baru",
+     "id": ""
+    }
+   ]
+  },
+  "kebijakan-cookie": {
+   "dir": "Kebijakan cookie-SNTR",
+   "slug": "kebijakan-cookie",
+   "group": "legal",
+   "path": "/kebijakan-cookie",
+   "comp": "KebijakanCookiePage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-gray",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-blue",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-link",
+     "text": "Apa itu cookie?",
+     "href": "#section-1"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-link",
+     "text": "Jenis cookie yang kami gunakan",
+     "href": "#section-2"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-link",
+     "text": "Cookie pihak ketiga",
+     "href": "#section-3"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-link",
+     "text": "Mengatur cookie",
+     "href": "#section-4"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    }
+   ]
+  },
+  "kebijakan-konten": {
+   "dir": "Kebijakan konten-SNTR",
+   "slug": "kebijakan-konten",
+   "group": "legal",
+   "path": "/kebijakan-konten",
+   "comp": "KebijakanKontenPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-item",
+     "text": "1. Konten dari Lorem",
+     "href": "#article-1"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-item",
+     "text": "2. Konten dari pengguna",
+     "href": "#article-2"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-item",
+     "text": "3. Konten yang tidak diperbolehkan",
+     "href": "#article-3"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-item",
+     "text": "4. Hak cipta",
+     "href": "#article-4"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-item",
+     "text": "5. Pelaporan konten",
+     "href": "#article-5"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    }
+   ]
+  },
+  "kebijakan-privasi-profil": {
+   "dir": "Kebijakan privasi di profil-SNTR",
+   "slug": "kebijakan-privasi-profil",
+   "group": "profil",
+   "path": "/profil/kebijakan-privasi",
+   "comp": "KebijakanPrivasiProfilPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "back-btn",
+     "text": "",
+     "href": "#"
+    }
+   ]
+  },
+  "kebijakan-privasi": {
+   "dir": "Kebijakan privasi-SNTR",
+   "slug": "kebijakan-privasi",
+   "group": "legal",
+   "path": "/kebijakan-privasi",
+   "comp": "KebijakanPrivasiPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "home",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-item",
+     "text": "1. Data yang kami kumpulkan",
+     "href": "#content-1"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-item",
+     "text": "2. Cara kami menggunakan data",
+     "href": "#content-2"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-item",
+     "text": "3. Berbagi data dengan pihak lain",
+     "href": "#content-3"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-item",
+     "text": "4. Keamanan data",
+     "href": "#content-4"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-item",
+     "text": "5. Hak kamu",
+     "href": "#content-5"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "toc-item",
+     "text": "6. Perubahan kebijakan",
+     "href": "#content-6"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    }
+   ]
+  },
+  "kirim-cv": {
+   "dir": "Kirim CV-SNTR",
+   "slug": "kirim-cv",
+   "group": "karir",
+   "path": "/karir/kirim-cv",
+   "comp": "KirimCvPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "UI/UX Designer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "btn-ganti",
+     "text": "Ganti",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-submit",
+     "type": "button",
+     "id": "",
+     "text": "Kirim Lamaran"
+    },
+    {
+     "kind": "clickable",
+     "tag": "label",
+     "cls": "checkbox-container",
+     "id": "",
+     "text": "class=\"checkbox-container\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "custom-checkbox",
+     "id": "",
+     "text": "class=\"custom-checkbox\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "span",
+     "cls": "checkbox-text",
+     "id": "",
+     "text": "class=\"checkbox-text\""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "",
+     "placeholder": "Nama lengkap sesuai KTP",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "email",
+     "cls": "",
+     "placeholder": "Masukkan email aktif",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "tel",
+     "cls": "",
+     "placeholder": "812 3456 7890",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "",
+     "placeholder": "Pilih kota",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "textarea",
+     "type": "",
+     "cls": "",
+     "placeholder": "Ceritakan singkat tentang dirimu dan alasanmu melamar",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "",
+     "placeholder": "Pilih",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "",
+     "placeholder": "Rp",
+     "id": ""
+    }
+   ]
+  },
+  "komoditas-saya-1": {
+   "dir": "Komoditas saya 1-SNTR",
+   "slug": "komoditas-saya-1",
+   "group": "komoditas",
+   "path": "/komoditas-saya",
+   "comp": "KomoditasSaya1Page",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item active",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Instrumen",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Milik saya",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Review",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Profil",
+     "href": "#"
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "tab-item active",
+     "id": "",
+     "text": "class=\"tab-item active\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "tab-item",
+     "id": "",
+     "text": "class=\"tab-item\""
+    }
+   ]
+  },
+  "komoditas-saya-2": {
+   "dir": "Komoditas saya 2-SNTR",
+   "slug": "komoditas-saya-2",
+   "group": "komoditas",
+   "path": "/komoditas-saya/2",
+   "comp": "KomoditasSaya2Page",
+   "elements": [
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "nav-item active",
+     "id": "",
+     "text": "class=\"nav-item active\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "nav-item",
+     "id": "",
+     "text": "class=\"nav-item\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "nav-item",
+     "id": "",
+     "text": "class=\"nav-item\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "nav-item",
+     "id": "",
+     "text": "class=\"nav-item\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "nav-item",
+     "id": "",
+     "text": "class=\"nav-item\""
+    }
+   ]
+  },
+  "komoditi": {
+   "dir": "Komoditi-SNTR",
+   "slug": "komoditi",
+   "group": "komoditas",
+   "path": "/komoditi",
+   "comp": "KomoditiPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item active",
+     "text": "Beranda",
+     "href": "#section-header"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Instrumen",
+     "href": "#section-categories"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Milik saya",
+     "href": "#section-instruments"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Review",
+     "href": "#section-wallet"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Profil",
+     "href": "#section-header"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Isi ulang"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-secondary",
+     "type": "",
+     "id": "",
+     "text": "Tarik saldo"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-action",
+     "type": "",
+     "id": "",
+     "text": "Lihat instrumen"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-action",
+     "type": "",
+     "id": "",
+     "text": "Lihat instrumen"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-action",
+     "type": "",
+     "id": "",
+     "text": "Lihat instrumen"
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "search-btn",
+     "id": "",
+     "text": "class=\"search-btn\""
+    }
+   ]
+  },
+  "konfirmasi-pembayaran": {
+   "dir": "Konfirmasi pembayaran-SNTR",
+   "slug": "konfirmasi-pembayaran",
+   "group": "isi-ulang",
+   "path": "/konfirmasi-pembayaran",
+   "comp": "KonfirmasiPembayaranPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "step-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "step-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "confirm-btn",
+     "type": "",
+     "id": "",
+     "text": "Konfirmasi Beli"
+    }
+   ]
+  },
+  "landing": {
+   "dir": "Landing page-SNTR",
+   "slug": "landing",
+   "group": "landing",
+   "path": "/",
+   "comp": "LandingPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "btn-primary",
+     "text": "Kirim pesan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    }
+   ]
+  },
+  "laporkan-masalah": {
+   "dir": "Laporkan masalah-SNTR",
+   "slug": "laporkan-masalah",
+   "group": "bantuan",
+   "path": "/laporkan-masalah",
+   "comp": "LaporkanMasalahPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-muted",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "pill active",
+     "type": "",
+     "id": "",
+     "text": "Error / bug"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "pill",
+     "type": "",
+     "id": "",
+     "text": "Akun & login"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "pill",
+     "type": "",
+     "id": "",
+     "text": "Akun demo"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "pill",
+     "type": "",
+     "id": "",
+     "text": "Konten salah"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "pill",
+     "type": "",
+     "id": "",
+     "text": "Lainnya"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-submit",
+     "type": "",
+     "id": "",
+     "text": "Kirim Laporan"
+    },
+    {
+     "kind": "field",
+     "tag": "textarea",
+     "type": "",
+     "cls": "",
+     "placeholder": "Contoh: tombol Masuk tidak bisa ditekan setelah captcha digeser",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "email",
+     "cls": "",
+     "placeholder": "Masukkan email kamu",
+     "id": ""
+    }
+   ]
+  },
+  "login": {
+   "dir": "Login-SNTR",
+   "slug": "login",
+   "group": "auth",
+   "path": "/login",
+   "comp": "LoginPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "forgot-password",
+     "text": "Lupa kata sandi?",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "text-blue",
+     "text": "Daftar sekarang",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-submit",
+     "type": "button",
+     "id": "",
+     "text": "Masuk"
+    },
+    {
+     "kind": "icon",
+     "tag": "img",
+     "cls": "icon-md cursor-pointer",
+     "id": "",
+     "text": "show"
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "custom-checkbox",
+     "id": "",
+     "text": "class=\"custom-checkbox\""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "tel",
+     "cls": "",
+     "placeholder": "Masukkan nomor disini",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "password",
+     "cls": "",
+     "placeholder": "Masukkan kata sandi",
+     "id": ""
+    }
+   ]
+  },
+  "lucky-draw": {
+   "dir": "Lucky draw-SNTR",
+   "slug": "lucky-draw",
+   "group": "beranda",
+   "path": "/lucky-draw",
+   "comp": "LuckyDrawPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "see-all",
+     "text": "Lihat semua",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "grid-item center-item",
+     "type": "",
+     "id": "",
+     "text": "PUTAR Sisa 2x gratis"
+    }
+   ]
+  },
+  "undangan-1": {
+   "dir": "Menu undangan 1-SNTR",
+   "slug": "undangan-1",
+   "group": "undangan",
+   "path": "/undangan",
+   "comp": "Undangan1Page",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "copy-btn",
+     "type": "",
+     "id": "",
+     "text": "Salin link"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "theme-btn active",
+     "type": "",
+     "id": "",
+     "text": "Navy"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "theme-btn",
+     "type": "",
+     "id": "",
+     "text": "Grafit"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "theme-btn",
+     "type": "",
+     "id": "",
+     "text": "Langit"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "share-btn",
+     "type": "",
+     "id": "",
+     "text": "Ikon WhatsApp"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "share-btn",
+     "type": "",
+     "id": "",
+     "text": "Ikon Telegram"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "share-btn",
+     "type": "",
+     "id": "",
+     "text": "Ikon Instagram"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "share-btn",
+     "type": "",
+     "id": "",
+     "text": "Lainnya"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-secondary",
+     "type": "",
+     "id": "",
+     "text": "Simpan Gambar"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Bagikan"
+    }
+   ]
+  },
+  "undangan-2": {
+   "dir": "Menu undangan 2-SNTR",
+   "slug": "undangan-2",
+   "group": "undangan",
+   "path": "/undangan/tema",
+   "comp": "Undangan2Page",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "copy-btn",
+     "type": "",
+     "id": "",
+     "text": "Salin link"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "theme-btn",
+     "type": "",
+     "id": "",
+     "text": "Navy"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "theme-btn",
+     "type": "",
+     "id": "",
+     "text": "Grafit"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "theme-btn active",
+     "type": "",
+     "id": "",
+     "text": "Langit"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "share-btn",
+     "type": "",
+     "id": "",
+     "text": "Ikon WhatsApp"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "share-btn",
+     "type": "",
+     "id": "",
+     "text": "Ikon Telegram"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "share-btn",
+     "type": "",
+     "id": "",
+     "text": "Ikon Instagram"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "share-btn",
+     "type": "",
+     "id": "",
+     "text": "Lainnya"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-secondary",
+     "type": "",
+     "id": "",
+     "text": "Simpan Gambar"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Bagikan"
+    }
+   ]
+  },
+  "undangan-3": {
+   "dir": "Menu undangan 3-SNTR",
+   "slug": "undangan-3",
+   "group": "undangan",
+   "path": "/undangan/bagikan",
+   "comp": "Undangan3Page",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-copy",
+     "type": "",
+     "id": "",
+     "text": "Salin link"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "theme-btn",
+     "type": "",
+     "id": "",
+     "text": "Navy"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "theme-btn active",
+     "type": "",
+     "id": "",
+     "text": "Grafit"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "theme-btn",
+     "type": "",
+     "id": "",
+     "text": "Langit"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "share-item",
+     "type": "",
+     "id": "",
+     "text": "Ikon WhatsApp"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "share-item",
+     "type": "",
+     "id": "",
+     "text": "Ikon Telegram"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "share-item",
+     "type": "",
+     "id": "",
+     "text": "Ikon Instagram"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "share-item",
+     "type": "",
+     "id": "",
+     "text": "Lainnya"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-secondary",
+     "type": "",
+     "id": "",
+     "text": "Simpan Gambar"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Bagikan"
+    }
+   ]
+  },
+  "notif-data-tersimpan": {
+   "dir": "Notifikasi berhasil ubah data-SNTR",
+   "slug": "notif-data-tersimpan",
+   "group": "profil",
+   "path": "/profil/data-pribadi/tersimpan",
+   "comp": "NotifDataTersimpanPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "modal-btn",
+     "type": "",
+     "id": "",
+     "text": "Oke, Mengerti"
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "back-btn",
+     "id": "",
+     "text": "class=\"back-btn\""
+    }
+   ]
+  },
+  "notif-hapus-akun": {
+   "dir": "Notifikasi hapus akun-SNTR",
+   "slug": "notif-hapus-akun",
+   "group": "profil",
+   "path": "/profil/hapus-akun",
+   "comp": "NotifHapusAkunPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-cancel",
+     "type": "",
+     "id": "",
+     "text": "Batal"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-delete",
+     "type": "",
+     "id": "",
+     "text": "Ya, Hapus"
+    },
+    {
+     "kind": "clickable",
+     "tag": "label",
+     "cls": "modal-checkbox",
+     "id": "",
+     "text": "class=\"modal-checkbox\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "checkbox-box",
+     "id": "",
+     "text": "class=\"checkbox-box\""
+    },
+    {
+     "kind": "clickable",
+     "tag": "span",
+     "cls": "checkbox-text",
+     "id": "",
+     "text": "class=\"checkbox-text\""
+    }
+   ]
+  },
+  "profil": {
+   "dir": "Profil-SNTR",
+   "slug": "profil",
+   "group": "profil",
+   "path": "/profil",
+   "comp": "ProfilPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-text flex-row items-center gap-1",
+     "text": "Lihat rank",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-text flex-row items-center gap-1",
+     "text": "Lihat detail",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item active",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Instrumen",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Milik saya",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Review",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Profil",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-action btn-white",
+     "type": "",
+     "id": "",
+     "text": "Isi Ulang"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-action btn-glass",
+     "type": "",
+     "id": "",
+     "text": "Tarik Uang"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-logout",
+     "type": "",
+     "id": "",
+     "text": "Keluar"
+    }
+   ]
+  },
+  "pusat-bantuan": {
+   "dir": "Pusat bantuan di profil-SNTR",
+   "slug": "pusat-bantuan",
+   "group": "profil",
+   "path": "/profil/pusat-bantuan",
+   "comp": "PusatBantuanPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-button",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    }
+   ]
+  },
+  "rank": {
+   "dir": "Rank-SNTR",
+   "slug": "rank",
+   "group": "beranda",
+   "path": "/rank",
+   "comp": "RankPage",
+   "elements": [
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "back-btn",
+     "id": "",
+     "text": "class=\"back-btn\""
+    }
+   ]
+  },
+  "review": {
+   "dir": "Review-SNTR",
+   "slug": "review",
+   "group": "review",
+   "path": "/review",
+   "comp": "ReviewPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item active",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Instrumen",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Milik saya",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Review",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "nav-item",
+     "text": "Profil",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-tulis",
+     "type": "",
+     "id": "",
+     "text": "Tulis"
+    }
+   ]
+  },
+  "riwayat-bonus": {
+   "dir": "Riwayat bonus-SNTR",
+   "slug": "riwayat-bonus",
+   "group": "riwayat",
+   "path": "/riwayat/bonus",
+   "comp": "RiwayatBonusPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    }
+   ]
+  },
+  "riwayat-komoditi": {
+   "dir": "Riwayat hasill komoditi-SNTR",
+   "slug": "riwayat-komoditi",
+   "group": "riwayat",
+   "path": "/riwayat/komoditi",
+   "comp": "RiwayatKomoditiPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-back",
+     "type": "",
+     "id": "",
+     "text": ""
+    }
+   ]
+  },
+  "riwayat-isi-saldo": {
+   "dir": "Riwayat isi saldo-SNTR",
+   "slug": "riwayat-isi-saldo",
+   "group": "riwayat",
+   "path": "/riwayat/isi-saldo",
+   "comp": "RiwayatIsiSaldoPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    }
+   ]
+  },
+  "riwayat-kehadiran": {
+   "dir": "Riwayat kehadiran-SNTR",
+   "slug": "riwayat-kehadiran",
+   "group": "riwayat",
+   "path": "/riwayat/kehadiran",
+   "comp": "RiwayatKehadiranPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-button",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    }
+   ]
+  },
+  "riwayat-lainnya": {
+   "dir": "Riwayat lainnya-SNTR",
+   "slug": "riwayat-lainnya",
+   "group": "riwayat",
+   "path": "/riwayat/lainnya",
+   "comp": "RiwayatLainnyaPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    }
+   ]
+  },
+  "riwayat-referral": {
+   "dir": "Riwayat referral-SNTR",
+   "slug": "riwayat-referral",
+   "group": "riwayat",
+   "path": "/riwayat/referral",
+   "comp": "RiwayatReferralPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Back]"
+    }
+   ]
+  },
+  "riwayat-tarik-dana": {
+   "dir": "Riwayat tarik dana-SNTR",
+   "slug": "riwayat-tarik-dana",
+   "group": "riwayat",
+   "path": "/riwayat/tarik-dana",
+   "comp": "RiwayatTarikDanaPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn glass-card",
+     "type": "",
+     "id": "",
+     "text": ""
+    }
+   ]
+  },
+  "riwayat-transaksi": {
+   "dir": "Riwayat transaksi-SNTR",
+   "slug": "riwayat-transaksi",
+   "group": "riwayat",
+   "path": "/riwayat",
+   "comp": "RiwayatTransaksiPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "category-card card-blue",
+     "text": "Isi saldo Lihat riwayat",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "category-card card-purple",
+     "text": "Tarik dana Lihat riwayat",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "category-card card-green",
+     "text": "Hasil komoditi Lihat riwayat",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "category-card card-orange",
+     "text": "Referral Lihat riwayat",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "category-card card-teal",
+     "text": "Kehadiran Lihat riwayat",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "category-card card-yellow",
+     "text": "Bonus Lihat riwayat",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "category-card card-grey card-offset",
+     "text": "Lainnya Lihat riwayat",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-button",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    }
+   ]
+  },
+  "syarat-ketentuan-profil": {
+   "dir": "Syarat ketentuan di profil-SNTR",
+   "slug": "syarat-ketentuan-profil",
+   "group": "profil",
+   "path": "/profil/syarat-ketentuan",
+   "comp": "SyaratKetentuanProfilPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "1. Tentang layanan",
+     "href": "#article-1"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "2. Akun pengguna",
+     "href": "#article-2"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "3. Akun demo",
+     "href": "#article-3"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "4. Penggunaan yang dilarang",
+     "href": "#article-4"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "5. Batasan tanggung jawab",
+     "href": "#article-5"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "6. Penghentian akun",
+     "href": "#article-6"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-button",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    }
+   ]
+  },
+  "syarat-ketentuan": {
+   "dir": "Syarat ketentuan-SNTR",
+   "slug": "syarat-ketentuan",
+   "group": "legal",
+   "path": "/syarat-ketentuan",
+   "comp": "SyaratKetentuanPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "1. Tentang layanan",
+     "href": "#content-1"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "2. Akun pengguna",
+     "href": "#content-2"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "3. Akun demo",
+     "href": "#content-3"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "4. Penggunaan yang dilarang",
+     "href": "#content-4"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "5. Batasan tanggung jawab",
+     "href": "#content-5"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "6. Penghentian akun",
+     "href": "#content-6"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    }
+   ]
+  },
+  "tantangan": {
+   "dir": "Tantangan-SNTR",
+   "slug": "tantangan",
+   "group": "beranda",
+   "path": "/tantangan",
+   "comp": "TantanganPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn glass-panel",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "cta-button",
+     "type": "",
+     "id": "",
+     "text": "Undang teman sekarang"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-claim",
+     "type": "",
+     "id": "",
+     "text": "Klaim hadiah"
+    }
+   ]
+  },
+  "tarik-dana-1": {
+   "dir": "Tarik dana 1-SNTR",
+   "slug": "tarik-dana-1",
+   "group": "tarik-dana",
+   "path": "/tarik-dana",
+   "comp": "TarikDana1Page",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "history-link",
+     "text": "Riwayat",
+     "href": "#section-history"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Go back]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "change-account-btn",
+     "type": "",
+     "id": "",
+     "text": "Ganti rekening"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "submit-btn",
+     "type": "",
+     "id": "",
+     "text": "Tarik Sekarang"
+    }
+   ]
+  },
+  "tarik-dana-2": {
+   "dir": "Tarik dana 2-SNTR",
+   "slug": "tarik-dana-2",
+   "group": "tarik-dana",
+   "path": "/tarik-dana/status",
+   "comp": "TarikDana2Page",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "close-btn",
+     "type": "",
+     "id": "",
+     "text": " [aria:Close]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Kembali ke Beranda"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn btn-secondary",
+     "type": "",
+     "id": "",
+     "text": "Lihat Riwayat"
+    }
+   ]
+  },
+  "tarik-dana-4": {
+   "dir": "Tarik dana 4-SNTR",
+   "slug": "tarik-dana-4",
+   "group": "tarik-dana",
+   "path": "/tarik-dana/4",
+   "comp": "TarikDana4Page",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-close",
+     "type": "",
+     "id": "",
+     "text": " [aria:Close]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Kembali ke Beranda"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-secondary",
+     "type": "",
+     "id": "",
+     "text": "Lihat Riwayat"
+    }
+   ]
+  },
+  "tarik-dana-5": {
+   "dir": "Tarik dana 5-SNTR",
+   "slug": "tarik-dana-5",
+   "group": "tarik-dana",
+   "path": "/tarik-dana/5",
+   "comp": "TarikDana5Page",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-close",
+     "type": "",
+     "id": "",
+     "text": " [aria:Close]"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Tarik Ulang"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn btn-secondary",
+     "type": "",
+     "id": "",
+     "text": "Hubungi CS"
+    }
+   ]
+  },
+  "tentang-kami-profil": {
+   "dir": "Tentang kami di profil-SNTR",
+   "slug": "tentang-kami-profil",
+   "group": "profil",
+   "path": "/profil/tentang-kami",
+   "comp": "TentangKamiProfilPage",
+   "elements": []
+  },
+  "tentang-kami": {
+   "dir": "Tentang kami landing page-SNTR",
+   "slug": "tentang-kami",
+   "group": "landing",
+   "path": "/tentang-kami",
+   "comp": "TentangKamiPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "btn-primary",
+     "text": "Mulai Belajar Gratis",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    }
+   ]
+  },
+  "tim-pengajar": {
+   "dir": "Tim pengajar-SNTR",
+   "slug": "tim-pengajar",
+   "group": "webinar",
+   "path": "/tim-pengajar",
+   "comp": "TimPengajarPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "breadcrumb-link",
+     "text": "Beranda",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Mulai Belajar"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Mulai Belajar"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Mulai Belajar"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Mulai Belajar"
+    }
+   ]
+  },
+  "tulis-review": {
+   "dir": "Tulis review-SNTR",
+   "slug": "tulis-review",
+   "group": "review",
+   "path": "/review/tulis",
+   "comp": "TulisReviewPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-tulis",
+     "type": "",
+     "id": "",
+     "text": "Tulis"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "close-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "submit-btn",
+     "type": "",
+     "id": "",
+     "text": "Kirim Ulasan"
+    },
+    {
+     "kind": "field",
+     "tag": "input",
+     "type": "text",
+     "cls": "",
+     "placeholder": "Tulis judul singkat",
+     "id": ""
+    },
+    {
+     "kind": "field",
+     "tag": "textarea",
+     "type": "",
+     "cls": "",
+     "placeholder": "Tulis ulasanmu di sini...",
+     "id": ""
+    }
+   ]
+  },
+  "ubah-foto-profil": {
+   "dir": "Ubah foto profil-SNTR",
+   "slug": "ubah-foto-profil",
+   "group": "profil",
+   "path": "/profil/ubah-foto",
+   "comp": "UbahFotoProfilPage",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "back-btn",
+     "type": "",
+     "id": "",
+     "text": ""
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "option-btn",
+     "type": "",
+     "id": "",
+     "text": "Ambil foto Pakai kamera HP kamu"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "option-btn",
+     "type": "",
+     "id": "",
+     "text": "Pilih dari galeri Format JPG atau PNG, maks. 5 MB"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "option-btn danger",
+     "type": "",
+     "id": "",
+     "text": "Hapus foto Kembali ke foto bawaan"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "cancel-btn",
+     "type": "",
+     "id": "",
+     "text": "Batal"
+    }
+   ]
+  },
+  "webinar": {
+   "dir": "Webinar-SNTR",
+   "slug": "webinar",
+   "group": "webinar",
+   "path": "/webinar",
+   "comp": "WebinarPage",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tentang Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Tim Pengajar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Karier",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Berita",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Materi Edukasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Akun Demo",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Webinar",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kamus Istilah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Pusat Bantuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "FAQ",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Hubungi Kami",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Laporkan Masalah",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Disclaimer",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Konten",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Privasi",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Syarat & Ketentuan",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Kebijakan Cookie",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "",
+     "text": "Peta Situs",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "card-btn",
+     "type": "",
+     "id": "",
+     "text": "Daftar"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "card-btn",
+     "type": "",
+     "id": "",
+     "text": "Daftar"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "card-btn",
+     "type": "",
+     "id": "",
+     "text": "Daftar"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "card-btn",
+     "type": "",
+     "id": "",
+     "text": "Daftar"
+    }
+   ]
+  }
+ },
+ "overlays": {
+  "login-berhasil": {
+   "dir": "Popup login berhasil-SNTR",
+   "id": "login-berhasil",
+   "comp": "PopupLoginBerhasil",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "modal-button",
+     "type": "",
+     "id": "",
+     "text": "Lanjut ke Beranda"
+    },
+    {
+     "kind": "clickable",
+     "tag": "div",
+     "cls": "modal-button-wrapper",
+     "id": "",
+     "text": "class=\"modal-button-wrapper\""
+    }
+   ]
+  },
+  "register-gagal": {
+   "dir": "Popup register berhasil-SNTR",
+   "id": "register-gagal",
+   "comp": "PopupRegisterGagal",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "modal-button",
+     "type": "",
+     "id": "",
+     "text": "Coba lagi"
+    }
+   ]
+  },
+  "register-loading": {
+   "dir": "Popup loading register-SNTR",
+   "id": "register-loading",
+   "comp": "PopupLoadingRegister",
+   "elements": []
+  },
+  "lamaran-terkirim": {
+   "dir": "Popup lamaran terkirim-SNTR",
+   "id": "lamaran-terkirim",
+   "comp": "PopupLamaranTerkirim",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Kembali ke Karier"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn btn-secondary",
+     "type": "",
+     "id": "",
+     "text": "Lihat lowongan lain"
+    }
+   ]
+  },
+  "popup-beranda": {
+   "dir": "Popup beranda-SNTR",
+   "id": "popup-beranda",
+   "comp": "PopupBeranda",
+   "elements": [
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-card",
+     "text": "WhatsApp Lorem ipsum dolor sit",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-card",
+     "text": "Telegram Lorem ipsum dolor sit",
+     "href": "#"
+    },
+    {
+     "kind": "link",
+     "tag": "a",
+     "cls": "link-card",
+     "text": "Saluran Telegram Lorem ipsum dolor sit",
+     "href": "#"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-close",
+     "type": "",
+     "id": "",
+     "text": "Tutup"
+    }
+   ]
+  },
+  "absen-berhasil": {
+   "dir": "Notifikasi absen berhasil-SNTR",
+   "id": "absen-berhasil",
+   "comp": "NotifAbsenBerhasil",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "modal-btn",
+     "type": "",
+     "id": "",
+     "text": "Oke, Mengerti"
+    }
+   ]
+  },
+  "logout": {
+   "dir": "Notifikasi logout-SNTR",
+   "id": "logout",
+   "comp": "NotifLogout",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn btn-secondary",
+     "type": "",
+     "id": "",
+     "text": "Batal"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Ya, Keluar"
+    }
+   ]
+  },
+  "lucky-draw": {
+   "dir": "Notifikasi lucky draw-SNTR",
+   "id": "lucky-draw",
+   "comp": "NotifLuckyDraw",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Putar Lagi"
+    },
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn btn-secondary",
+     "type": "",
+     "id": "",
+     "text": "Tutup"
+    }
+   ]
+  },
+  "tantangan-sukses": {
+   "dir": "Tantangan sukses-SNTR",
+   "id": "tantangan-sukses",
+   "comp": "TantanganSukses",
+   "elements": [
+    {
+     "kind": "button",
+     "tag": "button",
+     "cls": "btn-primary",
+     "type": "",
+     "id": "",
+     "text": "Oke, Mengerti"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><title>Riwayat transaksi ikon 3D</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="claude:search" content="Mockup layar aplikasi mobile Riwayat transaksi dengan delapan kartu kategori. Tiap kartu punya ikon 3D kaca bening dengan cahaya berwarna di belakangnya, dan ikon bergerak bergantian satu per satu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+html{background:#E2E8F0}
+body{width:360px;margin:0 auto;font-family:'Noto Sans',sans-serif;background:#F5F7FA;color:#0F172A}
+.page{width:360px;min-height:800px;background:#F5F7FA;padding-bottom:28px}
+.hd{height:60px;padding:0 16px;display:flex;align-items:center;gap:12px}
+.bk{width:36px;height:36px;border-radius:10px;background:#fff;box-shadow:0 1px 3px rgba(15,23,42,.08);display:flex;align-items:center;justify-content:center}
+.hd h1{font-size:16px;font-weight:700}
+.hd .fl{margin-left:auto;width:36px;height:36px;border-radius:10px;background:#fff;box-shadow:0 1px 3px rgba(15,23,42,.08);display:flex;align-items:center;justify-content:center}
+.sub2{margin:4px 20px 0;font-size:13px;line-height:20px;color:#64748B}
+.grid{margin:14px 20px 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cd{height:104px;border-radius:18px;background:#fff;box-shadow:0 1px 3px rgba(15,23,42,.08);padding:14px;position:relative;overflow:hidden}
+.cd b{position:relative;z-index:1;display:block;font-size:14px;font-weight:700;color:#0F172A}
+.cd small{position:relative;z-index:1;display:block;margin-top:2px;font-size:11px;color:#64748B}
+.cd .big{position:absolute;right:6px;bottom:4px;width:64px;height:64px}
+.cd .big::before{content:"";position:absolute;left:50%;top:52%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:radial-gradient(circle,var(--g) 0%,transparent 70%);opacity:.55;filter:blur(10px);transition:opacity .6s,transform .6s}
+.cd .big::after{content:"";position:absolute;left:50%;top:60%;width:40px;height:22px;margin:-11px 0 0 -20px;border-radius:50%;background:var(--g);opacity:.25;filter:blur(8px)}
+.cd .big.on::before{opacity:.85;transform:scale(1.15)}
+.cd .big img{position:relative;z-index:1;display:block;width:64px;height:64px}.cd .big svg{display:block}
+.cd .tag{position:absolute;left:14px;bottom:12px;z-index:1;height:22px;padding:0 8px;border-radius:7px;font-size:10px;font-weight:700;display:flex;align-items:center}
+.sum{margin:16px 20px 0;border-radius:22px;background:linear-gradient(135deg,#64748B 0%,#334155 45%,#0F172A 100%);padding:16px 18px;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 10px 24px rgba(15,23,42,.18)}
+.sum .h{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:rgba(255,255,255,.7)}
+.sum .h span:last-child{height:26px;padding:0 10px;border-radius:13px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;font-weight:600;color:#fff}
+.sum .r{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sum .r div{padding-left:10px;border-left:2px solid rgba(255,255,255,.25)}
+.sum .r small{display:block;font-size:11px;color:rgba(255,255,255,.65)}.sum .r b{display:block;margin-top:2px;font-size:16px;font-weight:700}
+.gh2{margin:20px 20px 0;font-size:13px;font-weight:700;color:#0F172A}
+</style></head><body><div class="page">
+<div class="hd"><div class="bk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></div><h1>Riwayat transaksi</h1></div>
+<p class="sub2">Pilih kategori untuk melihat catatan aktivitas akunmu.</p><div class="sum"><div class="h"><p style="font-size:12px;color:rgba(255,255,255,.7)">Ringkasan sejak bergabung</p></div>
+<div class="r"><div><small>Dana masuk</small><b>+Rp&nbsp;48.500.000</b></div><div><small>Dana keluar</small><b>-Rp&nbsp;21.000.000</b></div></div></div><p class="gh2">Kategori</p><div class="grid"><div class="cd" style="background:#2563EB12"><b>Isi saldo</b><small>Lihat riwayat</small><div class="big" style="--g:#2563EB"><img src="DATA" data-diam="DATA" data-gerak="DATA" alt=""></div></div><div class="cd" style="background:#7C3AED12"><b>Tarik dana</b><small>Lihat riwayat</small><div class="big" style="--g:#7C3AED"><img src="DATA" data-diam="DATA" data-gerak="DATA" alt=""></div></div><div class="cd" style="background:#16A34A12"><b>Hasil komoditi</b><small>Lihat riwayat</small><div class="big" style="--g:#16A34A"><img src="DATA" data-diam="DATA" data-gerak="DATA" alt=""></div></div><div class="cd" style="background:#EA580C12"><b>Referral</b><small>Lihat riwayat</small><div class="big" style="--g:#EA580C"><img src="DATA" data-diam="DATA" data-gerak="DATA" alt=""></div></div><div class="cd" style="background:#0D948812"><b>Kehadiran</b><small>Lihat riwayat</small><div class="big" style="--g:#0D9488"><img src="DATA" data-diam="DATA" data-gerak="DATA" alt=""></div></div><div class="cd" style="background:#F59E0B12"><b>Bonus</b><small>Lihat riwayat</small><div class="big" style="--g:#F59E0B"><img src="DATA" data-diam="DATA" data-gerak="DATA" alt=""></div></div><div class="cd" style="background:#DB277712"><b>Tantangan</b><small>Lihat riwayat</small></div><div class="cd" style="background:#47556912"><b>Lainnya</b><small>Lihat riwayat</small><div class="big" style="--g:#475569"><img src="DATA" data-diam="DATA" data-gerak="DATA" alt=""></div></div></div></div><script>{const it=[...document.querySelectorAll('.cd .big')];let k=0;
+const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function step(){it.forEach(b=>{b.classList.remove('on');const m=b.querySelector('img');if(m.src!==m.dataset.diam)m.src=m.dataset.diam;});
+ const b=it[k];b.classList.add('on');const m=b.querySelector('img');m.src=m.dataset.gerak;k=(k+1)%it.length;}
+if(!red){step();setInterval(step,3000);}}</script></body></html>

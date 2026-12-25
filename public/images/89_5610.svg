@@ -1,0 +1,11 @@
+<svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M38 0H0V38H38V0Z" fill="#1E3A8A"/>
+<path d="M0 0L38 38ZM38 0L0 38Z" fill="black"/>
+<path d="M0 0L38 38M38 0L0 38" stroke-width="7.6" stroke="white"/>
+<path d="M0 0L38 38ZM38 0L0 38Z" fill="black"/>
+<path d="M0 0L38 38M38 0L0 38" stroke-width="2.53333" stroke="#DC2626"/>
+<path d="M19 0V38ZM0 19H38Z" fill="black"/>
+<path d="M19 0V38M0 19H38" stroke-width="12.6667" stroke="white"/>
+<path d="M19 0V38ZM0 19H38Z" fill="black"/>
+<path d="M19 0V38M0 19H38" stroke-width="7.6" stroke="#DC2626"/>
+</svg>

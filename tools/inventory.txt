@@ -1,0 +1,1042 @@
+
+===== PAGE absen-harian /absen-harian [Absen harian-SNTR] =====
+  [link/a] .history-link href=# "Riwayat"
+  [button/button] .back-btn
+  [button/button] .absen-btn "Absen Sekarang"
+  [button/button] .nav-btn
+  [button/button] .nav-btn
+  [clickable/div] .absen-btn-overlay "class="absen-btn-overlay""
+
+===== PAGE authenticator /profil/authenticator [Authenticator-SNTR] =====
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .copy-btn "Salin"
+  [button/button] .primary-btn "Hubungkan"
+
+===== PAGE bahasa /profil/bahasa [Bahasa-SNTR] =====
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .save-btn "Simpan"
+  [clickable/div] .radio-btn.selected "class="radio-btn selected""
+  [clickable/div] .radio-btn "class="radio-btn""
+  [clickable/div] .radio-btn "class="radio-btn""
+  [clickable/div] .radio-btn "class="radio-btn""
+  [clickable/div] .radio-btn "class="radio-btn""
+
+===== PAGE beranda /beranda [Beranda-SNTR] =====
+  [link/a] .history-link href=# "Lihat riwayat transaksi"
+  [link/a] .nav-item.active href=# "Beranda"
+  [link/a] .nav-item href=# "Instrumen"
+  [link/a] .nav-item href=# "Milik saya"
+  [link/a] .nav-item href=# "Review"
+  [link/a] .nav-item href=# "Profil"
+  [button/button] .hide-balance-btn
+  [button/button] .btn-primary "Isi ulang"
+  [button/button] .btn-secondary "Tarik saldo"
+  [button/button] .btn-dark-gradient "Lihat persediaan komoditas"
+  [button/button] .btn-light-small "Baca"
+  [button/button] .btn-light-small "Mulai"
+  [clickable/div] .action-btn "class="action-btn""
+  [clickable/div] .action-btn "class="action-btn""
+  [field/input] .search-input type=text ph="Emas sedang ramai dipelajari"
+
+===== PAGE berita /berita [Berita di landing page-SNTR] =====
+  [link/a] .crumb href=# "Beranda"
+  [link/a] .footer-link href=# "Tentang Kami"
+  [link/a] .footer-link href=# "Tim Pengajar"
+  [link/a] .footer-link href=# "Karier"
+  [link/a] .footer-link href=# "Berita"
+  [link/a] .footer-link href=# "Materi Edukasi"
+  [link/a] .footer-link href=# "Akun Demo"
+  [link/a] .footer-link href=# "Webinar"
+  [link/a] .footer-link href=# "Kamus Istilah"
+  [link/a] .footer-link href=# "Pusat Bantuan"
+  [link/a] .footer-link href=# "FAQ"
+  [link/a] .footer-link href=# "Hubungi Kami"
+  [link/a] .footer-link href=# "Laporkan Masalah"
+  [link/a] .footer-link href=# "Kebijakan Privasi"
+  [link/a] .footer-link href=# "Syarat & Ketentuan"
+  [link/a] .footer-link href=# "Disclaimer"
+  [link/a] .footer-link href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Peta Situs"
+  [button/button] .newsletter-btn "Langganan"
+  [field/input] .newsletter-input type=email ph="Alamat email kamu"
+
+===== PAGE daftar-webinar /webinar/daftar [Daftar webinar-SNTR] =====
+  [link/a] .breadcrumb-link href=# "Webinar"
+  [link/a] .footer-link href=# "Tentang Kami"
+  [link/a] .footer-link href=# "Tim Pengajar"
+  [link/a] .footer-link href=# "Karier"
+  [link/a] .footer-link href=# "Berita"
+  [link/a] .footer-link href=# "Materi Edukasi"
+  [link/a] .footer-link href=# "Akun Demo"
+  [link/a] .footer-link href=# "Webinar"
+  [link/a] .footer-link href=# "Kamus Istilah"
+  [link/a] .footer-link href=# "Pusat Bantuan"
+  [link/a] .footer-link href=# "FAQ"
+  [link/a] .footer-link href=# "Hubungi Kami"
+  [link/a] .footer-link href=# "Laporkan Masalah"
+  [link/a] .footer-link href=# "Kebijakan Privasi"
+  [link/a] .footer-link href=# "Syarat & Ketentuan"
+  [link/a] .footer-link href=# "Disclaimer"
+  [link/a] .footer-link href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+  [button/button] .submit-btn type=button "Daftar Sekarang"
+  [icon/img] .dropdown-icon "dropdown"
+  [field/input] .form-input type=text ph="Nama kamu"
+  [field/input] .form-input type=email ph="Masukkan email aktif"
+  [field/input] .form-input type=tel ph="812 3456 7890"
+
+===== PAGE daftar /daftar [Daftar-SNTR] =====
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat Penggunaan"
+  [link/a] href=# "Masuk"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+  [button/button] .btn-primary "Daftar Sekarang"
+  [clickable/div] .checkbox-group "class="checkbox-group""
+  [clickable/div] .checkbox-item "class="checkbox-item""
+  [clickable/div] .checkbox-item "class="checkbox-item""
+  [field/input] type=text ph="Masukkan nomor ponsel"
+  [field/input] type=text ph="Masukkan kode"
+  [field/input] type=text ph="Nama depan"
+  [field/input] type=text ph="Nama belakang"
+  [field/input] type=text ph="Buat username"
+  [field/input] type=email ph="nama@email.com"
+  [field/input] type=password ph="Minimal 8 karakter"
+  [field/input] type=text
+  [field/input] #agree1 type=checkbox
+  [field/input] #agree2 type=checkbox
+
+===== PAGE data-pribadi /profil/data-pribadi [Data pribadi-SNTR] =====
+  [button/button] .back-btn
+  [button/button] .btn-delete "Hapus"
+  [button/button] .btn-primary "Simpan Perubahan"
+  [clickable/div] .toggle-group "class="toggle-group""
+  [clickable/div] .toggle-option.active "class="toggle-option active""
+  [clickable/div] .toggle-option "class="toggle-option""
+
+===== PAGE detail-berita-beranda /beranda/berita [Detail berita di beranda-SNTR] =====
+  [link/a] .more-articles-link href=# "Artikel lain →"
+  [clickable/div] .back-button "class="back-button""
+
+===== PAGE detail-berita /berita/detail [Detail berita di landing page-SNTR] =====
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+
+===== PAGE karir-frontend /karir/frontend-engineer [Detail karir frontend-SNTR] =====
+  [link/a] .text-slate-400.text-sm href=# "Beranda"
+  [link/a] .text-slate-400.text-sm href=# "Karier"
+  [link/a] .job-card href=# "Penulis Materi Edukasi Konten · Remote · Kontrak"
+  [link/a] .job-card href=# "Community Specialist Komunitas · Jakarta · Penuh waktu"
+  [link/a] .text-slate-500.text-sm href=# "Tentang Kami"
+  [link/a] .text-slate-500.text-sm href=# "Tim Pengajar"
+  [link/a] .text-slate-500.text-sm href=# "Karier"
+  [link/a] .text-slate-500.text-sm href=# "Berita"
+  [link/a] .text-slate-500.text-sm href=# "Materi Edukasi"
+  [link/a] .text-slate-500.text-sm href=# "Akun Demo"
+  [link/a] .text-slate-500.text-sm href=# "Webinar"
+  [link/a] .text-slate-500.text-sm href=# "Kamus Istilah"
+  [link/a] .text-slate-500.text-sm href=# "Pusat Bantuan"
+  [link/a] .text-slate-500.text-sm href=# "FAQ"
+  [link/a] .text-slate-500.text-sm href=# "Hubungi Kami"
+  [link/a] .text-slate-500.text-sm href=# "Laporkan Masalah"
+  [link/a] .text-slate-500.text-sm href=# "Kebijakan Privasi"
+  [link/a] .text-slate-500.text-sm href=# "Syarat & Ketentuan"
+  [link/a] .text-slate-500.text-sm href=# "Disclaimer"
+  [link/a] .text-slate-500.text-sm href=# "Kebijakan Konten"
+  [link/a] .text-slate-500.text-sm href=# "Kebijakan Privasi"
+  [link/a] .text-slate-500.text-sm href=# "Syarat & Ketentuan"
+  [link/a] .text-slate-500.text-sm href=# "Kebijakan Cookie"
+  [link/a] .text-slate-500.text-sm href=# "Peta Situs"
+  [button/button] .btn-primary "Lamar Sekarang"
+  [button/button] .btn-icon
+  [button/button] .btn-icon
+
+===== PAGE karir-penulis /karir/penulis [Detail karir penulis-SNTR] =====
+  [link/a] .breadcrumb-link href=# "Beranda"
+  [link/a] .breadcrumb-link href=# "Karier"
+  [link/a] .btn-primary href=# "Lamar Sekarang"
+  [link/a] .job-card href=# "Community Specialist Komunitas · Jakarta · Penuh waktu"
+  [link/a] .job-card href=# "UI/UX Designer Desain · Jakarta · Hybrid · Penuh waktu"
+  [link/a] .footer-link href=# "Tentang Kami"
+  [link/a] .footer-link href=# "Tim Pengajar"
+  [link/a] .footer-link href=# "Karier"
+  [link/a] .footer-link href=# "Berita"
+  [link/a] .footer-link href=# "Materi Edukasi"
+  [link/a] .footer-link href=# "Akun Demo"
+  [link/a] .footer-link href=# "Webinar"
+  [link/a] .footer-link href=# "Kamus Istilah"
+  [link/a] .footer-link href=# "Pusat Bantuan"
+  [link/a] .footer-link href=# "FAQ"
+  [link/a] .footer-link href=# "Hubungi Kami"
+  [link/a] .footer-link href=# "Laporkan Masalah"
+  [link/a] .footer-link href=# "Kebijakan Privasi"
+  [link/a] .footer-link href=# "Syarat & Ketentuan"
+  [link/a] .footer-link href=# "Disclaimer"
+  [link/a] .footer-link href=# "Kebijakan Konten"
+  [link/a] .text-small-dark href=# "Kebijakan Privasi"
+  [link/a] .text-small-dark href=# "Syarat & Ketentuan"
+  [link/a] .text-small-dark href=# "Kebijakan Cookie"
+  [link/a] .text-small-dark href=# "Peta Situs"
+  [button/button] .btn-icon
+  [button/button] .btn-icon
+
+===== PAGE karir-specialist /karir/specialist [Detail karir specialist-SNTr] =====
+  [link/a] .job-card href=# "UI/UX Designer Desain · Jakarta · Hybrid · Penuh waktu"
+  [link/a] .job-card href=# "Frontend Engineer Teknologi · Jakarta · Hybrid · Penuh waktu"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+  [button/button] .btn-primary "Lamar Sekarang"
+  [button/button] .btn-icon
+  [button/button] .btn-icon
+
+===== PAGE karir-ui-ux /karir/ui-ux [Detail karir UI-UX-SNTR] =====
+  [link/a] href=# "Beranda"
+  [link/a] href=# "Karier"
+  [link/a] .job-card href=# "Frontend Engineer Teknologi · Jakarta · Hybrid · Penuh waktu ">"
+  [link/a] .job-card href=# "Penulis Materi Edukasi Konten · Remote · Kontrak ">"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+  [button/button] .btn-primary "Lamar Sekarang"
+  [button/button] .btn-icon
+  [button/button] .btn-icon
+
+===== PAGE detail-komoditi /komoditi/detail [Detail komoditi-SNTR] =====
+  [button/button] .icon-btn
+  [button/button] .icon-btn
+  [button/button] .time-btn "1J"
+  [button/button] .time-btn.active "1H"
+  [button/button] .time-btn "1M"
+  [button/button] .time-btn "1B"
+  [button/button] .time-btn "1T"
+  [button/button] .time-btn "Semua"
+  [button/button] .primary-btn "Mulai Transaksi"
+
+===== PAGE detail-teman-lengkap /detail-teman/lengkap [Detail teman lengkap-SNTR] =====
+  [button/button] .icon-btn
+  [button/button] .icon-btn
+
+===== PAGE detail-teman /detail-teman [Detail teman-SNTR] =====
+  [button/button] .icon-btn
+  [button/button] .icon-btn
+  [button/button] .copy-btn
+  [button/button] .invite-btn "Undang Teman"
+
+===== PAGE disclaimer /disclaimer [Disclaimer-SNTR] =====
+  [link/a] .breadcrumb-link.text-light href=# "Beranda"
+  [link/a] .toc-link.text-body href=#article-1 "Bukan pialang atau penasihat investasi"
+  [link/a] .toc-link.text-body href=#article-2 "Konten untuk edukasi"
+  [link/a] .toc-link.text-body href=#article-3 "Akun demo"
+  [link/a] .toc-link.text-body href=#article-4 "Risiko perdagangan"
+  [link/a] .toc-link.text-body href=#article-5 "Harga dan data"
+  [link/a] .footer-link.text-gray href=# "Tentang Kami"
+  [link/a] .footer-link.text-gray href=# "Tim Pengajar"
+  [link/a] .footer-link.text-gray href=# "Karier"
+  [link/a] .footer-link.text-gray href=# "Berita"
+  [link/a] .footer-link.text-gray href=# "Materi Edukasi"
+  [link/a] .footer-link.text-gray href=# "Akun Demo"
+  [link/a] .footer-link.text-gray href=# "Webinar"
+  [link/a] .footer-link.text-gray href=# "Kamus Istilah"
+  [link/a] .footer-link.text-gray href=# "Pusat Bantuan"
+  [link/a] .footer-link.text-gray href=# "FAQ"
+  [link/a] .footer-link.text-gray href=# "Hubungi Kami"
+  [link/a] .footer-link.text-gray href=# "Laporkan Masalah"
+  [link/a] .footer-link.text-gray href=# "Kebijakan Privasi"
+  [link/a] .footer-link.text-gray href=# "Syarat & Ketentuan"
+  [link/a] .footer-link.text-gray href=# "Disclaimer"
+  [link/a] .footer-link.text-gray href=# "Kebijakan Konten"
+  [link/a] .bottom-link.text-footer-link href=# "Kebijakan Privasi"
+  [link/a] .bottom-link.text-footer-link href=# "Syarat & Ketentuan"
+  [link/a] .bottom-link.text-footer-link href=# "Kebijakan Cookie"
+  [link/a] .bottom-link.text-footer-link href=# "Peta Situs"
+
+===== PAGE faq /faq [FAQ-SNTR] =====
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=#section-faq "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+
+===== PAGE hubungi-kami /hubungi-kami [Hubungi kami-SNTR] =====
+  [link/a] .breadcrumb-link href=# "Beranda"
+  [link/a] .link-item href=# "Tentang Kami"
+  [link/a] .link-item href=# "Tim Pengajar"
+  [link/a] .link-item href=# "Karier"
+  [link/a] .link-item href=# "Berita"
+  [link/a] .link-item href=# "Materi Edukasi"
+  [link/a] .link-item href=# "Akun Demo"
+  [link/a] .link-item href=# "Webinar"
+  [link/a] .link-item href=# "Kamus Istilah"
+  [link/a] .link-item href=# "Pusat Bantuan"
+  [link/a] .link-item href=# "FAQ"
+  [link/a] .link-item href=#section-hero "Hubungi Kami"
+  [link/a] .link-item href=# "Laporkan Masalah"
+  [link/a] .link-item href=# "Kebijakan Privasi"
+  [link/a] .link-item href=# "Syarat & Ketentuan"
+  [link/a] .link-item href=# "Disclaimer"
+  [link/a] .link-item href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Peta Situs"
+  [button/button] .submit-btn type=submit "Kirim Pesan"
+  [field/input] .form-input type=text ph="Nama kamu"
+  [field/input] .form-input type=email ph="Masukkan email aktif"
+  [field/select] .form-input.form-select
+  [field/textarea] .form-textarea ph="Tulis pesanmu di sini"
+
+===== PAGE isi-ulang-1 /isi-ulang [Icon isi ulang 1-SNTR] =====
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .btn-primary "Lanjut"
+
+===== PAGE isi-ulang-2 /isi-ulang/metode [Icon isi ulang 2-SNTR] =====
+  [link/a] .deposit-change href=#section-deposit "Ubah"
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .primary-btn "Lanjut ke Pembayaran"
+
+===== PAGE isi-ulang-3 /isi-ulang/qr [Icon isi ulang 3-SNTR] =====
+  [button/button] .back-btn
+  [button/button] .action-btn "Simpan QR"
+  [button/button] .action-btn "Bagikan"
+  [button/button] .btn-primary "Saya Sudah Bayar"
+  [button/button] .btn-secondary "Ganti Metode"
+
+===== PAGE kontak-bantuan /bantuan [Icon jam di beranda-SNTR] =====
+  [link/a] .list-item href=# "CS online Balasan rata-rata 2 menit"
+  [link/a] .list-item href=# "CS Telegram @lorem_cs"
+  [link/a] .list-item href=# "Telepon (021) 0000 0000"
+  [link/a] .list-item href=# "Email cs@lorem.co.id"
+  [link/a] .list-item href=# "Saluran Telegram Info, materi, dan jadwal webinar"
+  [link/a] .list-item href=# "Saluran WhatsApp Kabar terbaru langsung di WhatsApp"
+  [link/a] .list-item href=# "Pusat bantuan Cari jawaban sendiri"
+  [link/a] .list-item href=# "Laporkan masalah Kirim laporan error atau bug"
+  [button/button] .back-btn " [aria:Go back]"
+
+===== PAGE notifikasi /notifikasi [Icon lonceng di beranda-SNTR] =====
+  [button/button] .back-button " [aria:Go back]"
+
+===== PAGE chat-bantuan /bantuan/chat [Icon tanda seru-SNTR] =====
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .attach-btn " [aria:Attach file]"
+  [button/button] .send-btn " [aria:Send message]"
+  [field/input] .message-input type=text ph="Tulis pesan…"
+
+===== PAGE ikat-bank-1 /ikat-bank [Ikat bank 1-SNTR] =====
+  [button/button] .back-btn " [aria:Go back]"
+
+===== PAGE ikat-bank-2 /ikat-bank/form [Ikat bank 2-SNTR] =====
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .submit-btn "Simpan Rekening"
+  [clickable/div] .form-input-wrapper.dropdown "class="form-input-wrapper dropdown""
+
+===== PAGE ikat-bank-3 /ikat-bank/verifikasi [Ikat bank 3-SNTR] =====
+  [button/button] .icon-btn.back-btn " [aria:Go back]"
+  [button/button] .view-more-btn "Lihat bank lainnya"
+  [button/button] .primary-action-btn "Simpan Rekening"
+  [clickable/div] .dropdown-list "class="dropdown-list""
+  [clickable/div] .dropdown-item.active "class="dropdown-item active""
+  [clickable/div] .dropdown-item "class="dropdown-item""
+  [clickable/div] .dropdown-item "class="dropdown-item""
+  [clickable/div] .dropdown-item "class="dropdown-item""
+  [clickable/div] .dropdown-item "class="dropdown-item""
+  [clickable/div] .dropdown-item "class="dropdown-item""
+
+===== PAGE kamus-istilah /kamus-istilah [Kamus istliah-SNTR] =====
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+  [field/input] type=text ph="Cari istilah"
+
+===== PAGE kamus /kamus [Kamus-SNTR] =====
+  [button/button] .back-btn " [aria:Go back]"
+
+===== PAGE karir /karir [Karir-SNTR] =====
+  [link/a] .text-gray href=# "Beranda"
+  [link/a] .job-link href=# "Lihat detail ">"
+  [link/a] .job-link href=# "Lihat detail ">"
+  [link/a] .job-link href=# "Lihat detail ">"
+  [link/a] .job-link href=# "Lihat detail ">"
+  [link/a] .cta-button href=# "Kirim CV"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=#section-hero "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+
+===== PAGE keamanan /profil/keamanan [Keamanan-SNTR] =====
+  [button/button] .back-btn
+  [button/button] .primary-btn "Simpan Kata Sandi"
+  [button/button] .secondary-btn "Hubungkan"
+  [clickable/div] .toggle-switch "class="toggle-switch""
+  [clickable/div] .toggle-knob "class="toggle-knob""
+  [clickable/div] .toggle-switch.active "class="toggle-switch active""
+  [clickable/div] .toggle-knob "class="toggle-knob""
+  [field/input] type=password
+  [field/input] type=password ph="Masukkan kata sandi baru"
+  [field/input] type=password ph="Ulangi kata sandi baru"
+
+===== PAGE kebijakan-cookie /kebijakan-cookie [Kebijakan cookie-SNTR] =====
+  [link/a] .text-gray href=# "Beranda"
+  [link/a] .text-blue href=# "Kebijakan Cookie"
+  [link/a] .toc-link href=#section-1 "Apa itu cookie?"
+  [link/a] .toc-link href=#section-2 "Jenis cookie yang kami gunakan"
+  [link/a] .toc-link href=#section-3 "Cookie pihak ketiga"
+  [link/a] .toc-link href=#section-4 "Mengatur cookie"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+
+===== PAGE kebijakan-konten /kebijakan-konten [Kebijakan konten-SNTR] =====
+  [link/a] .toc-item href=#article-1 "1. Konten dari Lorem"
+  [link/a] .toc-item href=#article-2 "2. Konten dari pengguna"
+  [link/a] .toc-item href=#article-3 "3. Konten yang tidak diperbolehkan"
+  [link/a] .toc-item href=#article-4 "4. Hak cipta"
+  [link/a] .toc-item href=#article-5 "5. Pelaporan konten"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+
+===== PAGE kebijakan-privasi-profil /profil/kebijakan-privasi [Kebijakan privasi di profil-SNTR] =====
+  [link/a] .back-btn href=#
+
+===== PAGE kebijakan-privasi /kebijakan-privasi [Kebijakan privasi-SNTR] =====
+  [link/a] .home href=# "Beranda"
+  [link/a] .toc-item href=#content-1 "1. Data yang kami kumpulkan"
+  [link/a] .toc-item href=#content-2 "2. Cara kami menggunakan data"
+  [link/a] .toc-item href=#content-3 "3. Berbagi data dengan pihak lain"
+  [link/a] .toc-item href=#content-4 "4. Keamanan data"
+  [link/a] .toc-item href=#content-5 "5. Hak kamu"
+  [link/a] .toc-item href=#content-6 "6. Perubahan kebijakan"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+
+===== PAGE kirim-cv /karir/kirim-cv [Kirim CV-SNTR] =====
+  [link/a] href=# "Karier"
+  [link/a] href=# "UI/UX Designer"
+  [link/a] .btn-ganti href=# "Ganti"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+  [button/button] .btn-submit type=button "Kirim Lamaran"
+  [clickable/label] .checkbox-container "class="checkbox-container""
+  [clickable/div] .custom-checkbox "class="custom-checkbox""
+  [clickable/span] .checkbox-text "class="checkbox-text""
+  [field/input] type=text ph="Nama lengkap sesuai KTP"
+  [field/input] type=email ph="Masukkan email aktif"
+  [field/input] type=tel ph="812 3456 7890"
+  [field/input] type=text ph="Pilih kota"
+  [field/textarea] ph="Ceritakan singkat tentang dirimu dan alasanmu melamar"
+  [field/input] type=text ph="Pilih"
+  [field/input] type=text ph="Rp"
+
+===== PAGE komoditas-saya-1 /komoditas-saya [Komoditas saya 1-SNTR] =====
+  [link/a] .nav-item.active href=# "Beranda"
+  [link/a] .nav-item href=# "Instrumen"
+  [link/a] .nav-item href=# "Milik saya"
+  [link/a] .nav-item href=# "Review"
+  [link/a] .nav-item href=# "Profil"
+  [clickable/div] .tab-item.active "class="tab-item active""
+  [clickable/div] .tab-item "class="tab-item""
+
+===== PAGE komoditas-saya-2 /komoditas-saya/2 [Komoditas saya 2-SNTR] =====
+  [clickable/div] .nav-item.active "class="nav-item active""
+  [clickable/div] .nav-item "class="nav-item""
+  [clickable/div] .nav-item "class="nav-item""
+  [clickable/div] .nav-item "class="nav-item""
+  [clickable/div] .nav-item "class="nav-item""
+
+===== PAGE komoditi /komoditi [Komoditi-SNTR] =====
+  [link/a] .nav-item.active href=#section-header "Beranda"
+  [link/a] .nav-item href=#section-categories "Instrumen"
+  [link/a] .nav-item href=#section-instruments "Milik saya"
+  [link/a] .nav-item href=#section-wallet "Review"
+  [link/a] .nav-item href=#section-header "Profil"
+  [button/button] .btn-primary "Isi ulang"
+  [button/button] .btn-secondary "Tarik saldo"
+  [button/button] .btn-action "Lihat instrumen"
+  [button/button] .btn-action "Lihat instrumen"
+  [button/button] .btn-action "Lihat instrumen"
+  [clickable/div] .search-btn "class="search-btn""
+
+===== PAGE konfirmasi-pembayaran /konfirmasi-pembayaran [Konfirmasi pembayaran-SNTR] =====
+  [button/button] .back-btn
+  [button/button] .step-btn
+  [button/button] .step-btn
+  [button/button] .confirm-btn "Konfirmasi Beli"
+
+===== PAGE landing / [Landing page-SNTR] =====
+  [link/a] .btn-primary href=# "Kirim pesan"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+
+===== PAGE laporkan-masalah /laporkan-masalah [Laporkan masalah-SNTR] =====
+  [link/a] .text-muted href=# "Beranda"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+  [button/button] .pill.active "Error / bug"
+  [button/button] .pill "Akun & login"
+  [button/button] .pill "Akun demo"
+  [button/button] .pill "Konten salah"
+  [button/button] .pill "Lainnya"
+  [button/button] .btn-submit "Kirim Laporan"
+  [field/textarea] ph="Contoh: tombol Masuk tidak bisa ditekan setelah captcha digeser"
+  [field/input] type=email ph="Masukkan email kamu"
+
+===== PAGE login /login [Login-SNTR] =====
+  [link/a] .forgot-password href=# "Lupa kata sandi?"
+  [link/a] .text-blue href=# "Daftar sekarang"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+  [button/button] .btn-submit type=button "Masuk"
+  [icon/img] .icon-md.cursor-pointer "show"
+  [clickable/div] .custom-checkbox "class="custom-checkbox""
+  [field/input] type=tel ph="Masukkan nomor disini"
+  [field/input] type=password ph="Masukkan kata sandi"
+
+===== PAGE lucky-draw /lucky-draw [Lucky draw-SNTR] =====
+  [link/a] .see-all href=# "Lihat semua"
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .grid-item.center-item "PUTAR Sisa 2x gratis"
+
+===== PAGE undangan-1 /undangan [Menu undangan 1-SNTR] =====
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .copy-btn "Salin link"
+  [button/button] .theme-btn.active "Navy"
+  [button/button] .theme-btn "Grafit"
+  [button/button] .theme-btn "Langit"
+  [button/button] .share-btn "Ikon WhatsApp"
+  [button/button] .share-btn "Ikon Telegram"
+  [button/button] .share-btn "Ikon Instagram"
+  [button/button] .share-btn "Lainnya"
+  [button/button] .btn-secondary "Simpan Gambar"
+  [button/button] .btn-primary "Bagikan"
+
+===== PAGE undangan-2 /undangan/tema [Menu undangan 2-SNTR] =====
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .copy-btn "Salin link"
+  [button/button] .theme-btn "Navy"
+  [button/button] .theme-btn "Grafit"
+  [button/button] .theme-btn.active "Langit"
+  [button/button] .share-btn "Ikon WhatsApp"
+  [button/button] .share-btn "Ikon Telegram"
+  [button/button] .share-btn "Ikon Instagram"
+  [button/button] .share-btn "Lainnya"
+  [button/button] .btn-secondary "Simpan Gambar"
+  [button/button] .btn-primary "Bagikan"
+
+===== PAGE undangan-3 /undangan/bagikan [Menu undangan 3-SNTR] =====
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .btn-copy "Salin link"
+  [button/button] .theme-btn "Navy"
+  [button/button] .theme-btn.active "Grafit"
+  [button/button] .theme-btn "Langit"
+  [button/button] .share-item "Ikon WhatsApp"
+  [button/button] .share-item "Ikon Telegram"
+  [button/button] .share-item "Ikon Instagram"
+  [button/button] .share-item "Lainnya"
+  [button/button] .btn-secondary "Simpan Gambar"
+  [button/button] .btn-primary "Bagikan"
+
+===== PAGE notif-data-tersimpan /profil/data-pribadi/tersimpan [Notifikasi berhasil ubah data-SNTR] =====
+  [button/button] .modal-btn "Oke, Mengerti"
+  [clickable/div] .back-btn "class="back-btn""
+
+===== PAGE notif-hapus-akun /profil/hapus-akun [Notifikasi hapus akun-SNTR] =====
+  [button/button] .back-btn
+  [button/button] .btn-cancel "Batal"
+  [button/button] .btn-delete "Ya, Hapus"
+  [clickable/label] .modal-checkbox "class="modal-checkbox""
+  [clickable/div] .checkbox-box "class="checkbox-box""
+  [clickable/span] .checkbox-text "class="checkbox-text""
+
+===== PAGE profil /profil [Profil-SNTR] =====
+  [link/a] .link-text.flex-row.items-center.gap-1 href=# "Lihat rank"
+  [link/a] .link-text.flex-row.items-center.gap-1 href=# "Lihat detail"
+  [link/a] .nav-item.active href=# "Beranda"
+  [link/a] .nav-item href=# "Instrumen"
+  [link/a] .nav-item href=# "Milik saya"
+  [link/a] .nav-item href=# "Review"
+  [link/a] .nav-item href=# "Profil"
+  [button/button] .btn-action.btn-white "Isi Ulang"
+  [button/button] .btn-action.btn-glass "Tarik Uang"
+  [button/button] .btn-logout "Keluar"
+
+===== PAGE pusat-bantuan /profil/pusat-bantuan [Pusat bantuan di profil-SNTR] =====
+  [button/button] .back-button " [aria:Go back]"
+
+===== PAGE rank /rank [Rank-SNTR] =====
+  [clickable/div] .back-btn "class="back-btn""
+
+===== PAGE review /review [Review-SNTR] =====
+  [link/a] .nav-item.active href=# "Beranda"
+  [link/a] .nav-item href=# "Instrumen"
+  [link/a] .nav-item href=# "Milik saya"
+  [link/a] .nav-item href=# "Review"
+  [link/a] .nav-item href=# "Profil"
+  [button/button] .btn-tulis "Tulis"
+
+===== PAGE riwayat-bonus /riwayat/bonus [Riwayat bonus-SNTR] =====
+  [button/button] .back-btn " [aria:Go back]"
+
+===== PAGE riwayat-komoditi /riwayat/komoditi [Riwayat hasill komoditi-SNTR] =====
+  [button/button] .btn-back
+
+===== PAGE riwayat-isi-saldo /riwayat/isi-saldo [Riwayat isi saldo-SNTR] =====
+  [button/button] .back-btn
+
+===== PAGE riwayat-kehadiran /riwayat/kehadiran [Riwayat kehadiran-SNTR] =====
+  [button/button] .back-button " [aria:Go back]"
+
+===== PAGE riwayat-lainnya /riwayat/lainnya [Riwayat lainnya-SNTR] =====
+  [button/button] .back-btn " [aria:Go back]"
+
+===== PAGE riwayat-referral /riwayat/referral [Riwayat referral-SNTR] =====
+  [button/button] .back-btn " [aria:Back]"
+
+===== PAGE riwayat-tarik-dana /riwayat/tarik-dana [Riwayat tarik dana-SNTR] =====
+  [button/button] .back-btn.glass-card
+
+===== PAGE riwayat-transaksi /riwayat [Riwayat transaksi-SNTR] =====
+  [link/a] .category-card.card-blue href=# "Isi saldo Lihat riwayat"
+  [link/a] .category-card.card-purple href=# "Tarik dana Lihat riwayat"
+  [link/a] .category-card.card-green href=# "Hasil komoditi Lihat riwayat"
+  [link/a] .category-card.card-orange href=# "Referral Lihat riwayat"
+  [link/a] .category-card.card-teal href=# "Kehadiran Lihat riwayat"
+  [link/a] .category-card.card-yellow href=# "Bonus Lihat riwayat"
+  [link/a] .category-card.card-grey.card-offset href=# "Lainnya Lihat riwayat"
+  [button/button] .back-button " [aria:Go back]"
+
+===== PAGE syarat-ketentuan-profil /profil/syarat-ketentuan [Syarat ketentuan di profil-SNTR] =====
+  [link/a] href=#article-1 "1. Tentang layanan"
+  [link/a] href=#article-2 "2. Akun pengguna"
+  [link/a] href=#article-3 "3. Akun demo"
+  [link/a] href=#article-4 "4. Penggunaan yang dilarang"
+  [link/a] href=#article-5 "5. Batasan tanggung jawab"
+  [link/a] href=#article-6 "6. Penghentian akun"
+  [button/button] .back-button " [aria:Go back]"
+
+===== PAGE syarat-ketentuan /syarat-ketentuan [Syarat ketentuan-SNTR] =====
+  [link/a] href=#content-1 "1. Tentang layanan"
+  [link/a] href=#content-2 "2. Akun pengguna"
+  [link/a] href=#content-3 "3. Akun demo"
+  [link/a] href=#content-4 "4. Penggunaan yang dilarang"
+  [link/a] href=#content-5 "5. Batasan tanggung jawab"
+  [link/a] href=#content-6 "6. Penghentian akun"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+
+===== PAGE tantangan /tantangan [Tantangan-SNTR] =====
+  [button/button] .back-btn.glass-panel " [aria:Go back]"
+  [button/button] .cta-button "Undang teman sekarang"
+  [button/button] .btn-claim "Klaim hadiah"
+
+===== PAGE tarik-dana-1 /tarik-dana [Tarik dana 1-SNTR] =====
+  [link/a] .history-link href=#section-history "Riwayat"
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .change-account-btn "Ganti rekening"
+  [button/button] .submit-btn "Tarik Sekarang"
+
+===== PAGE tarik-dana-2 /tarik-dana/status [Tarik dana 2-SNTR] =====
+  [button/button] .close-btn " [aria:Close]"
+  [button/button] .btn.btn-primary "Kembali ke Beranda"
+  [button/button] .btn.btn-secondary "Lihat Riwayat"
+
+===== PAGE tarik-dana-4 /tarik-dana/4 [Tarik dana 4-SNTR] =====
+  [button/button] .btn-close " [aria:Close]"
+  [button/button] .btn-primary "Kembali ke Beranda"
+  [button/button] .btn-secondary "Lihat Riwayat"
+
+===== PAGE tarik-dana-5 /tarik-dana/5 [Tarik dana 5-SNTR] =====
+  [button/button] .btn-close " [aria:Close]"
+  [button/button] .btn.btn-primary "Tarik Ulang"
+  [button/button] .btn.btn-secondary "Hubungi CS"
+
+===== PAGE tentang-kami-profil /profil/tentang-kami [Tentang kami di profil-SNTR] =====
+
+===== PAGE tentang-kami /tentang-kami [Tentang kami landing page-SNTR] =====
+  [link/a] .btn-primary href=# "Mulai Belajar Gratis"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+
+===== PAGE tim-pengajar /tim-pengajar [Tim pengajar-SNTR] =====
+  [link/a] .breadcrumb-link href=# "Beranda"
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+  [button/button] .btn-primary "Mulai Belajar"
+  [button/button] .btn-primary "Mulai Belajar"
+  [button/button] .btn-primary "Mulai Belajar"
+  [button/button] .btn-primary "Mulai Belajar"
+
+===== PAGE tulis-review /review/tulis [Tulis review-SNTR] =====
+  [button/button] .btn-tulis "Tulis"
+  [button/button] .close-btn
+  [button/button] .submit-btn "Kirim Ulasan"
+  [field/input] type=text ph="Tulis judul singkat"
+  [field/textarea] ph="Tulis ulasanmu di sini..."
+
+===== PAGE ubah-foto-profil /profil/ubah-foto [Ubah foto profil-SNTR] =====
+  [button/button] .back-btn
+  [button/button] .option-btn "Ambil foto Pakai kamera HP kamu"
+  [button/button] .option-btn "Pilih dari galeri Format JPG atau PNG, maks. 5 MB"
+  [button/button] .option-btn.danger "Hapus foto Kembali ke foto bawaan"
+  [button/button] .cancel-btn "Batal"
+
+===== PAGE webinar /webinar [Webinar-SNTR] =====
+  [link/a] href=# "Tentang Kami"
+  [link/a] href=# "Tim Pengajar"
+  [link/a] href=# "Karier"
+  [link/a] href=# "Berita"
+  [link/a] href=# "Materi Edukasi"
+  [link/a] href=# "Akun Demo"
+  [link/a] href=# "Webinar"
+  [link/a] href=# "Kamus Istilah"
+  [link/a] href=# "Pusat Bantuan"
+  [link/a] href=# "FAQ"
+  [link/a] href=# "Hubungi Kami"
+  [link/a] href=# "Laporkan Masalah"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Disclaimer"
+  [link/a] href=# "Kebijakan Konten"
+  [link/a] href=# "Kebijakan Privasi"
+  [link/a] href=# "Syarat & Ketentuan"
+  [link/a] href=# "Kebijakan Cookie"
+  [link/a] href=# "Peta Situs"
+  [button/button] .card-btn "Daftar"
+  [button/button] .card-btn "Daftar"
+  [button/button] .card-btn "Daftar"
+  [button/button] .card-btn "Daftar"
+
+===== OVERLAY login-berhasil [Popup login berhasil-SNTR] =====
+  [button/button] .modal-button "Lanjut ke Beranda"
+  [clickable/div] .modal-button-wrapper "class="modal-button-wrapper""
+
+===== OVERLAY register-gagal [Popup register berhasil-SNTR] =====
+  [button/button] .modal-button "Coba lagi"
+
+===== OVERLAY register-loading [Popup loading register-SNTR] =====
+
+===== OVERLAY lamaran-terkirim [Popup lamaran terkirim-SNTR] =====
+  [button/button] .btn.btn-primary "Kembali ke Karier"
+  [button/button] .btn.btn-secondary "Lihat lowongan lain"
+
+===== OVERLAY popup-beranda [Popup beranda-SNTR] =====
+  [link/a] .link-card href=# "WhatsApp Lorem ipsum dolor sit"
+  [link/a] .link-card href=# "Telegram Lorem ipsum dolor sit"
+  [link/a] .link-card href=# "Saluran Telegram Lorem ipsum dolor sit"
+  [button/button] .btn-close "Tutup"
+
+===== OVERLAY absen-berhasil [Notifikasi absen berhasil-SNTR] =====
+  [button/button] .modal-btn "Oke, Mengerti"
+
+===== OVERLAY logout [Notifikasi logout-SNTR] =====
+  [button/button] .btn.btn-secondary "Batal"
+  [button/button] .btn.btn-primary "Ya, Keluar"
+
+===== OVERLAY lucky-draw [Notifikasi lucky draw-SNTR] =====
+  [button/button] .btn.btn-primary "Putar Lagi"
+  [button/button] .btn.btn-secondary "Tutup"
+
+===== OVERLAY tantangan-sukses [Tantangan sukses-SNTR] =====
+  [button/button] .btn-primary "Oke, Mengerti"

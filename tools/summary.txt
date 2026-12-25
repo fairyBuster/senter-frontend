@@ -1,0 +1,467 @@
+
+== absen-harian (/absen-harian)
+  [link/a] .history-link href=# "Riwayat"
+  [button/button] .back-btn
+  [button/button] .absen-btn "Absen Sekarang"
+  [button/button] .nav-btn
+  [clickable/div] .absen-btn-overlay "class="absen-btn-overlay""
+
+== authenticator (/profil/authenticator)
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .copy-btn "Salin"
+  [button/button] .primary-btn "Hubungkan"
+
+== bahasa (/profil/bahasa)
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .save-btn "Simpan"
+  [clickable/div] .radio-btn.selected "class="radio-btn selected""
+  [clickable/div] .radio-btn "class="radio-btn""
+
+== beranda (/beranda)
+  [link/a] .history-link href=# "Lihat riwayat transaksi"
+  [button/button] .hide-balance-btn
+  [button/button] .btn-primary "Isi ulang"
+  [button/button] .btn-secondary "Tarik saldo"
+  [button/button] .btn-dark-gradient "Lihat persediaan komoditas"
+  [button/button] .btn-light-small "Baca"
+  [button/button] .btn-light-small "Mulai"
+  [clickable/div] .action-btn "class="action-btn""
+  FIELDS: text"Emas sedang ramai dipelajari"
+
+== berita (/berita)
+  [button/button] .newsletter-btn "Langganan"
+  FIELDS: email"Alamat email kamu"
+
+== daftar-webinar (/webinar/daftar)
+  [button/button] .submit-btn type=button "Daftar Sekarang"
+  [icon/img] .dropdown-icon "dropdown"
+  FIELDS: text"Nama kamu", email"Masukkan email aktif", tel"812 3456 7890"
+
+== daftar (/daftar)
+  [link/a] href=# "Syarat Penggunaan"
+  [link/a] href=# "Masuk"
+  [button/button] .btn-primary "Daftar Sekarang"
+  [clickable/div] .checkbox-group "class="checkbox-group""
+  [clickable/div] .checkbox-item "class="checkbox-item""
+  FIELDS: text"Masukkan nomor ponsel", text"Masukkan kode", text"Nama depan", text"Nama belakang", text"Buat username", email"nama@email.com", password"Minimal 8 karakter", text, checkbox, checkbox
+
+== data-pribadi (/profil/data-pribadi)
+  [button/button] .back-btn
+  [button/button] .btn-delete "Hapus"
+  [button/button] .btn-primary "Simpan Perubahan"
+  [clickable/div] .toggle-group "class="toggle-group""
+  [clickable/div] .toggle-option.active "class="toggle-option active""
+  [clickable/div] .toggle-option "class="toggle-option""
+
+== detail-berita-beranda (/beranda/berita)
+  [link/a] .more-articles-link href=# "Artikel lain →"
+  [clickable/div] .back-button "class="back-button""
+
+== detail-berita (/berita/detail)
+
+
+== karir-frontend (/karir/frontend-engineer)
+  [link/a] .job-card href=# "Penulis Materi Edukasi Konten · Remote · Kontrak"
+  [link/a] .job-card href=# "Community Specialist Komunitas · Jakarta · Penuh waktu"
+  [button/button] .btn-primary "Lamar Sekarang"
+  [button/button] .btn-icon
+
+== karir-penulis (/karir/penulis)
+  [link/a] .btn-primary href=# "Lamar Sekarang"
+  [link/a] .job-card href=# "Community Specialist Komunitas · Jakarta · Penuh waktu"
+  [link/a] .job-card href=# "UI/UX Designer Desain · Jakarta · Hybrid · Penuh waktu"
+  [button/button] .btn-icon
+
+== karir-specialist (/karir/specialist)
+  [link/a] .job-card href=# "UI/UX Designer Desain · Jakarta · Hybrid · Penuh waktu"
+  [link/a] .job-card href=# "Frontend Engineer Teknologi · Jakarta · Hybrid · Penuh waktu"
+  [button/button] .btn-primary "Lamar Sekarang"
+  [button/button] .btn-icon
+
+== karir-ui-ux (/karir/ui-ux)
+  [link/a] .job-card href=# "Frontend Engineer Teknologi · Jakarta · Hybrid · Penuh waktu ">"
+  [link/a] .job-card href=# "Penulis Materi Edukasi Konten · Remote · Kontrak ">"
+  [button/button] .btn-primary "Lamar Sekarang"
+  [button/button] .btn-icon
+
+== detail-komoditi (/komoditi/detail)
+  [button/button] .icon-btn
+  [button/button] .time-btn "1J"
+  [button/button] .time-btn.active "1H"
+  [button/button] .time-btn "1M"
+  [button/button] .time-btn "1B"
+  [button/button] .time-btn "1T"
+  [button/button] .time-btn "Semua"
+  [button/button] .primary-btn "Mulai Transaksi"
+
+== detail-teman-lengkap (/detail-teman/lengkap)
+  [button/button] .icon-btn
+
+== detail-teman (/detail-teman)
+  [button/button] .icon-btn
+  [button/button] .copy-btn
+  [button/button] .invite-btn "Undang Teman"
+
+== disclaimer (/disclaimer)
+  [link/a] .toc-link.text-body href=#article-1 "Bukan pialang atau penasihat investasi"
+  [link/a] .toc-link.text-body href=#article-2 "Konten untuk edukasi"
+  [link/a] .toc-link.text-body href=#article-4 "Risiko perdagangan"
+  [link/a] .toc-link.text-body href=#article-5 "Harga dan data"
+
+== faq (/faq)
+
+
+== hubungi-kami (/hubungi-kami)
+  [button/button] .submit-btn type=submit "Kirim Pesan"
+  FIELDS: text"Nama kamu", email"Masukkan email aktif", select, textarea"Tulis pesanmu di sini"
+
+== isi-ulang-1 (/isi-ulang)
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .btn-primary "Lanjut"
+
+== isi-ulang-2 (/isi-ulang/metode)
+  [link/a] .deposit-change href=#section-deposit "Ubah"
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .primary-btn "Lanjut ke Pembayaran"
+
+== isi-ulang-3 (/isi-ulang/qr)
+  [button/button] .back-btn
+  [button/button] .action-btn "Simpan QR"
+  [button/button] .action-btn "Bagikan"
+  [button/button] .btn-primary "Saya Sudah Bayar"
+  [button/button] .btn-secondary "Ganti Metode"
+
+== kontak-bantuan (/bantuan)
+  [link/a] .list-item href=# "CS online Balasan rata-rata 2 menit"
+  [link/a] .list-item href=# "CS Telegram @lorem_cs"
+  [link/a] .list-item href=# "Telepon (021) 0000 0000"
+  [link/a] .list-item href=# "Email cs@lorem.co.id"
+  [link/a] .list-item href=# "Saluran Telegram Info, materi, dan jadwal webinar"
+  [link/a] .list-item href=# "Saluran WhatsApp Kabar terbaru langsung di WhatsApp"
+  [link/a] .list-item href=# "Pusat bantuan Cari jawaban sendiri"
+  [link/a] .list-item href=# "Laporkan masalah Kirim laporan error atau bug"
+  [button/button] .back-btn " [aria:Go back]"
+
+== notifikasi (/notifikasi)
+  [button/button] .back-button " [aria:Go back]"
+
+== chat-bantuan (/bantuan/chat)
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .attach-btn " [aria:Attach file]"
+  [button/button] .send-btn " [aria:Send message]"
+  FIELDS: text"Tulis pesan…"
+
+== ikat-bank-1 (/ikat-bank)
+  [button/button] .back-btn " [aria:Go back]"
+
+== ikat-bank-2 (/ikat-bank/form)
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .submit-btn "Simpan Rekening"
+  [clickable/div] .form-input-wrapper.dropdown "class="form-input-wrapper dropdown""
+
+== ikat-bank-3 (/ikat-bank/verifikasi)
+  [button/button] .icon-btn.back-btn " [aria:Go back]"
+  [button/button] .view-more-btn "Lihat bank lainnya"
+  [button/button] .primary-action-btn "Simpan Rekening"
+  [clickable/div] .dropdown-list "class="dropdown-list""
+  [clickable/div] .dropdown-item.active "class="dropdown-item active""
+  [clickable/div] .dropdown-item "class="dropdown-item""
+
+== kamus-istilah (/kamus-istilah)
+  FIELDS: text"Cari istilah"
+
+== kamus (/kamus)
+  [button/button] .back-btn " [aria:Go back]"
+
+== karir (/karir)
+  [link/a] .job-link href=# "Lihat detail ">"
+  [link/a] .cta-button href=# "Kirim CV"
+
+== keamanan (/profil/keamanan)
+  [button/button] .back-btn
+  [button/button] .primary-btn "Simpan Kata Sandi"
+  [button/button] .secondary-btn "Hubungkan"
+  [clickable/div] .toggle-switch "class="toggle-switch""
+  [clickable/div] .toggle-knob "class="toggle-knob""
+  [clickable/div] .toggle-switch.active "class="toggle-switch active""
+  FIELDS: password, password"Masukkan kata sandi baru", password"Ulangi kata sandi baru"
+
+== kebijakan-cookie (/kebijakan-cookie)
+  [link/a] .toc-link href=#section-1 "Apa itu cookie?"
+  [link/a] .toc-link href=#section-2 "Jenis cookie yang kami gunakan"
+  [link/a] .toc-link href=#section-3 "Cookie pihak ketiga"
+  [link/a] .toc-link href=#section-4 "Mengatur cookie"
+
+== kebijakan-konten (/kebijakan-konten)
+  [link/a] .toc-item href=#article-1 "1. Konten dari Lorem"
+  [link/a] .toc-item href=#article-2 "2. Konten dari pengguna"
+  [link/a] .toc-item href=#article-3 "3. Konten yang tidak diperbolehkan"
+  [link/a] .toc-item href=#article-4 "4. Hak cipta"
+  [link/a] .toc-item href=#article-5 "5. Pelaporan konten"
+
+== kebijakan-privasi-profil (/profil/kebijakan-privasi)
+  [link/a] .back-btn href=#
+
+== kebijakan-privasi (/kebijakan-privasi)
+  [link/a] .toc-item href=#content-1 "1. Data yang kami kumpulkan"
+  [link/a] .toc-item href=#content-2 "2. Cara kami menggunakan data"
+  [link/a] .toc-item href=#content-3 "3. Berbagi data dengan pihak lain"
+  [link/a] .toc-item href=#content-4 "4. Keamanan data"
+  [link/a] .toc-item href=#content-5 "5. Hak kamu"
+  [link/a] .toc-item href=#content-6 "6. Perubahan kebijakan"
+
+== kirim-cv (/karir/kirim-cv)
+  [link/a] href=# "UI/UX Designer"
+  [link/a] .btn-ganti href=# "Ganti"
+  [button/button] .btn-submit type=button "Kirim Lamaran"
+  [clickable/label] .checkbox-container "class="checkbox-container""
+  [clickable/div] .custom-checkbox "class="custom-checkbox""
+  [clickable/span] .checkbox-text "class="checkbox-text""
+  FIELDS: text"Nama lengkap sesuai KTP", email"Masukkan email aktif", tel"812 3456 7890", text"Pilih kota", textarea"Ceritakan singkat tentang dirimu dan alasanmu melamar", text"Pilih", text"Rp"
+
+== komoditas-saya-1 (/komoditas-saya)
+  [clickable/div] .tab-item.active "class="tab-item active""
+  [clickable/div] .tab-item "class="tab-item""
+
+== komoditas-saya-2 (/komoditas-saya/2)
+  [clickable/div] .nav-item.active "class="nav-item active""
+  [clickable/div] .nav-item "class="nav-item""
+
+== komoditi (/komoditi)
+  [button/button] .btn-primary "Isi ulang"
+  [button/button] .btn-secondary "Tarik saldo"
+  [button/button] .btn-action "Lihat instrumen"
+  [clickable/div] .search-btn "class="search-btn""
+
+== konfirmasi-pembayaran (/konfirmasi-pembayaran)
+  [button/button] .back-btn
+  [button/button] .step-btn
+  [button/button] .confirm-btn "Konfirmasi Beli"
+
+== landing (/)
+  [link/a] .btn-primary href=# "Kirim pesan"
+
+== laporkan-masalah (/laporkan-masalah)
+  [button/button] .pill.active "Error / bug"
+  [button/button] .pill "Akun & login"
+  [button/button] .pill "Akun demo"
+  [button/button] .pill "Konten salah"
+  [button/button] .pill "Lainnya"
+  [button/button] .btn-submit "Kirim Laporan"
+  FIELDS: textarea"Contoh: tombol Masuk tidak bisa ditekan setelah captcha digeser", email"Masukkan email kamu"
+
+== login (/login)
+  [link/a] .forgot-password href=# "Lupa kata sandi?"
+  [link/a] .text-blue href=# "Daftar sekarang"
+  [button/button] .btn-submit type=button "Masuk"
+  [icon/img] .icon-md.cursor-pointer "show"
+  [clickable/div] .custom-checkbox "class="custom-checkbox""
+  FIELDS: tel"Masukkan nomor disini", password"Masukkan kata sandi"
+
+== lucky-draw (/lucky-draw)
+  [link/a] .see-all href=# "Lihat semua"
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .grid-item.center-item "PUTAR Sisa 2x gratis"
+
+== undangan-1 (/undangan)
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .copy-btn "Salin link"
+  [button/button] .theme-btn.active "Navy"
+  [button/button] .theme-btn "Grafit"
+  [button/button] .theme-btn "Langit"
+  [button/button] .share-btn "Ikon WhatsApp"
+  [button/button] .share-btn "Ikon Telegram"
+  [button/button] .share-btn "Ikon Instagram"
+  [button/button] .share-btn "Lainnya"
+  [button/button] .btn-secondary "Simpan Gambar"
+  [button/button] .btn-primary "Bagikan"
+
+== undangan-2 (/undangan/tema)
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .copy-btn "Salin link"
+  [button/button] .theme-btn "Navy"
+  [button/button] .theme-btn "Grafit"
+  [button/button] .theme-btn.active "Langit"
+  [button/button] .share-btn "Ikon WhatsApp"
+  [button/button] .share-btn "Ikon Telegram"
+  [button/button] .share-btn "Ikon Instagram"
+  [button/button] .share-btn "Lainnya"
+  [button/button] .btn-secondary "Simpan Gambar"
+  [button/button] .btn-primary "Bagikan"
+
+== undangan-3 (/undangan/bagikan)
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .btn-copy "Salin link"
+  [button/button] .theme-btn "Navy"
+  [button/button] .theme-btn.active "Grafit"
+  [button/button] .theme-btn "Langit"
+  [button/button] .share-item "Ikon WhatsApp"
+  [button/button] .share-item "Ikon Telegram"
+  [button/button] .share-item "Ikon Instagram"
+  [button/button] .share-item "Lainnya"
+  [button/button] .btn-secondary "Simpan Gambar"
+  [button/button] .btn-primary "Bagikan"
+
+== notif-data-tersimpan (/profil/data-pribadi/tersimpan)
+  [button/button] .modal-btn "Oke, Mengerti"
+  [clickable/div] .back-btn "class="back-btn""
+
+== notif-hapus-akun (/profil/hapus-akun)
+  [button/button] .back-btn
+  [button/button] .btn-cancel "Batal"
+  [button/button] .btn-delete "Ya, Hapus"
+  [clickable/label] .modal-checkbox "class="modal-checkbox""
+  [clickable/div] .checkbox-box "class="checkbox-box""
+  [clickable/span] .checkbox-text "class="checkbox-text""
+
+== profil (/profil)
+  [link/a] .link-text.flex-row.items-center.gap-1 href=# "Lihat rank"
+  [link/a] .link-text.flex-row.items-center.gap-1 href=# "Lihat detail"
+  [button/button] .btn-action.btn-white "Isi Ulang"
+  [button/button] .btn-action.btn-glass "Tarik Uang"
+  [button/button] .btn-logout "Keluar"
+
+== pusat-bantuan (/profil/pusat-bantuan)
+  [button/button] .back-button " [aria:Go back]"
+
+== rank (/rank)
+  [clickable/div] .back-btn "class="back-btn""
+
+== review (/review)
+  [button/button] .btn-tulis "Tulis"
+
+== riwayat-bonus (/riwayat/bonus)
+  [button/button] .back-btn " [aria:Go back]"
+
+== riwayat-komoditi (/riwayat/komoditi)
+  [button/button] .btn-back
+
+== riwayat-isi-saldo (/riwayat/isi-saldo)
+  [button/button] .back-btn
+
+== riwayat-kehadiran (/riwayat/kehadiran)
+  [button/button] .back-button " [aria:Go back]"
+
+== riwayat-lainnya (/riwayat/lainnya)
+  [button/button] .back-btn " [aria:Go back]"
+
+== riwayat-referral (/riwayat/referral)
+  [button/button] .back-btn " [aria:Back]"
+
+== riwayat-tarik-dana (/riwayat/tarik-dana)
+  [button/button] .back-btn.glass-card
+
+== riwayat-transaksi (/riwayat)
+  [link/a] .category-card.card-blue href=# "Isi saldo Lihat riwayat"
+  [link/a] .category-card.card-purple href=# "Tarik dana Lihat riwayat"
+  [link/a] .category-card.card-green href=# "Hasil komoditi Lihat riwayat"
+  [link/a] .category-card.card-orange href=# "Referral Lihat riwayat"
+  [link/a] .category-card.card-teal href=# "Kehadiran Lihat riwayat"
+  [link/a] .category-card.card-yellow href=# "Bonus Lihat riwayat"
+  [link/a] .category-card.card-grey.card-offset href=# "Lainnya Lihat riwayat"
+  [button/button] .back-button " [aria:Go back]"
+
+== syarat-ketentuan-profil (/profil/syarat-ketentuan)
+  [link/a] href=#article-1 "1. Tentang layanan"
+  [link/a] href=#article-2 "2. Akun pengguna"
+  [link/a] href=#article-3 "3. Akun demo"
+  [link/a] href=#article-4 "4. Penggunaan yang dilarang"
+  [link/a] href=#article-5 "5. Batasan tanggung jawab"
+  [link/a] href=#article-6 "6. Penghentian akun"
+  [button/button] .back-button " [aria:Go back]"
+
+== syarat-ketentuan (/syarat-ketentuan)
+  [link/a] href=#content-1 "1. Tentang layanan"
+  [link/a] href=#content-2 "2. Akun pengguna"
+  [link/a] href=#content-3 "3. Akun demo"
+  [link/a] href=#content-4 "4. Penggunaan yang dilarang"
+  [link/a] href=#content-5 "5. Batasan tanggung jawab"
+  [link/a] href=#content-6 "6. Penghentian akun"
+
+== tantangan (/tantangan)
+  [button/button] .back-btn.glass-panel " [aria:Go back]"
+  [button/button] .cta-button "Undang teman sekarang"
+  [button/button] .btn-claim "Klaim hadiah"
+
+== tarik-dana-1 (/tarik-dana)
+  [link/a] .history-link href=#section-history "Riwayat"
+  [button/button] .back-btn " [aria:Go back]"
+  [button/button] .change-account-btn "Ganti rekening"
+  [button/button] .submit-btn "Tarik Sekarang"
+
+== tarik-dana-2 (/tarik-dana/status)
+  [button/button] .close-btn " [aria:Close]"
+  [button/button] .btn.btn-primary "Kembali ke Beranda"
+  [button/button] .btn.btn-secondary "Lihat Riwayat"
+
+== tarik-dana-4 (/tarik-dana/4)
+  [button/button] .btn-close " [aria:Close]"
+  [button/button] .btn-primary "Kembali ke Beranda"
+  [button/button] .btn-secondary "Lihat Riwayat"
+
+== tarik-dana-5 (/tarik-dana/5)
+  [button/button] .btn-close " [aria:Close]"
+  [button/button] .btn.btn-primary "Tarik Ulang"
+  [button/button] .btn.btn-secondary "Hubungi CS"
+
+== tentang-kami-profil (/profil/tentang-kami)
+
+
+== tentang-kami (/tentang-kami)
+  [link/a] .btn-primary href=# "Mulai Belajar Gratis"
+
+== tim-pengajar (/tim-pengajar)
+  [button/button] .btn-primary "Mulai Belajar"
+
+== tulis-review (/review/tulis)
+  [button/button] .btn-tulis "Tulis"
+  [button/button] .close-btn
+  [button/button] .submit-btn "Kirim Ulasan"
+  FIELDS: text"Tulis judul singkat", textarea"Tulis ulasanmu di sini..."
+
+== ubah-foto-profil (/profil/ubah-foto)
+  [button/button] .back-btn
+  [button/button] .option-btn "Ambil foto Pakai kamera HP kamu"
+  [button/button] .option-btn "Pilih dari galeri Format JPG atau PNG, maks. 5 MB"
+  [button/button] .option-btn.danger "Hapus foto Kembali ke foto bawaan"
+  [button/button] .cancel-btn "Batal"
+
+== webinar (/webinar)
+  [button/button] .card-btn "Daftar"
+
+
+########## OVERLAYS ##########
+
+== OVERLAY login-berhasil (Popup login berhasil-SNTR)
+  [button/button] .modal-button "Lanjut ke Beranda"
+  [clickable/div] .modal-button-wrapper "class="modal-button-wrapper""
+
+== OVERLAY register-gagal (Popup register berhasil-SNTR)
+  [button/button] .modal-button "Coba lagi"
+
+== OVERLAY register-loading (Popup loading register-SNTR)
+
+
+== OVERLAY lamaran-terkirim (Popup lamaran terkirim-SNTR)
+  [button/button] .btn.btn-primary "Kembali ke Karier"
+  [button/button] .btn.btn-secondary "Lihat lowongan lain"
+
+== OVERLAY popup-beranda (Popup beranda-SNTR)
+  [link/a] .link-card href=# "WhatsApp Lorem ipsum dolor sit"
+  [link/a] .link-card href=# "Telegram Lorem ipsum dolor sit"
+  [link/a] .link-card href=# "Saluran Telegram Lorem ipsum dolor sit"
+  [button/button] .btn-close "Tutup"
+
+== OVERLAY absen-berhasil (Notifikasi absen berhasil-SNTR)
+  [button/button] .modal-btn "Oke, Mengerti"
+
+== OVERLAY logout (Notifikasi logout-SNTR)
+  [button/button] .btn.btn-secondary "Batal"
+  [button/button] .btn.btn-primary "Ya, Keluar"
+
+== OVERLAY lucky-draw (Notifikasi lucky draw-SNTR)
+  [button/button] .btn.btn-primary "Putar Lagi"
+  [button/button] .btn.btn-secondary "Tutup"
+
+== OVERLAY tantangan-sukses (Tantangan sukses-SNTR)
+  [button/button] .btn-primary "Oke, Mengerti"

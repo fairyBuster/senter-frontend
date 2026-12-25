@@ -1,0 +1,1784 @@
+
+== AbsenHarianPage
+  L11 <h1 .page-title> <a href="#" className="history-link">Riwayat</a>
+  L21 <div .hero-card> <div className="hero-content">
+  L26 <h2 .hero-title> <p className="hero-bonus">Bonus hari ke-7: +Rp 100rb</p>
+  L31 <div .absen-btn-overlay> <span>Absen Sekarang</span>
+  L39 <div .calendar-card> 
+  L42 <div .calendar-header> <button className="nav-btn">
+  L47 <h3 .month-title> <p className="today-date">Hari ini, Minggu 13 Des</p>
+  L48 <p .today-date> </div>
+  L56 <div .calendar-legend> <div className="legend-item">
+  L57 <div .legend-item> <div className="legend-dot dot-hadir"></div>
+  L63 <div .legend-item> <div className="legend-dot dot-terlewat"></div>
+  L69 <div .legend-item> <div className="legend-dot dot-tersisa"></div>
+  L88 <div .day.empty> <div className="day hadir">
+  L89 <div .day.hadir> <span className="day-num">1</span>
+  L90 <span .day-num> <div className="day-indicator indicator-hadir"></div>
+  L91 <div .day-indicator.indicator-hadir> </div>
+  L93 <div .day.hadir> <span className="day-num">2</span>
+  L94 <span .day-num> <div className="day-indicator indicator-hadir"></div>
+  L95 <div .day-indicator.indicator-hadir> </div>
+  L97 <div .day.terlewat> <span className="day-num">3</span>
+  L98 <span .day-num> <div className="day-indicator indicator-terlewat"></div>
+  L99 <div .day-indicator.indicator-terlewat> </div>
+  L101 <div .day.hadir> <span className="day-num">4</span>
+  L102 <span .day-num> <div className="day-indicator indicator-hadir"></div>
+  L103 <div .day-indicator.indicator-hadir> </div>
+  L105 <div .day.hadir> <span className="day-num">5</span>
+  L106 <span .day-num> <div className="day-indicator indicator-hadir"></div>
+  L107 <div .day-indicator.indicator-hadir> </div>
+  L109 <div .day.terlewat> <span className="day-num">6</span>
+  L110 <span .day-num> <div className="day-indicator indicator-terlewat"></div>
+  L111 <div .day-indicator.indicator-terlewat> </div>
+  L115 <div .day.hadir> <span className="day-num">7</span>
+  L116 <span .day-num> <div className="day-indicator indicator-hadir"></div>
+  L117 <div .day-indicator.indicator-hadir> </div>
+  L119 <div .day.hadir> <span className="day-num">8</span>
+  L120 <span .day-num> <div className="day-indicator indicator-hadir"></div>
+  L121 <div .day-indicator.indicator-hadir> </div>
+  L123 <div .day.hadir> <span className="day-num">9</span>
+  L124 <span .day-num> <div className="day-indicator indicator-hadir"></div>
+  L125 <div .day-indicator.indicator-hadir> </div>
+  L127 <div .day.hadir> <span className="day-num">10</span>
+  L128 <span .day-num> <div className="day-indicator indicator-hadir"></div>
+  L129 <div .day-indicator.indicator-hadir> </div>
+  L131 <div .day.hadir> <span className="day-num">11</span>
+  L132 <span .day-num> <div className="day-indicator indicator-hadir"></div>
+  L133 <div .day-indicator.indicator-hadir> </div>
+  L135 <div .day.hadir> <span className="day-num">12</span>
+  L136 <span .day-num> <div className="day-indicator indicator-hadir"></div>
+  L137 <div .day-indicator.indicator-hadir> </div>
+  L139 <div .day.today> <span className="day-num">13</span>
+  L140 <span .day-num> <span className="today-label">Hari ini</span>
+  L145 <div .day.future> <div className="day future"><span className="day-num">15</span></div>
+  L146 <div .day.future> <div className="day future"><span className="day-num">16</span></div>
+  L147 <div .day.future> <div className="day future"><span className="day-num">17</span></div>
+  L148 <div .day.future> <div className="day future"><span className="day-num">18</span></div>
+  L149 <div .day.future> <div className="day future"><span className="day-num">19</span></div>
+  L150 <div .day.future> <div className="day future"><span className="day-num">20</span></div>
+  L151 <div .day.future> 
+  L154 <div .day.future> <div className="day future"><span className="day-num">22</span></div>
+  L155 <div .day.future> <div className="day future"><span className="day-num">23</span></div>
+  L156 <div .day.future> <div className="day future"><span className="day-num">24</span></div>
+  L157 <div .day.future> <div className="day future"><span className="day-num">25</span></div>
+  L158 <div .day.future> <div className="day future"><span className="day-num">26</span></div>
+  L159 <div .day.future> <div className="day future"><span className="day-num">27</span></div>
+  L160 <div .day.future> 
+  L163 <div .day.future> <div className="day future"><span className="day-num">29</span></div>
+  L164 <div .day.future> <div className="day future"><span className="day-num">30</span></div>
+  L165 <div .day.future> <div className="day future"><span className="day-num">31</span></div>
+  L166 <div .day.future> <div className="day empty"></div>
+  L167 <div .day.empty> <div className="day empty"></div>
+  L168 <div .day.empty> <div className="day empty"></div>
+  L169 <div .day.empty> </div>
+  L172 <div .calendar-footer> <p>Absen hari ini untuk menutup 7 hari beruntun dan dapat <span classN
+  L180 <h3 .rules-title> <div className="rules-card">
+  L181 <div .rules-card> <p className="rule-text">
+
+== AuthenticatorPage
+  L20 <div .card.step-card> <div className="step-header">
+  L21 <div .step-header> <div className="step-badge">1</div>
+  L22 <div .step-badge> <div className="step-content">
+  L24 <h2 .step-title> <p className="step-desc">Contohnya Google Authenticator atau Microsoft
+  L25 <p .step-desc> </div>
+  L31 <div .card.step2-card> <div className="step-header">
+  L32 <div .step-header> <div className="step-badge">2</div>
+  L33 <div .step-badge> <div className="step-content">
+  L35 <h2 .step-title> <p className="step-desc">Buka aplikasi authenticator, lalu pindai kode
+  L36 <p .step-desc> </div>
+  L55 <div .card.step3-card> <div className="step-header">
+  L56 <div .step-header> <div className="step-badge">3</div>
+  L57 <div .step-badge> <div className="step-content">
+  L59 <h2 .step-title> <p className="step-desc">Ketik kode yang muncul di aplikasi authentica
+  L60 <p .step-desc> </div>
+  L64 <div .code-box.filled> <div className="code-box filled">8</div>
+  L65 <div .code-box.filled> <div className="code-box filled">2</div>
+  L66 <div .code-box.filled> <div className="code-box active"></div>
+  L67 <div .code-box.active> <div className="code-box"></div>
+  L68 <div .code-box> <div className="code-box"></div>
+  L69 <div .code-box> </div>
+  L74 <div .card.note-card> <div className="note-header">
+  L75 <div .note-header> <img src="/images/90_6079.svg" alt="Info" />
+  L77 <span .note-title> </div>
+
+== BahasaPage
+  L18 <div .language-card> {/* Item 1 (Selected) */}
+  L20 <div .language-item.selected> <div className="flag-icon">
+  L31 <div .radio-btn.selected> </div>
+  L34 <div .language-item> <div className="flag-icon">
+  L45 <div .radio-btn> </div>
+  L48 <div .language-item> <div className="flag-icon">
+  L59 <div .radio-btn> </div>
+  L62 <div .language-item> <div className="flag-icon">
+  L73 <div .radio-btn> </div>
+  L76 <div .language-item> <div className="flag-icon">
+  L87 <div .radio-btn> </div>
+  L92 <div .note-card> <div className="note-header">
+  L93 <div .note-header> <img src="/images/89_5692.svg" alt="Info" className="note-icon" />
+  L95 <span .note-title> </div>
+
+== BerandaPage
+  L16 <div .header-actions> <div className="action-icon">
+  L17 <div .action-icon> <img src="/images/3e69dff1231250dd43476e8ce2479241fc1eabd8.png" alt="C
+  L20 <div .action-icon> <img src="/images/694f91a0a511f7de0589855c9fd65b9b374a2966.png" alt="B
+  L23 <div .action-icon.notification> <img src="/images/b3900a08b1525a0e75191c1659f7d38cdb413584.png" alt="A
+  L25 <span .badge> </div>
+  L34 <div .search-bar> <img src="/images/20_266.svg" alt="Search" className="search-icon" />
+  L70 <div .main-balance-card> <div className="main-header">
+  L71 <div .main-header> <span className="main-label">Total keseluruhan</span>
+  L84 <div .main-actions> <button className="btn-primary">Isi ulang</button>
+  L102 <div .onboarding-card> <div className="progress-header">
+  L103 <div .progress-header> <span className="progress-text">Mulai dari sini!</span>
+  L111 <h3 .onboarding-title> <button className="btn-dark-gradient">Lihat persediaan komoditas</butt
+  L123 <div .challenge-card> <div className="challenge-header">
+  L124 <div .challenge-header> <span className="challenge-title">Tantangan harian</span>
+  L125 <span .challenge-title> <img src="/images/20_353.svg" alt="Close" className="close-icon" />
+  L147 <div .widget-card.oil-widget> <div className="widget-header">
+  L148 <div .widget-header> <img src="/images/02e301af1f1502824912a164bb7cd8d9502c7a2a.png" alt="O
+  L150 <span .widget-title> </div>
+  L160 <div .widget-card.kamus-widget> <div className="widget-header kamus-header">
+  L161 <div .widget-header.kamus-header> <span className="widget-title">Kamus singkat</span>
+  L162 <span .widget-title> <img src="/images/20_385.svg" alt="Arrow Right" className="arrow-icon"
+  L166 <div .kamus-actions> <div className="action-btn">
+  L167 <div .action-btn> <img src="/images/e3c6586fdf5054a3f81b62745a1c60a8bbd08bb5.png" alt="A
+  L171 <div .action-btn> <img src="/images/4a2c32708fc8f07520c2d04fa0143387e709a39b.png" alt="K
+  L183 <div .tab.active> <span>Semua</span>
+  L185 <div .tab-indicator> </div>
+  L187 <div .tab> <div className="tab">Analisis</div>
+  L188 <div .tab> <div className="tab">Tips</div>
+  L189 <div .tab> <div className="tab">Lorem</div>
+  L190 <div .tab> </div>
+  L198 <article .article-item> <div className="article-date">
+  L199 <div .article-date> <span className="date-day">08</span>
+  L200 <span .date-day> <span className="date-month">DES</span>
+  L201 <span .date-month> </div>
+  L205 <h4 .article-title> <span className="article-meta">8 menit baca</span>
+  L211 <article .article-item> <div className="article-date">
+  L212 <div .article-date> <span className="date-day">06</span>
+  L213 <span .date-day> <span className="date-month">DES</span>
+  L214 <span .date-month> </div>
+  L218 <h4 .article-title> <span className="article-meta">5 menit baca</span>
+  L224 <article .article-item> <div className="article-date">
+  L225 <div .article-date> <span className="date-day">04</span>
+  L226 <span .date-day> <span className="date-month">DES</span>
+  L227 <span .date-month> </div>
+  L231 <h4 .article-title> <span className="article-meta">7 menit baca</span>
+
+== BeritaPage
+  L17 <h1 .title> </div>
+  L22 <div .tab.active> <span className="tab-text">Semua</span>
+  L23 <span .tab-text> <div className="tab-indicator"></div>
+  L24 <div .tab-indicator> </div>
+  L26 <div .tab> <span className="tab-text">Edukasi</span>
+  L27 <span .tab-text> </div>
+  L29 <div .tab> <span className="tab-text">Analisis</span>
+  L30 <span .tab-text> </div>
+  L32 <div .tab> <span className="tab-text">Tips</span>
+  L33 <span .tab-text> </div>
+  L35 <div .tab> <span className="tab-text">Lorem</span>
+  L36 <span .tab-text> </div>
+  L43 <article .article-card> <div className="article-date">
+  L44 <div .article-date> <span className="date-day">08</span>
+  L45 <span .date-day> <span className="date-month">DES</span>
+  L46 <span .date-month> </div>
+  L50 <h3 .article-title> <span className="article-read-time">8 menit baca</span>
+  L55 <article .article-card> <div className="article-date">
+  L56 <div .article-date> <span className="date-day">06</span>
+  L57 <span .date-day> <span className="date-month">DES</span>
+  L58 <span .date-month> </div>
+  L62 <h3 .article-title> <span className="article-read-time">5 menit baca</span>
+  L67 <article .article-card> <div className="article-date">
+  L68 <div .article-date> <span className="date-day">04</span>
+  L69 <span .date-day> <span className="date-month">DES</span>
+  L70 <span .date-month> </div>
+  L74 <h3 .article-title> <span className="article-read-time">7 menit baca</span>
+  L79 <article .article-card> <div className="article-date">
+  L80 <div .article-date> <span className="date-day">02</span>
+  L81 <span .date-day> <span className="date-month">DES</span>
+  L82 <span .date-month> </div>
+  L86 <h3 .article-title> <span className="article-read-time">4 menit baca</span>
+  L91 <article .article-card> <div className="article-date">
+  L92 <div .article-date> <span className="date-day">28</span>
+  L93 <span .date-day> <span className="date-month">NOV</span>
+  L94 <span .date-month> </div>
+  L98 <h3 .article-title> <span className="article-read-time">3 menit baca</span>
+  L116 <div .newsletter-card> <div className="newsletter-text">
+  L118 <h2 .newsletter-title> <p className="newsletter-desc">Kami kirim rangkuman bacaan pilihan ke 
+  L133 <div .contact-item> <img src="/images/115_4654.svg" alt="Location" className="contact-icon
+  L137 <div .contact-item> <img src="/images/115_4661.svg" alt="Phone" className="contact-icon" /
+  L141 <div .contact-item> <img src="/images/115_4666.svg" alt="Email" className="contact-icon" /
+  L150 <h4 .link-title> <a href="#" className="footer-link">Tentang Kami</a>
+  L157 <h4 .link-title> <a href="#" className="footer-link">Materi Edukasi</a>
+  L164 <h4 .link-title> <a href="#" className="footer-link">Pusat Bantuan</a>
+  L171 <h4 .link-title> <a href="#" className="footer-link">Kebijakan Privasi</a>
+  L180 <span .support-title> <div className="support-logos">
+  L192 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L198 <p .copyright> </div>
+
+== ChatBantuanPage
+  L11 <div .header-top> <button className="back-btn" aria-label="Go back">
+  L18 <div .agent-card> <img src="/images/39440af8662d463b01ab2e6c556309a6eaa666b6.png" alt="R
+
+== DaftarPage
+  L9 <h1 .hero-title> <p className="hero-desc">Belajar perdagangan komoditi dan berlatih lan
+  L14 <div .form-group-title> <div className="form-row">
+  L62 <div .form-group-title> <div className="form-row">
+  L83 <div .form-group-title> <div className="input-group">
+  L120 <div .form-group-title> <div className="checkbox-group">
+  L121 <div .checkbox-group> <div className="checkbox-item">
+  L122 <div .checkbox-item> <input type="checkbox" id="agree1" />
+  L126 <div .checkbox-item> <input type="checkbox" id="agree2" />
+  L134 <p .login-link> </div>
+  L143 <div .contact-item> <img src="/images/121_50.svg" alt="location" />
+  L147 <div .contact-item> <img src="/images/121_57.svg" alt="phone" />
+  L151 <div .contact-item> <img src="/images/121_62.svg" alt="email" />
+  L205 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L211 <p .copyright> </div>
+
+== DaftarWebinarPage
+  L15 <h1 .hero-title> <p className="hero-subtitle">Isi data di bawah, link Zoom akan dikirim
+  L21 <div .webinar-card> <div className="date-badge">
+  L22 <div .date-badge> <span className="date-day">13</span>
+  L23 <span .date-day> <span className="date-month">FEB</span>
+  L24 <span .date-month> </div>
+  L27 <h2 .webinar-title> <p className="webinar-meta">Sab, 19.00 WIB · Online via Zoom</p>
+  L72 <div .form-actions> <button type="button" className="submit-btn">Daftar Sekarang</button>
+  L85 <div .contact-item> <img src="/images/115_4921.svg" alt="Location" className="contact-icon
+  L89 <div .contact-item> <img src="/images/115_4928.svg" alt="Phone" className="contact-icon" /
+  L93 <div .contact-item> <img src="/images/115_4933.svg" alt="Email" className="contact-icon" /
+  L102 <h4 .link-title> <a href="#" className="footer-link">Tentang Kami</a>
+  L109 <h4 .link-title> <a href="#" className="footer-link">Materi Edukasi</a>
+  L116 <h4 .link-title> <a href="#" className="footer-link">Pusat Bantuan</a>
+  L123 <h4 .link-title> <a href="#" className="footer-link">Kebijakan Privasi</a>
+  L132 <p .partners-title> <div className="partners-logos">
+  L144 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L150 <p .copyright> </div>
+
+== DataPribadiPage
+  L16 <div .card.profile-card> <div className="profile-info">
+  L28 <div .profile-date> </div>
+  L32 <div .progress-header> <span className="progress-label">Kelengkapan profil</span>
+  L45 <div .card> <div className="form-group">
+  L71 <div .input-actions> <div className="badge-verified">
+  L72 <div .badge-verified> <img src="/images/83_3473.svg" alt="Verified" />
+  L86 <div .input-actions> <div className="badge-verified">
+  L87 <div .badge-verified> <img src="/images/83_3487.svg" alt="Verified" />
+  L95 <div .info-alert> <div className="icon" style={{ marginTop: '2px' }}><img src="/images/8
+  L103 <div .card> <div className="form-group">
+  L113 <div .toggle-group> <div className="toggle-option active">Laki-laki</div>
+  L114 <div .toggle-option.active> <div className="toggle-option">Perempuan</div>
+  L115 <div .toggle-option> </div>
+  L130 <div .card> <div className="form-group">
+  L195 <div .card.note-card> <div className="note-header">
+  L196 <div .note-header> <div className="icon"><img src="/images/83_3602.svg" alt="Note" /></di
+  L198 <span .note-title> </div>
+  L204 <div .card.delete-card> <div className="delete-info">
+  L206 <div .delete-title> <div className="delete-desc">Semua data, saldo, dan riwayat akan dihap
+
+== DetailBeritaBerandaPage
+  L20 <div .header-gradient> 
+  L24 <h1 .main-title> </div>
+  L54 <div .point-header> <span className="point-number">01</span>
+  L56 <h2 .point-title> </div>
+  L65 <div .point-header> <span className="point-number">02</span>
+  L67 <h2 .point-title> </div>
+  L76 <div .point-header> <span className="point-number">03</span>
+  L78 <h2 .point-title> </div>
+
+== DetailBeritaPage
+  L20 <h1 .title> </div>
+  L27 <span .meta-item> <span className="meta-item">8 MENIT BACA</span>
+  L28 <span .meta-item> </div>
+  L131 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L137 <p .copyright> </div>
+
+== DetailKomoditiPage
+  L13 <div .asset-title> <h1>Emas</h1>
+  L28 <div .badge.positive> </div>
+  L83 <div .detail-item> <span className="detail-label">Modal aktivasi</span>
+  L87 <div .detail-item> <span className="detail-label">Bot tersedia</span>
+  L91 <div .detail-item> <span className="detail-label">Instrumen</span>
+  L95 <div .detail-item> <span className="detail-label">Ukuran lot per transaksi</span>
+  L99 <div .detail-item> <span className="detail-label">Simulasi tertinggi</span>
+  L103 <div .detail-item> <span className="detail-label">Simulasi terendah</span>
+  L107 <div .detail-item> <span className="detail-label">Waktu bot trading</span>
+  L111 <div .detail-item> <span className="detail-label">Mode eksekusi</span>
+  L128 <div .glass-panel.action-panel> <div className="action-info">
+  L129 <div .action-info> <span className="action-label">Beli</span>
+  L130 <span .action-label> <span className="action-price">Rp 2.154.552</span>
+  L131 <span .action-price> </div>
+
+== DetailTemanLengkapPage
+  L14 <div .header-left> <button className="icon-btn">
+  L26 <div .levels-card> <div className="level-row active">
+  L30 <div .level-title> <div className="level-subtitle">Undangan langsung</div>
+  L38 <div .level-title> <div className="level-subtitle">Dari teman level 1</div>
+  L46 <div .level-title> <div className="level-subtitle">Dari teman level 2</div>
+  L55 <div .filter-pill.active> <span className="filter-text">Semua</span>
+  L57 <span .filter-badge> </div>
+  L59 <div .filter-pill> <span className="filter-text">Aktif</span>
+  L61 <span .filter-badge> </div>
+  L63 <div .filter-pill> <span className="filter-text">Belum transaksi</span>
+  L65 <span .filter-badge> </div>
+  L70 <div .user-list-card> {/* Item 1 */}
+  L72 <div .user-item> <div className="user-row-1">
+  L79 <div .user-date> </div>
+  L88 <div .user-item> <div className="user-row-1">
+  L95 <div .user-date> </div>
+  L104 <div .user-item> <div className="user-row-1">
+  L111 <div .user-date> </div>
+  L120 <div .user-item> <div className="user-row-1">
+  L127 <div .user-date> </div>
+  L136 <div .user-item> <div className="user-row-1">
+  L143 <div .user-date> </div>
+  L152 <div .user-item> <div className="user-row-1">
+  L159 <div .user-date> </div>
+
+== DetailTemanPage
+  L16 <div .header-left> <button className="icon-btn">
+  L29 <div .levels-card> 
+  L34 <div .level-title> <div className="level-subtitle">Undangan langsung</div>
+  L43 <div .level-title> <div className="level-subtitle">Dari teman level 1</div>
+  L52 <div .level-title> <div className="level-subtitle">Dari teman level 2</div>
+  L63 <div .invite-card> <img src="/images/c1d55804d7bc038432d6a280fb76c3e25047080c.png" alt="I
+  L67 <h2 .invite-title> <p className="invite-desc">Bagikan kode undangan kamu. Teman yang mend
+
+== DisclaimerPage
+  L20 <div .hero-date-badge> <img src="/images/12_27057.svg" alt="Calendar" className="date-icon" /
+  L28 <div .toc-card> <h2 className="toc-title text-blue">DAFTAR ISI</h2>
+  L31 <li .toc-item> <span className="toc-num text-light">1.</span>
+  L35 <li .toc-item> <span className="toc-num text-light">2.</span>
+  L39 <li .toc-item> <span className="toc-num text-light">3.</span>
+  L43 <li .toc-item> <span className="toc-num text-light">4.</span>
+  L47 <li .toc-item> <span className="toc-num text-light">5.</span>
+  L59 <div .article-header> <span className="article-num text-blue">1.</span>
+  L67 <div .article-header> <span className="article-num text-blue">2.</span>
+  L75 <div .article-header> <span className="article-num text-blue">3.</span>
+  L83 <div .article-header> <span className="article-num text-blue">4.</span>
+  L91 <div .article-header> <span className="article-num text-blue">5.</span>
+  L107 <div .contact-item> <img src="/images/115_5544.svg" alt="Location" className="contact-icon
+  L111 <div .contact-item> <img src="/images/115_5551.svg" alt="Phone" className="contact-icon" /
+  L115 <div .contact-item> <img src="/images/115_5556.svg" alt="Email" className="contact-icon" /
+  L165 <div .bottom-links> <a href="#" className="bottom-link text-footer-link">Kebijakan Privasi
+
+== FaqPage
+  L8 <span .breadcrumb-item> <img src="/images/11_24648.svg" alt=">" className="breadcrumb-separato
+  L10 <span .breadcrumb-item.active> </div>
+  L13 <div .faq-header> <h2 className="faq-subtitle">FAQ</h2>
+  L15 <h1 .faq-title> </div>
+  L19 <div .faq-item> <div className="faq-number">01</div>
+  L27 <div .faq-item> <div className="faq-number">02</div>
+  L35 <div .faq-item> <div className="faq-number">03</div>
+  L43 <div .faq-item> <div className="faq-number">04</div>
+  L51 <div .faq-item> <div className="faq-number">05</div>
+  L59 <div .faq-item> <div className="faq-number">06</div>
+  L67 <div .faq-item> <div className="faq-number">07</div>
+  L83 <div .contact-item> <img src="/images/115_5099.svg" alt="Address" />
+  L87 <div .contact-item> <img src="/images/115_5106.svg" alt="Phone" />
+  L91 <div .contact-item> <img src="/images/115_5111.svg" alt="Email" />
+  L141 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L147 <p .copyright> </div>
+
+== HubungiKamiPage
+  L19 <h1 .hero-title> <p className="hero-subtitle">Pilih cara yang paling nyaman untuk mengh
+  L28 <div .method-card> <img src="/images/31868b9e1834ecfc91206f45d1d19f4e8c955b22.png" alt="L
+  L31 <h3 .method-title> <p className="method-desc">Balasan dalam 5 menit</p>
+  L35 <div .method-card> <img src="/images/d53a3662104e272ccb650a12c9297ceb0606fde3.png" alt="E
+  L38 <h3 .method-title> <p className="method-desc">cs@lorem.co.id</p>
+  L42 <div .method-card> <img src="/images/d8bb703e303ac8005dd624eb6651d232df274e56.png" alt="T
+  L45 <h3 .method-title> <p className="method-desc">(021) 0000 0000</p>
+  L49 <div .method-card> <img src="/images/8d5fafb71f4efdcba31ad7a415025f1362d33f48.png" alt="P
+  L52 <h3 .method-title> <p className="method-desc">Cari jawaban sendiri</p>
+  L60 <span .hours-day> <span className="hours-time">08.00 – 21.00 WIB</span>
+  L64 <span .hours-day> <span className="hours-time">09.00 – 17.00 WIB</span>
+  L74 <h2 .form-title> <form className="contact-form">
+  L110 <div .location-card> <img src="/images/936a6a2104d93c48dc1886070b9a9cdcbde5a263.png" alt="M
+  L113 <h3 .location-title> <p className="location-address">Lorem Tower Lt. 12, Jl. Jend. Sudirman
+  L127 <div .contact-item> <img src="/images/115_5188.svg" alt="Location" className="contact-icon
+  L131 <div .contact-item> <img src="/images/115_5195.svg" alt="Phone" className="contact-icon" /
+  L135 <div .contact-item> <img src="/images/115_5200.svg" alt="Email" className="contact-icon" /
+  L143 <h4 .link-title> <a href="#" className="link-item">Tentang Kami</a>
+  L150 <h4 .link-title> <a href="#" className="link-item">Materi Edukasi</a>
+  L157 <h4 .link-title> <a href="#" className="link-item">Pusat Bantuan</a>
+  L164 <h4 .link-title> <a href="#" className="link-item">Kebijakan Privasi</a>
+  L173 <span .supported-title> <div className="supported-logos">
+  L185 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L191 <p .copyright> </div>
+
+== IkatBank1Page
+  L16 <h1 .page-title> </header>
+  L28 <div .bank-card> <div className="bank-logo-wrapper">
+  L39 <div .badge-primary> </div>
+
+== IkatBank2Page
+  L14 <h1 .page-title> </header>
+  L21 <div .empty-state-card> <img src="/images/d0d03d48dcbafa6144b0f53acdd8b19aa989e704.png" alt="E
+  L24 <h2 .empty-title> <p className="empty-desc">Tambahkan rekening bank atas nama kamu<br />
+  L34 <div .form-card> <div className="form-group">
+  L37 <div .form-input-wrapper.dropdown> <span className="placeholder">Pilih bank</span>
+  L61 <div .note-card> <div className="note-header">
+  L62 <div .note-header> <img src="/images/40_1886.svg" alt="Info" className="info-icon" />
+  L64 <span .note-title> </div>
+
+== IkatBank3Page
+  L22 <div .empty-state-card> <img src="/images/d0d03d48dcbafa6144b0f53acdd8b19aa989e704.png" alt="N
+  L24 <h2 .empty-title> <p className="empty-desc">Tambahkan rekening bank atas nama kamu<br />
+  L46 <div .dropdown-list> <div className="dropdown-item active">
+  L47 <div .dropdown-item.active> <div className="bank-logo-placeholder">Logo</div>
+  L51 <div .dropdown-item> <div className="bank-logo-placeholder">Logo</div>
+  L55 <div .dropdown-item> <div className="bank-logo-placeholder">Logo</div>
+  L59 <div .dropdown-item> <div className="bank-logo-placeholder">Logo</div>
+  L63 <div .dropdown-item> <div className="bank-logo-placeholder">Logo</div>
+  L67 <div .dropdown-item> <div className="bank-logo-placeholder">Logo</div>
+  L98 <div .info-card> <div className="info-header">
+  L99 <div .info-header> <img src="/images/40_2063.svg" alt="Info Icon" className="info-icon" /
+  L101 <h4 .info-title> </div>
+
+== IsiUlang1Page
+  L26 <div .deposit-card> <div className="amount-input">
+  L39 <div .note-card> <div className="note-header">
+  L40 <div .note-header> <img src="/images/31_100.svg" alt="" width="14" height="14" />
+  L42 <span .note-title> </div>
+  L52 <p .action-hint> <button className="btn-primary">Lanjut</button>
+
+== IsiUlang2Page
+  L8 <div .header-blur-1> <div className="header-blur-2"></div>
+  L9 <div .header-blur-2> <img src="/images/6df4a9405b68c7ae85dbe68fca11be708f3b94b7.png" classN
+  L20 <p .header-subtitle> </div>
+  L26 <div .deposit-card> <div className="deposit-info">
+  L38 <div .qris-card> <div className="qris-blur"></div>
+  L44 <h2 .qris-title> <p className="qris-desc">Bayar dari aplikasi bank atau e-wallet apa pu
+  L50 <h3 .coming-soon-title> 
+  L52 <div .method-card-disabled> <img src="/images/26405a3544c974a2f219da9d4ca315e4c1726d9d.png" alt="V
+  L55 <span .badge-segera> </div>
+  L58 <div .method-card-disabled> <img src="/images/53d034b4bdae4e3830cb2546ef568db113c9b7eb.png" alt="E
+  L61 <span .badge-segera> </div>
+  L69 <div .info-card> <div className="info-header">
+  L70 <div .info-header> <img src="/images/31_267.svg" alt="" />
+
+== IsiUlang3Page
+  L27 <div .amount-card> <span className="label">Nominal deposit</span>
+  L37 <div .qr-actions> <button className="action-btn">
+  L49 <div .instructions-card> <div className="inst-header">
+  L50 <div .inst-header> <div className="inst-title-group">
+  L64 <span .step-num> <p>Buka aplikasi bank atau e-wallet yang mendukung QRIS.</p>
+  L68 <span .step-num> <p>Pilih menu scan atau bayar QR, lalu arahkan ke kode di atas.</p>
+  L72 <span .step-num> <p>Cek nominal Rp 5.000.000, lalu konfirmasi pembayaran.</p>
+  L76 <span .step-num> <p>Saldo masuk otomatis setelah pembayaran berhasil.</p>
+
+== KamusIstilahPage
+  L12 <div .page-title> <span className="subtitle">Kamus Istilah</span>
+  L19 <div .search-bar> <img src="/images/11_25274.svg" alt="Search" />
+  L26 <div .glossary-card> <h3>Komoditi</h3>
+  L30 <div .glossary-card> <h3>Bid</h3>
+  L34 <div .glossary-card> <h3>Ask</h3>
+  L38 <div .glossary-card> <h3>Spread</h3>
+  L42 <div .glossary-card> <h3>Lot</h3>
+  L46 <div .glossary-card> <h3>Stop loss</h3>
+  L50 <div .glossary-card> <h3>Take profit</h3>
+  L54 <div .glossary-card> <h3>Posisi beli</h3>
+  L58 <div .glossary-card> <h3>Posisi jual</h3>
+  L62 <div .glossary-card> <h3>Margin</h3>
+  L66 <div .glossary-card> <h3>Leverage</h3>
+  L70 <div .glossary-card> <h3>Kontrak berjangka</h3>
+  L74 <div .glossary-card> <h3>Candlestick</h3>
+  L78 <div .glossary-card> <h3>Tren</h3>
+  L82 <div .glossary-card> <h3>Volatilitas</h3>
+  L86 <div .glossary-card> <h3>Likuiditas</h3>
+  L90 <div .glossary-card> <h3>Analisis teknikal</h3>
+  L94 <div .glossary-card> <h3>Analisis fundamental</h3>
+  L98 <div .glossary-card> <h3>Akun demo</h3>
+  L102 <div .glossary-card> <h3>Dana virtual</h3>
+  L114 <div .contact-item> <img src="/images/115_5010.svg" alt="Address" />
+  L118 <div .contact-item> <img src="/images/115_5017.svg" alt="Phone" />
+  L122 <div .contact-item> <img src="/images/115_5022.svg" alt="Email" />
+  L171 <div .bottom-links> <div className="links-row">
+  L178 <p .copyright> </div>
+
+== KamusPage
+  L15 <div .hero-card> <div className="hero-content">
+  L17 <h2 .hero-title> <p className="hero-desc">Penjelasan singkat dan mudah dipahami, langsu
+  L24 <div .list-header> <h3 className="list-header-title">100 penjelasan singkat</h3>
+  L28 <article .list-item> <div className="item-number">001</div>
+  L29 <div .item-number> <div className="item-content">
+  L31 <span .item-tag> <h4 className="item-title">Apa itu komoditi?</h4>
+  L32 <h4 .item-title> <p className="item-desc">Komoditi adalah barang mentah yang diperdagan
+  L33 <p .item-desc> </div>
+  L37 <article .list-item> <div className="item-number">002</div>
+  L38 <div .item-number> <div className="item-content">
+  L40 <span .item-tag> <h4 className="item-title">Kenapa orang trading komoditi?</h4>
+  L41 <h4 .item-title> <p className="item-desc">Sebagian untuk lindung nilai, misalnya produs
+  L42 <p .item-desc> </div>
+  L46 <article .list-item> <div className="item-number">003</div>
+  L47 <div .item-number> <div className="item-content">
+  L49 <span .item-tag> <h4 className="item-title">Apa itu akun demo?</h4>
+  L50 <h4 .item-title> <p className="item-desc">Akun latihan dengan dana virtual. Kamu bisa m
+  L51 <p .item-desc> </div>
+  L55 <article .list-item> <div className="item-number">004</div>
+  L56 <div .item-number> <div className="item-content">
+  L58 <span .item-tag> <h4 className="item-title">Mengenal lot dan satuan</h4>
+  L59 <h4 .item-title> <p className="item-desc">Lot adalah ukuran transaksi. Tiap komoditi pu
+  L60 <p .item-desc> </div>
+  L64 <article .list-item> <div className="item-number">005</div>
+  L65 <div .item-number> <div className="item-content">
+  L67 <span .item-tag> <h4 className="item-title">Apa itu harga spot?</h4>
+  L68 <h4 .item-title> <p className="item-desc">Harga spot adalah harga untuk transaksi saat 
+  L69 <p .item-desc> </div>
+  L73 <article .list-item> <div className="item-number">006</div>
+  L74 <div .item-number> <div className="item-content">
+  L76 <span .item-tag> <h4 className="item-title">Apa itu kontrak berjangka?</h4>
+  L77 <h4 .item-title> <p className="item-desc">Kesepakatan jual beli komoditi dengan harga y
+  L78 <p .item-desc> </div>
+  L82 <article .list-item> <div className="item-number">007</div>
+  L83 <div .item-number> <div className="item-content">
+  L85 <span .item-tag> <h4 className="item-title">Jam perdagangan komoditi</h4>
+  L86 <h4 .item-title> <p className="item-desc">Banyak pasar komoditi buka hampir 24 jam di h
+  L87 <p .item-desc> </div>
+  L91 <article .list-item> <div className="item-number">008</div>
+  L92 <div .item-number> <div className="item-content">
+  L94 <span .item-tag> <h4 className="item-title">Apa itu volatilitas?</h4>
+  L95 <h4 .item-title> <p className="item-desc">Volatilitas menunjukkan seberapa besar harga 
+  L96 <p .item-desc> </div>
+  L100 <article .list-item> <div className="item-number">009</div>
+  L101 <div .item-number> <div className="item-content">
+  L103 <span .item-tag> <h4 className="item-title">Apa itu bursa komoditi?</h4>
+  L104 <h4 .item-title> <p className="item-desc">Tempat resmi jual beli kontrak komoditi. Burs
+  L105 <p .item-desc> </div>
+  L109 <article .list-item> <div className="item-number">010</div>
+  L110 <div .item-number> <div className="item-content">
+  L112 <span .item-tag> <h4 className="item-title">Apa itu likuiditas?</h4>
+  L113 <h4 .item-title> <p className="item-desc">Likuiditas menunjukkan seberapa mudah sebuah 
+  L114 <p .item-desc> </div>
+  L118 <article .list-item> <div className="item-number">015</div>
+  L119 <div .item-number> <div className="item-content">
+  L121 <span .item-tag> <h4 className="item-title">Kenapa harga emas naik turun?</h4>
+  L122 <h4 .item-title> <p className="item-desc">Emas dicari saat ekonomi tidak pasti. Hargany
+  L123 <p .item-desc> </div>
+  L127 <article .list-item> <div className="item-number">025</div>
+  L128 <div .item-number> <div className="item-content">
+  L130 <span .item-tag> <h4 className="item-title">Mengenal minyak WTI dan Brent</h4>
+  L131 <h4 .item-title> <p className="item-desc">WTI berasal dari Amerika, Brent dari Laut Uta
+  L132 <p .item-desc> </div>
+  L136 <article .list-item> <div className="item-number">037</div>
+  L137 <div .item-number> <div className="item-content">
+  L139 <span .item-tag> <h4 className="item-title">Cuaca dan harga kopi</h4>
+  L140 <h4 .item-title> <p className="item-desc">Kemarau atau hujan berlebih di negara produse
+  L141 <p .item-desc> </div>
+  L145 <article .list-item> <div className="item-number">047</div>
+  L146 <div .item-number> <div className="item-content">
+  L148 <span .item-tag> <h4 className="item-title">Cara membaca candlestick</h4>
+  L149 <h4 .item-title> <p className="item-desc">Satu lilin menunjukkan harga buka, tutup, ter
+  L150 <p .item-desc> </div>
+  L154 <article .list-item> <div className="item-number">063</div>
+  L155 <div .item-number> <div className="item-content">
+  L157 <span .item-tag> <h4 className="item-title">Pola doji</h4>
+  L158 <h4 .item-title> <p className="item-desc">Lilin dengan harga buka dan tutup hampir sama
+  L159 <p .item-desc> </div>
+  L163 <article .list-item> <div className="item-number">070</div>
+  L164 <div .item-number> <div className="item-content">
+  L166 <span .item-tag> <h4 className="item-title">Apa itu analisis fundamental?</h4>
+  L167 <h4 .item-title> <p className="item-desc">Cara menilai harga dari faktor ekonomi sepert
+  L168 <p .item-desc> </div>
+  L172 <article .list-item> <div className="item-number">085</div>
+  L173 <div .item-number> <div className="item-content">
+  L175 <span .item-tag> <h4 className="item-title">Takut ketinggalan (FOMO)</h4>
+  L176 <h4 .item-title> <p className="item-desc">Ikut masuk karena harga sudah naik tinggi ser
+  L177 <p .item-desc> </div>
+
+== KarirFrontendPage
+  L35 <div .summary-item> <span className="summary-label text-slate-400 text-sm">Pengalaman</spa
+  L39 <div .summary-item> <span className="summary-label text-slate-400 text-sm">Gaji</span>
+  L43 <div .summary-item> <span className="summary-label text-slate-400 text-sm">Pendidikan</spa
+  L47 <div .summary-item> <span className="summary-label text-slate-400 text-sm">Batas lamaran</
+  L150 <div .timeline-item> <div className="timeline-left">
+  L160 <div .timeline-item> <div className="timeline-left">
+  L170 <div .timeline-item> <div className="timeline-left">
+  L180 <div .timeline-item> <div className="timeline-left">
+  L192 <div .apply-card> <div className="apply-actions">
+  L193 <div .apply-actions> <button className="btn-primary">Lamar Sekarang</button>
+  L203 <div .job-cards> <a href="#" className="job-card">
+  L205 <div .job-card-content> <h3 className="text-slate-900 font-bold text-base">Penulis Materi Eduk
+  L212 <div .job-card-content> <h3 className="text-slate-900 font-bold text-base">Community Specialis
+  L228 <div .contact-item> <img src="/images/115_3100.svg" alt="address" />
+  L232 <div .contact-item> <img src="/images/115_3107.svg" alt="phone" />
+  L236 <div .contact-item> <img src="/images/115_3112.svg" alt="email" />
+  L289 <div .bottom-links> <a href="#" className="text-slate-500 text-sm">Kebijakan Privasi</a>
+
+== KarirPage
+  L15 <h1 .hero-title> </div>
+  L24 <div .feature-card> <div className="feature-icon-wrapper">
+  L28 <h3 .feature-title> <p className="feature-desc">Atur jadwal kerja dari kantor atau rumah.<
+  L31 <div .feature-card> <div className="feature-icon-wrapper">
+  L35 <h3 .feature-title> <p className="feature-desc">Perlindungan untuk kamu dan keluarga.</p>
+  L38 <div .feature-card> <div className="feature-icon-wrapper">
+  L42 <h3 .feature-title> <p className="feature-desc">Dana pelatihan dan sertifikasi tiap tahun.
+  L45 <div .feature-card> <div className="feature-icon-wrapper">
+  L49 <h3 .feature-title> <p className="feature-desc">Budaya kerja terbuka dan saling membantu.<
+  L55 <div .jobs-header> <h2 className="section-title">Lowongan tersedia</h2>
+  L61 <div .filter-pill.active> <div className="filter-pill">Desain</div>
+  L62 <div .filter-pill> <div className="filter-pill">Teknologi</div>
+  L63 <div .filter-pill> <div className="filter-pill">Konten</div>
+  L64 <div .filter-pill> </div>
+  L68 <div .job-card> <div className="job-card-header">
+  L69 <div .job-card-header> <h3 className="job-title">UI/UX Designer</h3>
+  L70 <h3 .job-title> <span className="job-badge">BARU</span>
+  L71 <span .job-badge> </div>
+  L74 <div .job-meta-item> <img src="/images/11_20212.svg" alt="Kategori" />
+  L78 <div .job-meta-item> <img src="/images/11_20217.svg" alt="Lokasi" />
+  L82 <div .job-meta-item> <img src="/images/11_20222.svg" alt="Tipe" />
+  L87 <div .job-card-footer> <span className="job-posted">Diposting 2 hari lalu</span>
+  L96 <div .job-card> <div className="job-card-header">
+  L97 <div .job-card-header> <h3 className="job-title">Frontend Engineer</h3>
+  L98 <h3 .job-title> </div>
+  L101 <div .job-meta-item> <img src="/images/11_20238.svg" alt="Kategori" />
+  L105 <div .job-meta-item> <img src="/images/11_20243.svg" alt="Lokasi" />
+  L109 <div .job-meta-item> <img src="/images/11_20248.svg" alt="Tipe" />
+  L114 <div .job-card-footer> <span className="job-posted">Diposting 5 hari lalu</span>
+  L123 <div .job-card> <div className="job-card-header">
+  L124 <div .job-card-header> <h3 className="job-title">Penulis Materi Edukasi</h3>
+  L125 <h3 .job-title> </div>
+  L128 <div .job-meta-item> <img src="/images/11_20264.svg" alt="Kategori" />
+  L132 <div .job-meta-item> <img src="/images/11_20269.svg" alt="Lokasi" />
+  L136 <div .job-meta-item> <img src="/images/11_20274.svg" alt="Tipe" />
+  L141 <div .job-card-footer> <span className="job-posted">Diposting 1 minggu lalu</span>
+  L150 <div .job-card> <div className="job-card-header">
+  L151 <div .job-card-header> <h3 className="job-title">Community Specialist</h3>
+  L152 <h3 .job-title> </div>
+  L155 <div .job-meta-item> <img src="/images/11_20290.svg" alt="Kategori" />
+  L159 <div .job-meta-item> <img src="/images/11_20295.svg" alt="Lokasi" />
+  L163 <div .job-meta-item> <img src="/images/11_20300.svg" alt="Tipe" />
+  L168 <div .job-card-footer> <span className="job-posted">Diposting 2 minggu lalu</span>
+  L179 <div .cta-card> <h2 className="cta-title">Belum ada posisi yang cocok?</h2>
+  L180 <h2 .cta-title> <p className="cta-desc">Kirim CV kamu, kami akan menghubungi saat ada 
+  L191 <div .contact-item> <img src="/images/115_2922.svg" alt="Location" />
+  L195 <div .contact-item> <img src="/images/115_2929.svg" alt="Phone" />
+  L199 <div .contact-item> <img src="/images/115_2934.svg" alt="Email" />
+  L249 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L255 <p .copyright> </div>
+
+== KarirPenulisPage
+  L16 <div .job-header> <h1 className="text-h1">Penulis Materi Edukasi</h1>
+  L149 <div .process-step> <div className="step-indicator">
+  L150 <div .step-indicator> <div className="step-circle">1</div>
+  L151 <div .step-circle> <div className="step-line"></div>
+  L152 <div .step-line> </div>
+  L160 <div .process-step> <div className="step-indicator">
+  L161 <div .step-indicator> <div className="step-circle">2</div>
+  L162 <div .step-circle> <div className="step-line"></div>
+  L163 <div .step-line> </div>
+  L171 <div .process-step> <div className="step-indicator">
+  L172 <div .step-indicator> <div className="step-circle">3</div>
+  L173 <div .step-circle> <div className="step-line"></div>
+  L174 <div .step-line> </div>
+  L182 <div .process-step> <div className="step-indicator">
+  L183 <div .step-indicator> <div className="step-circle">4</div>
+  L184 <div .step-circle> <div className="step-line"></div>
+  L185 <div .step-line> </div>
+  L196 <div .apply-card> <div className="apply-actions">
+  L197 <div .apply-actions> <a href="#" className="btn-primary">Lamar Sekarang</a>
+  L213 <div .job-card-content> <h4 className="text-h4">Community Specialist</h4>
+  L221 <div .job-card-content> <h4 className="text-h4">UI/UX Designer</h4>
+  L236 <div .contact-item> <img src="/images/115_3011.svg" alt="location" />
+  L240 <div .contact-item> <img src="/images/115_3018.svg" alt="phone" />
+  L244 <div .contact-item> <img src="/images/115_3023.svg" alt="email" />
+  L295 <div .bottom-links> <a href="#" className="text-small-dark">Kebijakan Privasi</a>
+
+== KarirSpecialistPage
+  L8 <span .breadcrumb-item> <img src="/images/11_22405.svg" alt=">" className="breadcrumb-icon" />
+  L10 <span .breadcrumb-item> <img src="/images/11_22408.svg" alt=">" className="breadcrumb-icon" />
+  L12 <span .breadcrumb-item.active> </div>
+  L17 <h1 .job-title> <div className="job-tags">
+  L38 <div .summary-item> <span className="summary-label">Pengalaman</span>
+  L42 <div .summary-item> <span className="summary-label">Gaji</span>
+  L46 <div .summary-item> <span className="summary-label">Pendidikan</span>
+  L50 <div .summary-item> <span className="summary-label">Batas lamaran</span>
+  L67 <div .bullet-item> <div className="bullet-icon-wrapper"><div className="bullet-dot"></div
+  L71 <div .bullet-item> <div className="bullet-icon-wrapper"><div className="bullet-dot"></div
+  L75 <div .bullet-item> <div className="bullet-icon-wrapper"><div className="bullet-dot"></div
+  L79 <div .bullet-item> <div className="bullet-icon-wrapper"><div className="bullet-dot"></div
+  L90 <div .bullet-item> <div className="check-icon-wrapper">
+  L96 <div .bullet-item> <div className="check-icon-wrapper">
+  L102 <div .bullet-item> <div className="check-icon-wrapper">
+  L108 <div .bullet-item> <div className="check-icon-wrapper">
+  L121 <div .bullet-item> <div className="bullet-icon-wrapper"><div className="bullet-dot"></div
+  L125 <div .bullet-item> <div className="bullet-icon-wrapper"><div className="bullet-dot"></div
+  L160 <div .process-step> <div className="step-indicator">
+  L161 <div .step-indicator> <div className="step-number">1</div>
+  L162 <div .step-number> <div className="step-line"></div>
+  L163 <div .step-line> </div>
+  L166 <h3 .step-title> <p className="step-desc">CV akan kami tinjau dalam 7 hari kerja.</p>
+  L167 <p .step-desc> </div>
+  L171 <div .process-step> <div className="step-indicator">
+  L172 <div .step-indicator> <div className="step-number">2</div>
+  L173 <div .step-number> <div className="step-line"></div>
+  L174 <div .step-line> </div>
+  L177 <h3 .step-title> <p className="step-desc">Ngobrol santai dengan tim HR selama 30 menit.
+  L178 <p .step-desc> </div>
+  L182 <div .process-step> <div className="step-indicator">
+  L183 <div .step-indicator> <div className="step-number">3</div>
+  L184 <div .step-number> <div className="step-line"></div>
+  L185 <div .step-line> </div>
+  L188 <h3 .step-title> <p className="step-desc">Menjawab beberapa contoh pertanyaan anggota k
+  L189 <p .step-desc> </div>
+  L193 <div .process-step> <div className="step-indicator">
+  L194 <div .step-indicator> <div className="step-number">4</div>
+  L195 <div .step-number> </div>
+  L198 <h3 .step-title> <p className="step-desc">Bertemu tim komunitas dan produk.</p>
+  L199 <p .step-desc> </div>
+  L208 <div .apply-card> <div className="apply-buttons">
+  L223 <div .job-card-content> <h3 className="job-card-title">UI/UX Designer</h3>
+  L224 <h3 .job-card-title> <p className="job-card-meta">Desain · Jakarta · Hybrid · Penuh waktu</
+  L225 <p .job-card-meta> </div>
+  L231 <div .job-card-content> <h3 className="job-card-title">Frontend Engineer</h3>
+  L232 <h3 .job-card-title> <p className="job-card-meta">Teknologi · Jakarta · Hybrid · Penuh wakt
+  L233 <p .job-card-meta> </div>
+  L246 <div .contact-item> <img src="/images/115_3189.svg" alt="location" />
+  L250 <div .contact-item> <img src="/images/115_3196.svg" alt="phone" />
+  L254 <div .contact-item> <img src="/images/115_3201.svg" alt="email" />
+  L261 <div .footer-link-group> <h4 className="link-group-title">Perusahaan</h4>
+  L262 <h4 .link-group-title> <a href="#">Tentang Kami</a>
+  L268 <div .footer-link-group> <h4 className="link-group-title">Belajar</h4>
+  L269 <h4 .link-group-title> <a href="#">Materi Edukasi</a>
+  L275 <div .footer-link-group> <h4 className="link-group-title">Bantuan</h4>
+  L276 <h4 .link-group-title> <a href="#">Pusat Bantuan</a>
+  L282 <div .footer-link-group> <h4 className="link-group-title">Legal</h4>
+  L283 <h4 .link-group-title> <a href="#">Kebijakan Privasi</a>
+  L292 <p .supported-title> <div className="supported-logos">
+  L304 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L310 <p .copyright> </div>
+
+== KarirUiUxPage
+  L35 <div .grid-item.border-right.border-bottom> <span className="label">Pengalaman</span>
+  L39 <div .grid-item.border-bottom> <span className="label">Gaji</span>
+  L43 <div .grid-item.border-right> <span className="label">Pendidikan</span>
+  L47 <div .grid-item> <span className="label">Batas lamaran</span>
+  L148 <div .timeline-item> <div className="timeline-indicator">
+  L158 <div .timeline-item> <div className="timeline-indicator">
+  L168 <div .timeline-item> <div className="timeline-indicator">
+  L178 <div .timeline-item> <div className="timeline-indicator">
+  L190 <div .apply-card> <div className="actions">
+  L191 <div .actions> <button className="btn-primary">Lamar Sekarang</button>
+  L230 <div .contact-item> <div className="icon-wrapper"><img src="/images/115_3278.svg" alt="add
+  L234 <div .contact-item> <div className="icon-wrapper"><img src="/images/115_3285.svg" alt="pho
+  L238 <div .contact-item> <div className="icon-wrapper"><img src="/images/115_3290.svg" alt="ema
+  L288 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L294 <p .copyright> </div>
+
+== KeamananPage
+  L11 <h1 .page-title> </div>
+  L18 <div .status-card> <div className="status-header">
+  L19 <div .status-header> <img src="/images/86697760dae97ae7b2ea08480b96c3af7fbf3034.png" alt="L
+  L39 <div .card> <div className="input-group">
+  L70 <div .card.list-card> <div className="list-item">
+  L71 <div .list-item> <div className="item-icon">
+  L72 <div .item-icon> <img src="/images/90_5892.svg" alt="Hide Balance" />
+  L75 <div .item-text> <span className="item-title">Sembunyikan saldo</span>
+  L76 <span .item-title> <span className="item-desc">Saldo disamarkan di beranda</span>
+  L77 <span .item-desc> </div>
+  L79 <div .toggle-switch> <div className="toggle-knob"></div>
+  L80 <div .toggle-knob> </div>
+  L83 <div .list-item> <div className="item-icon">
+  L84 <div .item-icon> <img src="/images/90_5904.svg" alt="Hide Username" />
+  L87 <div .item-text> <span className="item-title">Sembunyikan username</span>
+  L88 <span .item-title> <span className="item-desc">Tampil lo***um di ulasan publik</span>
+  L89 <span .item-desc> </div>
+  L91 <div .toggle-switch.active> <div className="toggle-knob"></div>
+  L92 <div .toggle-knob> </div>
+  L95 <div .list-item> <div className="item-icon">
+  L96 <div .item-icon> <img src="/images/90_5916.svg" alt="Authenticator" />
+  L99 <div .item-text> <span className="item-title">Authenticator</span>
+  L100 <span .item-title> <span className="item-desc">Belum terhubung</span>
+  L101 <span .item-desc> </div>
+  L110 <div .card.note-card> <div className="note-header">
+  L111 <div .note-header> <img src="/images/90_5929.svg" alt="Info" />
+
+== KebijakanCookiePage
+  L17 <div .page-header> <div className="header-content">
+  L33 <div .toc-card> <h3 className="toc-title text-blue">DAFTAR ISI</h3>
+  L115 <div .contact-item> <img src="/images/115_5722.svg" alt="Address" />
+  L119 <div .contact-item> <img src="/images/115_5729.svg" alt="Phone" />
+  L123 <div .contact-item> <img src="/images/115_5734.svg" alt="Email" />
+  L161 <span .support-title> <div className="support-logos">
+  L174 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L180 <p .copyright> </div>
+
+== KebijakanKontenPage
+  L15 <h1 .title> <p className="description">Aturan tentang konten yang dibuat oleh Lore
+  L18 <div .last-updated-badge> <img src="/images/22_2096.svg" alt="Calendar" className="calendar-icon
+  L26 <div .toc-card> <h3 className="toc-title">DAFTAR ISI</h3>
+  L27 <h3 .toc-title> <div className="toc-list">
+  L119 <div .contact-item> <img src="/images/115_5633.svg" alt="Location" className="contact-icon
+  L123 <div .contact-item> <img src="/images/115_5640.svg" alt="Phone" className="contact-icon" /
+  L127 <div .contact-item> <img src="/images/115_5645.svg" alt="Email" className="contact-icon" /
+  L172 <div .disclaimer-card> <p>Disclaimer: Commodity trading involves the risk of financial loss. 
+  L177 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L183 <p .copyright> </div>
+
+== KebijakanPrivasiPage
+  L16 <h1 .hero-title> <p className="hero-desc">Kami menghargai privasimu. Halaman ini menjel
+  L19 <div .hero-date> <img src="/images/11_23404.svg" alt="Calendar" />
+  L25 <div .toc-card> <div className="toc-title">DAFTAR ISI</div>
+  L26 <div .toc-title> <div className="toc-list">
+  L63 <span .custom-list-text> <li><span className="custom-list-text">Aktivitas belajar dan riwayat l
+  L64 <span .custom-list-text> <li><span className="custom-list-text">Informasi perangkat dan cara ka
+  L65 <span .custom-list-text> </ul>
+  L75 <span .custom-list-text> <li><span className="custom-list-text">Menyesuaikan materi belajar den
+  L76 <span .custom-list-text> <li><span className="custom-list-text">Mengirim informasi penting terk
+  L77 <span .custom-list-text> <li><span className="custom-list-text">Meningkatkan kualitas dan keama
+  L78 <span .custom-list-text> </ul>
+  L104 <span .custom-list-text> <li><span className="custom-list-text">Meminta penghapusan akun dan da
+  L105 <span .custom-list-text> <li><span className="custom-list-text">Berhenti menerima email informa
+  L106 <span .custom-list-text> </ul>
+  L124 <div .contact-item> <img src="/images/115_5366.svg" alt="Address" />
+  L128 <div .contact-item> <img src="/images/115_5373.svg" alt="Phone" />
+  L132 <div .contact-item> <img src="/images/115_5378.svg" alt="Email" />
+  L140 <h4 .footer-link-title> <a href="#">Tentang Kami</a>
+  L147 <h4 .footer-link-title> <a href="#">Materi Edukasi</a>
+  L154 <h4 .footer-link-title> <a href="#">Pusat Bantuan</a>
+  L161 <h4 .footer-link-title> <a href="#">Kebijakan Privasi</a>
+  L170 <span .footer-supported-title> <div className="footer-supported-logos">
+  L182 <div .footer-bottom-links> <a href="#">Kebijakan Privasi</a>
+  L188 <div .footer-copyright> © 2026 PT Sentra Komoditas Indonesia. Hak cipta dilindungi.
+
+== KebijakanPrivasiProfilPage
+  L12 <span .badge-text> <h1 className="main-title">Kebijakan <span className="highlight">Priva
+  L13 <h1 .main-title> <p className="desc">Kami menghargai privasimu. Halaman ini menjelaskan
+  L15 <div .date-info> <img src="/images/90_6552.svg" alt="Calendar" />
+  L57 <h3 .block-title> <p className="block-text">Kami mengumpulkan data yang kamu berikan saa
+  L62 <span .list-text> </li>
+  L66 <span .list-text> </li>
+  L70 <span .list-text> </li>
+  L76 <h3 .block-title> <ul className="block-list">
+  L80 <span .list-text> </li>
+  L84 <span .list-text> </li>
+  L88 <span .list-text> </li>
+  L92 <span .list-text> </li>
+  L98 <h3 .block-title> <p className="block-text">Kami tidak menjual data pribadimu. Data hany
+  L103 <h3 .block-title> <p className="block-text">Kami menjaga data dengan langkah keamanan ya
+  L108 <h3 .block-title> <ul className="block-list">
+  L112 <span .list-text> </li>
+  L116 <span .list-text> </li>
+  L120 <span .list-text> </li>
+  L126 <h3 .block-title> <p className="block-text">Kebijakan ini dapat diperbarui sewaktu-waktu
+
+== KirimCvPage
+  L16 <div .hero-title> <h1>Lamar posisi ini</h1>
+  L21 <div .job-card> <div className="job-info">
+  L117 <div .custom-checkbox> <span className="checkbox-text">Saya menyatakan data yang saya isi ben
+  L118 <span .checkbox-text> </label>
+  L138 <div .contact-item> <img src="/images/115_3367.svg" alt="location" />
+  L142 <div .contact-item> <img src="/images/115_3374.svg" alt="phone" />
+  L146 <div .contact-item> <img src="/images/115_3379.svg" alt="email" />
+  L153 <div .footer-links> <div className="link-col">
+  L198 <div .legal-links> <a href="#">Kebijakan Privasi</a>
+  L204 <p .copyright> </div>
+
+== KomoditasSaya1Page
+  L17 <h1 .page-title> <p className="page-subtitle">Pantau posisi yang sedang kamu pegang.</p
+  L22 <div .glass-panel.main-stats-card> <div className="stats-left">
+  L47 <div .glass-panel.distribution-card> <h3 className="dist-title">Sebaran posisi</h3>
+  L48 <h3 .dist-title> <div className="progress-bar">
+  L55 <div .legend-item> <span className="dot bg-orange-1"></span>
+  L59 <div .legend-item> <span className="dot bg-orange-2"></span>
+  L63 <div .legend-item> <span className="dot bg-green"></span>
+  L72 <div .tab-item.active> <span className="tab-text">Posisi terbuka</span>
+  L73 <span .tab-text> <div className="tab-badge active-badge">3</div>
+  L74 <div .tab-badge.active-badge> </div>
+  L76 <div .tab-item> <span className="tab-text">Sudah ditutup</span>
+  L77 <span .tab-text> <div className="tab-badge inactive-badge">5</div>
+  L78 <div .tab-badge.inactive-badge> </div>
+  L83 <div .glass-panel.product-card> 
+  L85 <div .product-header> <div className="product-icon-box">
+  L86 <div .product-icon-box> <span className="icon-text">Ikon</span>
+  L87 <span .icon-text> </div>
+  L114 <div .grid-item> <div className="grid-label">Modal aktivasi</div>
+  L118 <div .grid-item> <div className="grid-label">Simulasi tertinggi</div>
+  L122 <div .grid-item> <div className="grid-label">Waktu tersisa</div>
+  L126 <div .grid-item> <div className="grid-label">Instrumen</div>
+  L130 <div .grid-item> <div className="grid-label">Simulasi terendah</div>
+  L134 <div .grid-item> <div className="grid-label">Dibuka</div>
+  L140 <div .card-footer> <span className="footer-text">Lihat detail posisi</span>
+
+== KomoditasSaya2Page
+  L23 <div .glass-card.summary-card.mb-3> <div className="flex items-center gap-1">
+  L42 <div .glass-card.sebaran-card> <div className="text-slate-900 font-bold text-base mb-2">Sebaran posis
+  L123 <div .nav-item.active> <img src="/images/f2aa1ebda8b52bf4537a26c99c1381bf13967f08.png" alt="B
+  L127 <div .nav-item> <img src="/images/874925a45a0d5d32183346209b8737427301640e.png" alt="P
+  L131 <div .nav-item> <img src="/images/4324c528eac4b5ca104b185be32c7297251484e0.png" alt="K
+  L135 <div .nav-item> <img src="/images/3b535784538f30d84c1e509b2166a690cd6badbd.png" alt="R
+  L139 <div .nav-item> <img src="/images/3304ae1e0426224f9159f7aabda76dd6a59c9e13.png" alt="P
+
+== KomoditiPage
+  L8 <h1 .main-title> <p className="subtitle">Pilih komoditi dan latih strategimu.</p>
+  L11 <div .search-btn> <img src="/images/49_1186.svg" alt="Search" />
+  L16 <div .wallet-card> <div className="wallet-info">
+  L18 <h2 .wallet-title> <p className="wallet-desc">Digunakan untuk transaksi harian kamu</p>
+  L21 <div .balance-item> <div className="balance-label">
+  L29 <div .balance-item> <div className="balance-label">Dipakai di posisi</div>
+  L34 <div .wallet-actions> <button className="btn-primary">Isi ulang</button>
+  L44 <div .category-pills> <div className="pill active">
+  L45 <div .pill.active> <span>Kategori 1</span>
+  L47 <span .badge> </div>
+  L49 <div .pill> <span>Kategori 2</span>
+  L51 <span .badge> </div>
+  L53 <div .pill> <span>Kategori 3</span>
+  L55 <span .badge> </div>
+  L61 <div .instrument-card> <div className="card-header">
+  L62 <div .card-header> <div className="icon-box">Ikon</div>
+  L63 <div .icon-box> <div className="name-group">
+  L114 <div .instrument-card> <div className="card-header">
+  L115 <div .card-header> <div className="icon-box">Ikon</div>
+  L116 <div .icon-box> <div className="name-group">
+  L167 <div .instrument-card> <div className="card-header">
+  L168 <div .card-header> <div className="icon-box">Ikon</div>
+  L169 <div .icon-box> <div className="name-group">
+
+== KonfirmasiPembayaranPage
+  L11 <div .icon-badge> <div className="title-container">
+  L13 <h1 .title> <p className="subtitle">XAU · Logam mulia</p>
+  L19 <div .card.nominal-card> <div className="nominal-left">
+  L30 <div .percentage-pill> </div>
+  L36 <div .card.quantity-card> <div className="stepper-container">
+  L41 <div .step-value> <button className="step-btn">
+  L51 <div .card.gains-card> <div className="gain-row border-bottom">
+  L54 <div .gain-title> <div className="gain-desc">Estimasi net yang akan didapatkan</div>
+  L57 <div .gain-value-pill> </div>
+  L61 <div .gain-title> <div className="gain-desc">Estimasi net yang akan didapatkan</div>
+  L64 <div .gain-value-pill> </div>
+  L71 <div .card.details-card> <div className="detail-row">
+
+== KontakBantuanPage
+  L11 <h1 .page-title> </header>
+  L21 <div .card> <a href="#" className="list-item">
+  L30 <div .item-text> <h3 className="item-title">CS online</h3>
+  L31 <h3 .item-title> <p className="item-subtitle">Balasan rata-rata 2 menit</p>
+  L32 <p .item-subtitle> </div>
+  L45 <div .item-text> <h3 className="item-title">CS Telegram</h3>
+  L46 <h3 .item-title> <p className="item-subtitle">@lorem_cs</p>
+  L47 <p .item-subtitle> </div>
+  L60 <div .item-text> <h3 className="item-title">Telepon</h3>
+  L61 <h3 .item-title> <p className="item-subtitle">(021) 0000 0000</p>
+  L62 <p .item-subtitle> </div>
+  L75 <div .item-text> <h3 className="item-title">Email</h3>
+  L76 <h3 .item-title> <p className="item-subtitle">cs@lorem.co.id</p>
+  L77 <p .item-subtitle> </div>
+  L85 <div .card> <a href="#" className="list-item">
+  L94 <div .item-text> <h3 className="item-title">Saluran Telegram</h3>
+  L95 <h3 .item-title> <p className="item-subtitle">Info, materi, dan jadwal webinar</p>
+  L96 <p .item-subtitle> </div>
+  L109 <div .item-text> <h3 className="item-title">Saluran WhatsApp</h3>
+  L110 <h3 .item-title> <p className="item-subtitle">Kabar terbaru langsung di WhatsApp</p>
+  L111 <p .item-subtitle> </div>
+  L119 <div .card.hours-card> <div className="hours-row">
+  L121 <span .hours-day> <span className="hours-time">08.00 – 21.00 WIB</span>
+  L125 <span .hours-day> <span className="hours-time">09.00 – 17.00 WIB</span>
+  L132 <div .card> <a href="#" className="list-item">
+  L141 <div .item-text> <h3 className="item-title">Pusat bantuan</h3>
+  L142 <h3 .item-title> <p className="item-subtitle">Cari jawaban sendiri</p>
+  L143 <p .item-subtitle> </div>
+  L156 <div .item-text> <h3 className="item-title">Laporkan masalah</h3>
+  L157 <h3 .item-title> <p className="item-subtitle">Kirim laporan error atau bug</p>
+  L158 <p .item-subtitle> </div>
+
+== LandingPage
+  L11 <h1 .hero-title> <p className="hero-subtitle">Pahami cara kerja pasar finansial global 
+  L24 <div .feature-card> <img src="/images/f5e8981d413feea51af51ca7d00d54596b0d5c70.png" alt="M
+  L27 <h3 .feature-title> <p className="feature-desc">Mulai dari dasar finansial, analisis tekni
+  L33 <div .feature-card> <img src="/images/27eea55432c88632a68c6417a792da03253710bf.png" alt="A
+  L36 <h3 .feature-title> <p className="feature-desc">Praktikkan strategi kamu di kondisi pasar 
+  L42 <div .feature-card> <img src="/images/a8df57cf6285620ba889ae89a0113b4fb34a08ca.png" alt="W
+  L45 <h3 .feature-title> <p className="feature-desc">Ikuti sesi belajar bersama mentor dan dapa
+  L58 <div .steps-list> {/* Step 1 */}
+  L60 <div .step-item> <div className="step-indicator">
+  L61 <div .step-indicator> <img src="/images/9d9093fd97bba8f88b7bdd7101ca35e02d2f4c5a.png" alt="S
+  L63 <div .step-line> </div>
+  L66 <h3 .step-title> <p className="step-desc">Daftar dengan nomor HP dan email dalam kurang
+  L67 <p .step-desc> </div>
+  L72 <div .step-item> <div className="step-indicator">
+  L73 <div .step-indicator> <img src="/images/d4540d4459425f416c485541916add60585ca106.png" alt="S
+  L75 <div .step-line> </div>
+  L78 <h3 .step-title> <p className="step-desc">Ikuti modul belajar sesuai level kamu, kapan 
+  L79 <p .step-desc> </div>
+  L84 <div .step-item> <div className="step-indicator">
+  L85 <div .step-indicator> <img src="/images/20d493d501c9560681e4b14894410f5c18892843.png" alt="S
+  L89 <h3 .step-title> <p className="step-desc">Uji pemahamanmu dengan akses yang disediakan 
+  L90 <p .step-desc> </div>
+  L104 <div .commodity-card> <div className="comm-header">
+  L105 <div .comm-header> <img src="/images/4e2804c28af749e61b7a1de9e48e8138c78c8504.png" alt="X
+  L107 <div .comm-title> <span className="comm-symbol">XAU</span>
+  L122 <div .commodity-card> <div className="comm-header">
+  L123 <div .comm-header> <img src="/images/6c6cf743500dbc322191e064c87b6501a2e7b6b0.png" alt="X
+  L125 <div .comm-title> <span className="comm-symbol">XAG</span>
+  L140 <div .commodity-card> <div className="comm-header">
+  L141 <div .comm-header> <img src="/images/02e301af1f1502824912a164bb7cd8d9502c7a2a.png" alt="O
+  L143 <div .comm-title> <span className="comm-symbol">OIL</span>
+  L158 <div .commodity-card> <div className="comm-header">
+  L159 <div .comm-header> <img src="/images/858cfeca2172f73e435bebce16bd8bd4ffa8fbcd.png" alt="C
+  L161 <div .comm-title> <span className="comm-symbol">COCOA</span>
+  L185 <div .faq-card.expanded> <div className="faq-header">
+  L186 <div .faq-header> <h3 className="faq-question">Apakah Lorem menggunakan uang sungguhan?<
+  L194 <div .faq-card> <div className="faq-header">
+  L195 <div .faq-header> <h3 className="faq-question">Apakah belajar di Lorem gratis?</h3>
+  L202 <div .faq-card> <div className="faq-header">
+  L203 <div .faq-header> <h3 className="faq-question">Siapa saja yang bisa mendaftar?</h3>
+  L210 <div .faq-card> <div className="faq-header">
+  L211 <div .faq-header> <h3 className="faq-question">Bagaimana cara mengisi ulang saldo demo?<
+  L223 <div .cta-card> <img src="/images/5515a6bbb549df264aeb6f80c61fcab45abb9c37.png" alt="C
+  L226 <h2 .cta-title> <p className="cta-desc">Gabung sekarang dan coba akun demo dengan dana
+  L244 <div .contact-item> <div className="contact-icon-wrap"><img src="/images/10_15969.svg" alt
+  L245 <div .contact-icon-wrap> <span>Lorem Tower Lt. 12, Jl. Jend. Sudirman Kav. 00, Jakarta Selatan 
+  L248 <div .contact-item> <div className="contact-icon-wrap"><img src="/images/10_15976.svg" alt
+  L249 <div .contact-icon-wrap> <span>(021) 0000 0000</span>
+  L252 <div .contact-item> <div className="contact-icon-wrap"><img src="/images/10_15981.svg" alt
+  L253 <div .contact-icon-wrap> <span>cs@lorem.co.id</span>
+  L307 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L313 <p .copyright> </div>
+
+== LaporkanMasalahPage
+  L16 <h1 .title> <p className="desc">Ceritakan masalah yang kamu temui. Laporanmu memba
+  L22 <div .pills-container> <button className="pill active">
+  L69 <div .contact-item> <img src="/images/115_5277.svg" alt="Location" />
+  L73 <div .contact-item> <img src="/images/115_5284.svg" alt="Phone" />
+  L77 <div .contact-item> <img src="/images/115_5289.svg" alt="Email" />
+  L84 <div .link-group> <h4>Perusahaan</h4>
+  L91 <div .link-group> <h4>Belajar</h4>
+  L98 <div .link-group> <h4>Bantuan</h4>
+  L105 <div .link-group> <h4>Legal</h4>
+  L127 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L133 <p .copyright> </div>
+
+== LoginPage
+  L16 <div .header-text> <h1 className="title">Masuk ke <span className="text-gray">Sentra</spa
+  L17 <h1 .title> <p className="subtitle">Selamat datang kembali! Lanjutkan belajar dan 
+  L62 <div .form-options> <label className="remember-me">
+  L64 <div .custom-checkbox> <span>Ingat saya</span>
+  L72 <div .register-link> <span className="text-gray">Belum punya akun?</span> <a href="#" class
+  L86 <div .contact-item> <img src="/images/118_8160.svg" alt="location" className="contact-icon
+  L90 <div .contact-item> <img src="/images/118_8167.svg" alt="phone" className="contact-icon" /
+  L94 <div .contact-item> <img src="/images/118_8172.svg" alt="email" className="contact-icon" /
+  L147 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L154 <div .copyright> © 2026 PT Sentra Komoditas Indonesia. Hak cipta dilindungi.
+
+== LuckyDrawPage
+  L12 <h1 .page-title> </header>
+  L21 <div .hero-card> <div className="hero-content">
+  L23 <div .hero-badge> <h2 className="hero-title">Putar dan<br />menangkan<br />hadiahnya</h2
+  L24 <h2 .hero-title> <p className="hero-desc">Dapat <strong>3 kesempatan gratis</strong><br
+  L37 <div .notif-pill> <div className="notif-dot"></div>
+  L69 <div .grid-item> <div className="item-icon"><img src="/images/97_912.svg" alt="" /></di
+  L70 <div .item-icon> <span className="item-text">Emas 1 gram</span>
+  L71 <span .item-text> </div>
+  L73 <div .grid-item.active-border> <div className="item-icon"><img src="/images/97_921.svg" alt="" /></di
+  L74 <div .item-icon> <span className="item-text">Rp 100.000</span>
+  L75 <span .item-text> </div>
+  L77 <div .grid-item> <div className="item-icon"><img src="/images/97_929.svg" alt="" /></di
+  L78 <div .item-icon> <span className="item-text">+100 poin</span>
+  L79 <span .item-text> </div>
+  L81 <div .grid-item> <div className="item-icon"><img src="/images/97_937.svg" alt="" /></di
+  L82 <div .item-icon> <span className="item-text">+50 poin</span>
+  L83 <span .item-text> </div>
+  L91 <div .grid-item> <div className="item-icon"><img src="/images/97_951.svg" alt="" /></di
+  L92 <div .item-icon> <span className="item-text">Rp 1.000.000</span>
+  L93 <span .item-text> </div>
+  L95 <div .grid-item> <div className="item-icon"><img src="/images/97_959.svg" alt="" /></di
+  L96 <div .item-icon> <span className="item-text">Rp 500.000</span>
+  L97 <span .item-text> </div>
+  L99 <div .grid-item> <div className="item-icon"><img src="/images/97_967.svg" alt="" /></di
+  L100 <div .item-icon> <span className="item-text">Power bank</span>
+  L101 <span .item-text> </div>
+  L103 <div .grid-item> <div className="item-icon"><img src="/images/97_975.svg" alt="" /></di
+  L104 <div .item-icon> <span className="item-text">Rp 50.000</span>
+  L105 <span .item-text> </div>
+  L115 <div .status-card> <span className="status-label">Kesempatan gratis hari ini</span>
+  L125 <div .history-header> <h3 className="section-title">Riwayat hadiah kamu</h3>
+  L129 <div .history-list> <div className="history-item">
+  L130 <div .history-item> <div className="h-icon"><img src="/images/97_817.svg" alt="" /></div>
+  L133 <div .h-title> <div className="h-date">14 Des 2026, 20:15</div>
+  L134 <div .h-date> </div>
+  L138 <div .history-item> <div className="h-icon"><img src="/images/97_830.svg" alt="" /></div>
+  L141 <div .h-title> <div className="h-date">13 Des 2026, 19:02</div>
+  L142 <div .h-date> </div>
+  L146 <div .history-item> <div className="h-icon"><img src="/images/97_843.svg" alt="" /></div>
+  L149 <div .h-title> <div className="h-date">10 Des 2026, 08:41</div>
+  L150 <div .h-date> </div>
+  L154 <div .history-item.no-border> <div className="h-icon"><img src="/images/97_856.svg" alt="" /></div>
+  L157 <div .h-title> <div className="h-date">9 Des 2026, 21:30</div>
+  L158 <div .h-date> </div>
+
+== NotifDataTersimpanPage
+  L8 <div .back-btn> <img src="/images/84_3735.svg" alt="Back" />
+  L11 <h1 .page-title> </header>
+  L16 <div .profile-card> <div className="profile-top">
+  L27 <p .profile-date> </div>
+  L32 <span .progress-title> <span className="progress-percent">85%</span>
+  L44 <div .account-card> 
+  L73 <div .input-actions> <div className="badge-verified">
+  L74 <div .badge-verified> <img src="/images/84_3796.svg" alt="Check" />
+  L89 <div .input-actions> <div className="badge-verified">
+  L90 <div .badge-verified> <img src="/images/84_3810.svg" alt="Check" />
+  L108 <div .modal-card> <div className="modal-icon-container">
+  L115 <h2 .modal-title> <p className="modal-desc">Perubahan data pribadi dan alamat pengiriman
+
+== NotifHapusAkunPage
+  L8 <div .header-bar> <button className="back-btn">
+  L12 <h1 .page-title> </div>
+  L19 <div .profile-card> <div className="profile-top">
+  L25 <div .photo-badge> <img src="/images/85_4267.svg" alt="Edit" />
+  L37 <div .progress-header> <span className="progress-label">Kelengkapan profil</span>
+  L52 <div .account-card> 
+  L84 <div .info-actions> <div className="badge-verified">
+  L85 <div .badge-verified> <img src="/images/85_4300.svg" alt="Check" />
+  L101 <div .info-actions> <div className="badge-verified">
+  L102 <div .badge-verified> <img src="/images/85_4314.svg" alt="Check" />
+  L126 <h2 .modal-title> <p className="modal-desc">Akun yang sudah dihapus tidak bisa dikembali
+  L130 <div .list-item> <div className="bullet"></div>
+  L134 <div .list-item> <div className="bullet"></div>
+  L138 <div .list-item> <div className="bullet"></div>
+  L142 <div .list-item> <div className="bullet"></div>
+  L149 <div .checkbox-box> <img src="/images/85_4351.svg" alt="Checked" />
+  L152 <span .checkbox-text> </label>
+  L155 <div .modal-actions> <button className="btn-cancel">Batal</button>
+
+== NotifikasiPage
+  L18 <div .date-group> <h2 className="date-header">HARI INI</h2>
+  L19 <h2 .date-header> <div className="notification-list">
+  L23 <article .notification-card.unread> <div className="card-icon">
+  L33 <p .card-desc> <span className="card-time">10 menit lalu</span>
+  L34 <span .card-time> </div>
+  L40 <article .notification-card.unread> <div className="card-icon">
+  L50 <p .card-desc> <span className="card-time">2 jam lalu</span>
+  L51 <span .card-time> </div>
+  L57 <article .notification-card> <div className="card-icon">
+  L67 <p .card-desc> <span className="card-time">5 jam lalu</span>
+  L68 <span .card-time> </div>
+  L76 <div .date-group> <h2 className="date-header">KEMARIN</h2>
+  L77 <h2 .date-header> <div className="notification-list">
+  L81 <article .notification-card> <div className="card-icon">
+  L91 <p .card-desc> <span className="card-time">Kemarin, 14.20</span>
+  L92 <span .card-time> </div>
+  L97 <article .notification-card> <div className="card-icon">
+  L107 <p .card-desc> <span className="card-time">Kemarin, 09.05</span>
+  L108 <span .card-time> </div>
+
+== ProfilPage
+  L6 <section .profile-header> <div className="bg-blob blob-1"></div>
+  L11 <h1 .page-title> 
+  L13 <div .profile-card> <div className="flex-row items-center gap-3">
+  L19 <div .rank-badge.mt-2> <div className="rank-badge-icon"></div>
+  L20 <div .rank-badge-icon> <span>Rank Perak</span>
+  L53 <div .card> <div className="flex-row justify-between items-center">
+  L56 <div .icon-box-dark> {/* merged image */}
+  L106 <div .card> <div className="flex-row justify-between items-center">
+  L112 <div .code-box> <span className="font-bold text-sm">LOREM26</span>
+  L120 <div .avatar-group> <div className="avatar-circle"></div>
+  L121 <div .avatar-circle> <div className="avatar-circle"></div>
+  L122 <div .avatar-circle> <div className="avatar-circle"></div>
+  L123 <div .avatar-circle> <div className="avatar-circle more">+1</div>
+  L124 <div .avatar-circle.more> </div>
+  L139 <div .menu-card.glass-card.riwayat-card> <div className="icon-box-light">
+  L140 <div .icon-box-light> <img src="/images/dbda8d0eb501f560a751088f953dd5d71b3d9b65.png" alt="R
+  L149 <div .menu-card.glass-card.row-card> <div className="icon-box-light-small">
+  L150 <div .icon-box-light-small> <img src="/images/34a9882222edb5fd5d38ceca375763feb112daf2.png" alt="L
+  L158 <div .menu-card.glass-card.row-card> <div className="icon-box-light-small">
+  L159 <div .icon-box-light-small> <img src="/images/15503468b7e83cf7abbefe9b5ef36db2c9548fd8.png" alt="A
+  L171 <div .menu-card.white-card.center-content> <img src="/images/1797f7f6c8facf9ef1fb2628133a4e83afda2989.png" alt="K
+  L175 <div .menu-card.white-card.center-content> <img src="/images/7df610777db1d13643c39deec009a3b895ff5396.png" alt="D
+  L179 <div .menu-card.white-card.center-content> <img src="/images/b152af9aad8d097d1b8101e0411ba03d307ac223.png" alt="U
+  L187 <div .icon-box-light-small> <img src="/images/9f7d754916398a8633c4778a14f23314cc6e35ee.png" alt="K
+  L204 <div .list-card.glass-card-heavy> <div className="icon-box-white">
+  L205 <div .icon-box-white> {/* merged image */}
+  L219 <div .list-card.glass-card-heavy> <div className="icon-box-white">
+  L220 <div .icon-box-white> {/* merged image */}
+  L234 <div .list-card.glass-card-heavy> <div className="icon-box-white">
+  L235 <div .icon-box-white> {/* merged image */}
+  L253 <div .list-item> {/* merged image */}
+  L263 <div .list-item> {/* merged image */}
+  L274 <div .list-item> {/* merged image */}
+  L284 <div .list-item> {/* merged image */}
+  L294 <div .list-item> {/* merged image */}
+  L304 <div .list-item> {/* merged image */}
+  L314 <div .list-item.border-none> {/* merged image */}
+
+== PusatBantuanPage
+  L14 <h1 .faq-title> </header>
+  L18 <article .faq-item> <div className="faq-number">01</div>
+  L26 <article .faq-item> <div className="faq-number">02</div>
+  L34 <article .faq-item> <div className="faq-number">03</div>
+  L42 <article .faq-item> <div className="faq-number">04</div>
+  L50 <article .faq-item> <div className="faq-number">05</div>
+  L58 <article .faq-item> <div className="faq-number">06</div>
+  L66 <article .faq-item> <div className="faq-number">07</div>
+
+== RankPage
+  L8 <div .back-btn> <img src="/images/78_2461.svg" alt="Back" />
+  L19 <div .rank-card.active> <div className="badge-placeholder active-badge">Lencana</div>
+  L20 <div .badge-placeholder.active-badge> <div className="card-title">Perak</div>
+  L31 <div .rank-card.inactive> <div className="badge-placeholder inactive-badge">Lencana</div>
+  L32 <div .badge-placeholder.inactive-badge> <div className="card-title">Emas</div>
+  L50 <div .card-box> 
+  L52 <div .list-item> <div className="rank-icon"></div>
+  L62 <div .list-item.highlight> <div className="rank-icon"></div>
+  L66 <div .rank-badge> </div>
+  L73 <div .list-item> <div className="rank-icon"></div>
+  L83 <div .list-item> <div className="rank-icon"></div>
+  L93 <div .list-item> <div className="rank-icon"></div>
+  L109 <div .card-box> 
+  L111 <div .benefit-item> <div className="check-icon">
+  L118 <div .benefit-item> <div className="check-icon">
+  L125 <div .benefit-item> <div className="check-icon">
+
+== ReviewPage
+  L25 <div .tab.active> <span className="tab-label">Semua ulasan</span>
+  L26 <span .tab-label> <span className="tab-badge">1.240</span>
+  L27 <span .tab-badge> </div>
+  L29 <div .tab.inactive> <span className="tab-label">Ulasan saya</span>
+  L30 <span .tab-label> <span className="tab-badge">2</span>
+  L31 <span .tab-badge> </div>
+  L39 <article .review-card> <div className="review-header">
+  L40 <div .review-header> <div className="avatar"></div>
+  L41 <div .avatar> <div className="user-meta">
+  L69 <article .review-card> <div className="review-header">
+  L70 <div .review-header> <div className="avatar"></div>
+  L71 <div .avatar> <div className="user-meta">
+  L97 <article .review-card> <div className="review-header">
+  L98 <div .review-header> <div className="avatar"></div>
+  L99 <div .avatar> <div className="user-meta">
+  L126 <article .review-card> <div className="review-header">
+  L127 <div .review-header> <div className="avatar"></div>
+  L128 <div .avatar> <div className="user-meta">
+
+== RiwayatBonusPage
+  L22 <div .total-bonus-card> <div className="bonus-info">
+  L38 <div .history-group> <h3 className="date-header">Hari ini</h3>
+  L39 <h3 .date-header> <div className="timeline-item">
+  L40 <div .timeline-item> <div className="timeline-track">
+  L45 <div .history-card> <div className="history-details">
+  L46 <div .history-details> <h4 className="history-title">Bonus tantangan</h4>
+  L47 <h4 .history-title> <p className="history-desc">Undang 3 teman sampai aktif</p>
+  L48 <p .history-desc> <span className="history-time">09:30 WIB</span>
+  L49 <span .history-time> </div>
+  L51 <div .history-amount> </div>
+  L57 <div .history-group> <h3 className="date-header">Kemarin</h3>
+  L58 <h3 .date-header> <div className="timeline-item">
+  L59 <div .timeline-item> <div className="timeline-track">
+  L64 <div .history-card> <div className="history-details">
+  L65 <div .history-details> <h4 className="history-title">Bonus tantangan</h4>
+  L66 <h4 .history-title> <p className="history-desc">Undang 1 teman pertama</p>
+  L67 <p .history-desc> <span className="history-time">20:05 WIB</span>
+  L68 <span .history-time> </div>
+  L70 <div .history-amount> </div>
+  L76 <div .history-group> <h3 className="date-header">2 Des 2026</h3>
+  L77 <h3 .date-header> <div className="timeline-item">
+  L78 <div .timeline-item> <div className="timeline-track">
+  L83 <div .history-card> <div className="history-details">
+  L84 <div .history-details> <h4 className="history-title">Bonus akun baru</h4>
+  L85 <h4 .history-title> <p className="history-desc">Bonus pertama akun aktif</p>
+  L86 <p .history-desc> <span className="history-time">10:12 WIB</span>
+  L87 <span .history-time> </div>
+  L89 <div .history-amount> </div>
+
+== RiwayatIsiSaldoPage
+  L24 <div .summary-card> <div className="summary-top">
+  L38 <span .chart-date> </div>
+  L42 <span .chart-date> </div>
+  L46 <span .chart-date> </div>
+  L50 <span .chart-date> </div>
+  L54 <span .chart-date> </div>
+  L58 <span .chart-date> </div>
+  L67 <div .history-group> <div className="history-date">Hari ini</div>
+  L68 <div .history-date> <div className="history-list">
+  L69 <div .history-list> <div className="history-line"></div>
+  L70 <div .history-line> <div className="history-item">
+  L71 <div .history-item> <div className="history-dot"></div>
+  L72 <div .history-dot> <div className="history-card">
+  L73 <div .history-card> <div className="history-card-info">
+  L74 <div .history-card-info> <span className="history-amount">+Rp 5.000.000</span>
+  L75 <span .history-amount> <span className="history-details">QRIS · 23:02 WIB · ID DP-2612170018<
+  L76 <span .history-details> </div>
+  L78 <div .history-icon> <img src="/images/135_5650.svg" alt="Success" />
+  L87 <div .history-group> <div className="history-date">8 Des 2026</div>
+  L88 <div .history-date> <div className="history-list">
+  L89 <div .history-list> <div className="history-line"></div>
+  L90 <div .history-line> <div className="history-item">
+  L91 <div .history-item> <div className="history-dot"></div>
+  L92 <div .history-dot> <div className="history-card">
+  L93 <div .history-card> <div className="history-card-info">
+  L94 <div .history-card-info> <span className="history-amount">+Rp 10.000.000</span>
+  L95 <span .history-amount> <span className="history-details">QRIS · 09:48 WIB · ID DP-2612080004<
+  L96 <span .history-details> </div>
+  L98 <div .history-icon> <img src="/images/135_5666.svg" alt="Success" />
+  L103 <div .history-item> <div className="history-dot"></div>
+  L104 <div .history-dot> <div className="history-card">
+  L105 <div .history-card> <div className="history-card-info">
+  L106 <div .history-card-info> <span className="history-amount">+Rp 2.500.000</span>
+  L107 <span .history-amount> <span className="history-details">QRIS · 08:15 WIB · ID DP-2612080002<
+  L108 <span .history-details> </div>
+  L110 <div .history-icon> <img src="/images/135_5677.svg" alt="Success" />
+  L119 <div .history-group> <div className="history-date">2 Des 2026</div>
+  L120 <div .history-date> <div className="history-list">
+  L121 <div .history-list> <div className="history-line"></div>
+  L122 <div .history-line> <div className="history-item">
+  L123 <div .history-item> <div className="history-dot"></div>
+  L124 <div .history-dot> <div className="history-card">
+  L125 <div .history-card> <div className="history-card-info">
+  L126 <div .history-card-info> <span className="history-amount">+Rp 1.000.000</span>
+  L127 <span .history-amount> <span className="history-details">QRIS · 19:20 WIB · ID DP-2612020009<
+  L128 <span .history-details> </div>
+  L130 <div .history-icon> <img src="/images/135_5693.svg" alt="Success" />
+
+== RiwayatKehadiranPage
+  L17 <h1 .page-title> </header>
+  L21 <div .summary-card> <div className="summary-top">
+  L23 <div .clock-graphic> {/* merged image */}
+  L28 <div .clock-text> <div className="clock-text" style={{ left: '77px', top: '49.5px' }}>3<
+  L29 <div .clock-text> <div className="clock-text" style={{ left: '51.25px', top: '75.9px' }}
+  L30 <div .clock-text> <div className="clock-text" style={{ left: '25.9px', top: '49.5px' }}>
+  L31 <div .clock-text> </div>
+  L40 <div .stat-item> <p className="stat-label">Total bonus</p>
+  L44 <div .stat-item.border-left> <p className="stat-label">Total hadir</p>
+  L48 <div .stat-item.border-left> <p className="stat-label">Beruntun</p>
+  L59 <div .day-group> <h2 className="day-title">Hari ini</h2>
+  L60 <h2 .day-title> <div className="timeline-row">
+  L66 <div .history-card> <div className="history-details">
+  L67 <div .history-details> <h3 className="history-title">Absen hari ke-7</h3>
+  L68 <h3 .history-title> <p className="history-date">Jumat, 11 Des 2026</p>
+  L69 <p .history-date> <p className="history-time">Check-in 08:02 WIB</p>
+  L70 <p .history-time> </div>
+  L72 <div .history-bonus> </div>
+  L78 <div .day-group> <h2 className="day-title">Kemarin</h2>
+  L79 <h2 .day-title> <div className="timeline-row">
+  L85 <div .history-card> <div className="history-details">
+  L86 <div .history-details> <h3 className="history-title">Absen hari ke-6</h3>
+  L87 <h3 .history-title> <p className="history-date">Kamis, 10 Des 2026</p>
+  L88 <p .history-date> <p className="history-time">Check-in 07:45 WIB</p>
+  L89 <p .history-time> </div>
+  L91 <div .history-bonus> </div>
+  L97 <div .day-group> <h2 className="day-title">9 Des 2026</h2>
+  L98 <h2 .day-title> <div className="timeline-row">
+  L104 <div .history-card> <div className="history-details">
+  L105 <div .history-details> <h3 className="history-title">Absen hari ke-5</h3>
+  L106 <h3 .history-title> <p className="history-date">Rabu, 9 Des 2026</p>
+  L107 <p .history-date> <p className="history-time">Check-in 09:20 WIB</p>
+  L108 <p .history-time> </div>
+  L110 <div .history-bonus> </div>
+
+== RiwayatKomoditiPage
+  L27 <div .glass-panel.summary-card> 
+  L30 <div .summary-titles> <p className="text-sm text-gray">Mengumpulkan hasil hingga</p>
+  L34 <div .badge.badge-green> </div>
+  L41 <span .day> <span className="month">Des</span>
+  L48 <span .day> <span className="month">Des</span>
+  L55 <span .day> <span className="month">Des</span>
+  L62 <span .day> <span className="month">Des</span>
+  L69 <span .day> <span className="month">Des</span>
+  L76 <span .day> <span className="month">Des</span>
+  L83 <span .day> <span className="month">Des</span>
+  L90 <div .stat-item> <span className="text-sm text-gray">Kategori 1</span>
+  L95 <div .stat-item> <span className="text-sm text-gray">Kategori 2</span>
+  L100 <div .stat-item> <span className="text-sm text-gray">Kategori 3</span>
+  L113 <div .history-group> <div className="group-header">
+  L114 <div .group-header> <h3 className="text-base font-bold">Hari ini</h3>
+  L123 <div .timeline-item> <div className="timeline-dot"></div>
+  L125 <div .glass-panel.history-card> <div className="hc-top">
+  L132 <span .badge.badge-light-green> </div>
+  L137 <div .badge.badge-green> </div>
+  L161 <div .timeline-item> <div className="timeline-dot"></div>
+  L163 <div .glass-panel.history-card> <div className="hc-top">
+  L170 <span .badge.badge-light-green> </div>
+  L175 <div .badge.badge-green> </div>
+  L202 <div .history-group.mt-6> <div className="group-header">
+  L203 <div .group-header> <h3 className="text-base font-bold">Kemarin</h3>
+  L212 <div .timeline-item> <div className="timeline-dot"></div>
+  L214 <div .glass-panel.history-card> <div className="hc-top">
+  L221 <span .badge.badge-light-green> </div>
+  L226 <div .badge.badge-green> </div>
+  L250 <div .timeline-item> <div className="timeline-dot"></div>
+  L252 <div .glass-panel.history-card> <div className="hc-top">
+  L259 <span .badge.badge-light-green> </div>
+  L264 <div .badge.badge-green> </div>
+
+== RiwayatLainnyaPage
+  L24 <div .summary-card> <div className="summary-content">
+  L27 <h2 .summary-title> <span className="summary-desc">Event, penyesuaian, dan reset</span>
+  L40 <div .date-group> <h3 className="date-header">Hari ini</h3>
+  L41 <h3 .date-header> <div className="transaction-list">
+  L45 <div .transaction-item> <div className="timeline-dot dot-green"></div>
+  L47 <div .tx-card> <div className="tx-info">
+  L49 <h4 .tx-title> <p className="tx-desc">Melakukan putaran hadiah dan mendapatkan bonus 
+  L57 <div .transaction-item> <div className="timeline-dot dot-green"></div>
+  L59 <div .tx-card> <div className="tx-info">
+  L61 <h4 .tx-title> <p className="tx-desc">Melakukan putaran hadiah dan mendapatkan Nama b
+  L71 <div .date-group> <h3 className="date-header">8 Des 2026</h3>
+  L72 <h3 .date-header> <div className="transaction-list">
+  L76 <div .transaction-item> <div className="timeline-dot dot-green"></div>
+  L78 <div .tx-card> <div className="tx-info">
+  L80 <h4 .tx-title> <p className="tx-desc">Kamu mendapatkan saldo tambahan dari Sentra seb
+  L91 <div .date-group> <h3 className="date-header">5 Des 2026</h3>
+  L92 <h3 .date-header> <div className="transaction-list">
+  L96 <div .transaction-item> <div className="timeline-dot dot-red"></div>
+  L98 <div .tx-card> <div className="tx-info">
+  L100 <h4 .tx-title> <p className="tx-desc">Mengaktifkan instrumen Nama Produk sebesar,</p>
+  L111 <div .date-group> <h3 className="date-header">3 Des 2026</h3>
+  L112 <h3 .date-header> <div className="transaction-list">
+  L116 <div .transaction-item> <div className="timeline-dot dot-green"></div>
+  L118 <div .tx-card> <div className="tx-info">
+  L120 <h4 .tx-title> <p className="tx-desc">Saldo dikembalikan dari penarikan yang dibatalk
+
+== RiwayatReferralPage
+  L17 <h1 .page-title> </header>
+  L22 <div .summary-card> <div className="summary-top">
+  L27 <span .badge-positive> <span className="comparison-text">hari ini dibanding hari kemarin</spa
+  L45 <div .stat-item> <div className="stat-label">Bulan ini</div>
+  L50 <div .stat-item> <div className="stat-label">Diundang</div>
+  L55 <div .stat-item> <div className="stat-label">Aktif</div>
+  L66 <div .history-group> <h2 className="history-date">Hari ini</h2>
+  L67 <h2 .history-date> <div className="timeline">
+  L69 <div .timeline-item> <div className="timeline-line"></div>
+  L72 <div .history-card> <div className="history-info">
+  L73 <div .history-info> <div className="history-user">@budisantoso</div>
+  L74 <div .history-user> <div className="history-desc">5% dari deposit Rp 10.000.000</div>
+  L75 <div .history-desc> <div className="history-time">20:15 WIB</div>
+  L76 <div .history-time> </div>
+  L78 <div .history-amount> </div>
+  L85 <div .history-group> <h2 className="history-date">Kemarin</h2>
+  L86 <h2 .history-date> <div className="timeline">
+  L88 <div .timeline-item> <div className="timeline-line"></div>
+  L91 <div .history-card> <div className="history-info">
+  L92 <div .history-info> <div className="history-user">@sarilestari</div>
+  L93 <div .history-user> <div className="history-desc">5% dari deposit Rp 2.000.000</div>
+  L94 <div .history-desc> <div className="history-time">13:40 WIB</div>
+  L95 <div .history-time> </div>
+  L97 <div .history-amount> </div>
+  L100 <div .timeline-item> <div className="timeline-line"></div>
+  L103 <div .history-card> <div className="history-info">
+  L104 <div .history-info> <div className="history-user">@budisantoso</div>
+  L105 <div .history-user> <div className="history-desc">5% dari deposit Rp 2.500.000</div>
+  L106 <div .history-desc> <div className="history-time">09:02 WIB</div>
+  L107 <div .history-time> </div>
+  L109 <div .history-amount> </div>
+
+== RiwayatTarikDanaPage
+  L22 <div .summary-card.glass-card> <div className="summary-top">
+  L45 <div .summary-bottom-item> <p className="text-xs text-gray">Bulan ini</p>
+  L49 <div .summary-bottom-item> <p className="text-xs text-gray">Transaksi</p>
+  L62 <div .transaction-card.glass-card> <div className="tc-header">
+  L63 <div .tc-header> <img src="/images/d7f3255a9bd0d511e81c7a877cecb6a3f257008c.png" alt="B
+  L65 <div .tc-header-info> <p className="text-sm font-bold text-dark">Bank BCA •••• 4821</p>
+  L76 <div .tracker-step.active> <div className="dot"></div>
+  L81 <div .tracker-step.active> <div className="dot"></div>
+  L86 <div .tracker-step> <div className="dot"></div>
+  L94 <div .transaction-card.glass-card> <div className="tc-header">
+  L95 <div .tc-header> <img src="/images/d7f3255a9bd0d511e81c7a877cecb6a3f257008c.png" alt="B
+  L97 <div .tc-header-info> <p className="text-sm font-bold text-dark">Bank BCA •••• 4821</p>
+  L108 <div .tracker-step.active> <div className="dot"></div>
+  L113 <div .tracker-step.active> <div className="dot"></div>
+  L118 <div .tracker-step.active> <div className="dot"></div>
+  L131 <div .transaction-card.glass-card> <div className="tc-header">
+  L132 <div .tc-header> <img src="/images/d7f3255a9bd0d511e81c7a877cecb6a3f257008c.png" alt="B
+  L134 <div .tc-header-info> <p className="text-sm font-bold text-dark">Bank BCA •••• 4821</p>
+  L145 <div .tracker-step.active> <div className="dot"></div>
+  L150 <div .tracker-step.active> <div className="dot"></div>
+  L155 <div .tracker-step.active> <div className="dot"></div>
+  L163 <div .transaction-card.glass-card> <div className="tc-header">
+  L164 <div .tc-header> <img src="/images/d7f3255a9bd0d511e81c7a877cecb6a3f257008c.png" alt="B
+  L166 <div .tc-header-info> <p className="text-sm font-bold text-dark">Bank BCA •••• 4821</p>
+  L177 <div .tracker-step.active> <div className="dot"></div>
+  L182 <div .tracker-step.active> <div className="dot"></div>
+  L187 <div .tracker-step.error> <div className="dot"></div>
+
+== RiwayatTransaksiPage
+  L16 <h1 .page-title> </header>
+
+== SyaratKetentuanPage
+  L14 <div .hero-header> <span className="hero-tag">Syarat & Ketentuan</span>
+  L16 <h1 .hero-title> <p className="hero-desc">Dengan menggunakan Lorem, kamu menyetujui<br 
+  L25 <div .toc-card> <h3 className="toc-title">DAFTAR ISI</h3>
+  L26 <h3 .toc-title> <ol className="toc-list">
+  L73 <span .term-title> </h2>
+  L81 <span .term-title> </h2>
+  L102 <span .term-title> </h2>
+  L110 <span .term-title> </h2>
+  L131 <span .term-title> </h2>
+  L139 <span .term-title> </h2>
+  L153 <div .contact-item> <img src="/images/115_5455.svg" alt="address" className="contact-icon"
+  L157 <div .contact-item> <img src="/images/115_5462.svg" alt="phone" className="contact-icon" /
+  L161 <div .contact-item> <img src="/images/115_5467.svg" alt="email" className="contact-icon" /
+  L200 <p .supported-title> <div className="supported-logos">
+  L212 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L218 <p .copyright> </div>
+
+== SyaratKetentuanProfilPage
+  L12 <h1 .title> <p className="description">Dengan menggunakan Lorem, kamu menyetujui s
+  L15 <div .date-badge> <img src="/images/90_6340.svg" alt="" />
+  L21 <div .toc-card> <h2 className="toc-title">DAFTAR ISI</h2>
+  L22 <h2 .toc-title> <ol className="toc-list">
+
+== TantanganPage
+  L20 <div .hero-card.glass-panel> <div className="hero-top">
+  L64 <div .legend-item> <div className="dot dot-gray"></div>
+  L68 <div .legend-item> <div className="dot dot-green"></div>
+  L72 <div .legend-item> <div className="dot dot-blue"></div>
+  L82 <article .challenge-card.glass-panel> <div className="card-header">
+  L83 <div .card-header> <div className="card-icon-box">
+  L88 <div .badge.badge-gray> <img src="/images/140_7652.svg" alt="Check" />
+  L96 <div .card-progress> <div className="progress-track"><div className="progress-fill fill-gra
+  L100 <div .card-divider> <div className="card-footer">
+  L101 <div .card-footer> <div className="reward-col">
+  L117 <article .challenge-card.glass-panel> <div className="card-header">
+  L118 <div .card-header> <div className="card-icon-box">
+  L123 <div .badge.badge-gray> <img src="/images/140_7682.svg" alt="Check" />
+  L131 <div .card-progress> <div className="progress-track"><div className="progress-fill fill-gra
+  L135 <div .card-divider> <div className="card-footer">
+  L136 <div .card-footer> <div className="reward-col">
+  L152 <article .challenge-card.glass-panel.card-ready> <div className="card-header">
+  L153 <div .card-header> <div className="card-icon-box">
+  L158 <div .badge.badge-green> <span className="text-xs font-medium text-white">Siap diklaim</span>
+  L165 <div .card-progress> <div className="progress-track"><div className="progress-fill fill-gre
+  L169 <div .card-divider> <div className="card-footer">
+  L170 <div .card-footer> <div className="reward-col">
+  L184 <article .challenge-card.glass-panel> <div className="card-header">
+  L185 <div .card-header> <div className="card-icon-box">
+  L190 <div .badge.badge-blue> <span className="text-xs font-medium text-blue">Belum tercapai</span>
+  L197 <div .card-progress> <div className="progress-track"><div className="progress-fill fill-blu
+  L201 <div .card-divider> <div className="card-footer">
+  L202 <div .card-footer> <div className="reward-col">
+  L215 <article .challenge-card.glass-panel> <div className="card-header">
+  L216 <div .card-header> <div className="card-icon-box">
+  L221 <div .badge.badge-blue> <span className="text-xs font-medium text-blue">Belum tercapai</span>
+  L228 <div .card-progress> <div className="progress-track"><div className="progress-fill fill-blu
+  L232 <div .card-divider> <div className="card-footer">
+  L233 <div .card-footer> <div className="reward-col">
+  L246 <article .challenge-card.glass-panel> <div className="card-header">
+  L247 <div .card-header> <div className="card-icon-box">
+  L252 <div .badge.badge-blue> <span className="text-xs font-medium text-blue">Belum tercapai</span>
+  L259 <div .card-progress> <div className="progress-track"><div className="progress-fill fill-blu
+  L263 <div .card-divider> <div className="card-footer">
+  L264 <div .card-footer> <div className="reward-col">
+
+== TarikDana1Page
+  L13 <h1 .page-title> <div className="header-right">
+  L14 <div .header-right> <a href="#section-history" className="history-link">
+  L26 <div .account-card-gradient> <div className="account-card-white">
+  L27 <div .account-card-white> <span className="account-label">Rekening tujuan</span>
+  L37 <div .account-card-bottom> <img src="/images/32_1268.svg" className="bottom-bg-svg" alt="" />
+  L52 <div .withdrawal-card> <span className="withdrawal-label">Jumlah penarikan</span>
+  L66 <div .notes-card> <div className="notes-header">
+  L67 <div .notes-header> <div className="notes-icon">
+  L71 <span .notes-title> </div>
+  L79 <div .bottom-action-bar> <div className="summary">
+
+== TarikDana2Page
+  L13 <h1 .title> <p className="subtitle">Pengajuan kamu sudah kami terima dan akan sege
+  L20 <div .dark-card> {/* merged image */}
+  L22 <div .dark-card-pattern> <img src="/images/32_1402.svg" alt="" />
+  L28 <div .white-card> <span className="white-card-label">Jumlah penarikan</span>
+  L29 <span .white-card-label> <span className="white-card-amount">Rp 5.000.000</span>
+  L30 <span .white-card-amount> </div>
+  L36 <div .status-badge> <span className="status-text">Menunggu</span>
+  L40 <div .status-id-badge> <span className="status-id-text">ID: PS171220261327</span>
+  L47 <div .details-card> <div className="detail-row">
+
+== TarikDana4Page
+  L7 <div .header-top> <button className="btn-close" aria-label="Close">
+  L19 <div .wallet-card> <span className="card-label">Jumlah penarikan</span>
+  L20 <span .card-label> <span className="card-amount">Rp 5.000.000</span>
+  L21 <span .card-amount> </div>
+  L29 <p .status-date> <div className="transaction-id">
+  L38 <div .details-card> <div className="detail-row">
+  L59 <div .footer-actions> <button className="btn-primary">Kembali ke Beranda</button>
+
+== TarikDana5Page
+  L15 <h1 .status-title> <p className="status-desc">Dana sudah kembali ke saldo kamu. Silakan c
+  L22 <div .wallet-amount-card> <span className="amount-label">Jumlah penarikan</span>
+  L39 <div .details-card> <div className="detail-row">
+
+== TentangKamiPage
+  L9 <h1 .hero-title> <div className="quote-block">
+  L17 <div .feature-item> <h2 className="feature-title">Platform edukasi perdagangan multi-aset<
+  L18 <h2 .feature-title> <p className="feature-desc">Sentra membantu kamu memahami pasar saham,
+  L21 <div .feature-item> <img src="/images/80aab87f382534ebddbf7fbbf31686f3f1bed6fc.png" alt="C
+  L23 <h2 .feature-title> <p className="feature-desc">Terapkan pengetahuan dan uji strategi trad
+  L49 <div .contact-item> <img src="/images/115_289.svg" alt="Location" className="contact-icon"
+  L53 <div .contact-item> <img src="/images/115_296.svg" alt="Phone" className="contact-icon" />
+  L57 <div .contact-item> <img src="/images/115_301.svg" alt="Email" className="contact-icon" />
+  L64 <div .footer-links> <div className="link-group">
+  L65 <div .link-group> <h3>Perusahaan</h3>
+  L72 <div .link-group> <h3>Belajar</h3>
+  L79 <div .link-group> <h3>Bantuan</h3>
+  L86 <div .link-group> <h3>Legal</h3>
+  L108 <div .legal-links> <a href="#">Kebijakan Privasi</a>
+  L114 <p .copyright> </div>
+
+== TentangKamiProfilPage
+  L18 <div .feature-item> <img src="/images/347c72e7cf8b2471d241f825872b85ead67c7527.png" classN
+  L26 <div .feature-item> <img src="/images/b9830381e85e9a63424a957bf5ed2ed9049bbea5.png" classN
+  L60 <div .glass-card.main-card> <img src="/images/b6f814c02b249d64795007f863bb9c0b29c1440e.png" classN
+  L62 <div .company-titles> <h3 className="company-name text-dark">PT Lorem Ipsum Indonesia</h3>
+  L70 <div .glass-card.small-card> <span className="info-label text-gray">Berdiri</span>
+  L74 <div .glass-card.small-card> <span className="info-label text-gray">Direktur Utama</span>
+  L78 <div .glass-card.small-card> <span className="info-label text-gray">Komisaris</span>
+  L82 <div .glass-card.small-card> <span className="info-label text-gray">Kantor pusat</span>
+  L89 <div .glass-card.address-card> <div className="address-icon">
+  L119 <div .glass-card.reg-card> <div className="reg-info">
+  L124 <div .badge-verified> </div>
+  L128 <div .glass-card.reg-card> <div className="reg-info">
+  L133 <div .badge-verified> </div>
+  L137 <div .glass-card.reg-card> <div className="reg-info">
+  L142 <div .badge-verified> </div>
+  L146 <div .glass-card.reg-card> <div className="reg-info">
+  L151 <div .badge-verified> </div>
+  L155 <div .glass-card.reg-card> <div className="reg-info">
+  L160 <div .badge-verified> </div>
+
+== TimPengajarPage
+  L16 <h1 .hero-title> <p className="hero-subtitle">Pilih pengajar AI sesuai topik, lalu tany
+  L27 <article .teacher-card> <div className="teacher-header">
+  L28 <div .teacher-header> <img src="/images/e2002bc7cf0dd2f0d0e9eba58e02689e934f4aa2.png" alt="J
+  L40 <article .teacher-card> <div className="teacher-header">
+  L41 <div .teacher-header> <img src="/images/18da0baade2cdaa5cd1da9a4be199546c563a34d.png" alt="L
+  L53 <article .teacher-card> <div className="teacher-header">
+  L54 <div .teacher-header> <img src="/images/0242153d17ac26854ab03764f2ad08c4128ca33b.png" alt="K
+  L66 <article .teacher-card> <div className="teacher-header">
+  L67 <div .teacher-header> <img src="/images/d67a9a081b82fdb45e5fbf9fa1f54143ca0cbece.png" alt="G
+  L86 <div .contact-item> <img src="/images/115_381.svg" alt="Location" />
+  L90 <div .contact-item> <img src="/images/115_388.svg" alt="Phone" />
+  L94 <div .contact-item> <img src="/images/115_393.svg" alt="Email" />
+  L144 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L150 <p .copyright> </div>
+
+== TulisReviewPage
+  L8 <div .header-text> <h1>Ulasan</h1>
+  L32 <div .stat-tab.active> <span>Semua ulasan</span>
+  L34 <div .badge> </div>
+  L36 <div .stat-tab> <span>Ulasan saya</span>
+  L38 <div .badge.light> </div>
+  L43 <div .review-card> <div className="review-header">
+  L44 <div .review-header> <div className="user-avatar"></div>
+  L45 <div .user-avatar> <div className="user-info">
+  L48 <div .time-badge> </div>
+  L70 <div .review-card> <div className="review-header">
+  L71 <div .review-header> <div className="user-avatar"></div>
+  L72 <div .user-avatar> <div className="user-info">
+  L75 <div .time-badge> </div>
+  L99 <div .modal-header> <h2>Tulis ulasan</h2>
+
+== UbahFotoProfilPage
+  L11 <h1 .page-title> </header>
+  L17 <div .profile-card> <div className="profile-header">
+  L18 <div .profile-header> <div className="profile-photo-wrapper">
+  L21 <div .camera-badge> <img src="/images/84_4006.svg" alt="Camera" />
+  L28 <p .profile-join-date> </div>
+  L33 <span .progress-title> <span className="progress-value">85%</span>
+  L47 <div .account-card> <div className="form-field">
+  L67 <div .status-badge.verified> <img src="/images/84_4039.svg" alt="Verified" />
+  L78 <div .status-badge.verified> <img src="/images/84_4053.svg" alt="Verified" />
+  L96 <h3 .sheet-title> <div className="large-photo-placeholder">Foto</div>
+  L99 <div .sheet-options> <button className="option-btn">
+  L104 <div .option-text> <span className="option-title">Ambil foto</span>
+  L105 <span .option-title> <span className="option-desc">Pakai kamera HP kamu</span>
+  L106 <span .option-desc> </div>
+  L114 <div .option-text> <span className="option-title">Pilih dari galeri</span>
+  L115 <span .option-title> <span className="option-desc">Format JPG atau PNG, maks. 5 MB</span>
+  L116 <span .option-desc> </div>
+  L124 <div .option-text> <span className="option-title">Hapus foto</span>
+  L125 <span .option-title> <span className="option-desc">Kembali ke foto bawaan</span>
+  L126 <span .option-desc> </div>
+
+== Undangan1Page
+  L18 <div .card> <div className="blur blur-1"></div>
+  L23 <div .card-top> <img src="/images/39440af8662d463b01ab2e6c556309a6eaa666b6.png" alt="F
+  L25 <div .card-badge> </div>
+  L28 <div .card-bottom> <div className="card-info">
+  L29 <div .card-info> <span className="info-label">Kode undangan</span>
+  L34 <div .card-qr> <img src="/images/89_4994.svg" alt="QR Code" />
+  L43 <div .link-box> <div className="link-info">
+  L44 <div .link-info> <span className="link-label">Link undangan</span>
+  L45 <span .link-label> <span className="link-url">lorem.id/r/LOREM26</span>
+  L46 <span .link-url> </div>
+  L66 <div .theme-options> <button className="theme-btn active">
+  L83 <div .share-options> <button className="share-btn">
+  L86 <span .share-icon-text> </div>
+  L92 <span .share-icon-text> </div>
+  L98 <span .share-icon-text> </div>
+
+== Undangan2Page
+  L11 <h1 .page-title> </div>
+  L18 <div .card> <div className="card-blur-1"></div>
+  L19 <div .card-blur-1> <div className="card-blur-2"></div>
+  L20 <div .card-blur-2> <div className="card-content">
+  L22 <div .card-top> <img src="/images/39440af8662d463b01ab2e6c556309a6eaa666b6.png" alt="L
+  L24 <div .card-badge> </div>
+  L26 <div .card-bottom> <div className="card-info">
+  L27 <div .card-info> <span className="info-label">Kode undangan</span>
+  L32 <div .card-qr> <img src="/images/89_5185.svg" alt="QR Code" />
+  L40 <div .link-box> <div className="link-info">
+  L41 <div .link-info> <span className="link-label">Link undangan</span>
+  L42 <span .link-label> <span className="link-url">lorem.id/r/LOREM26</span>
+  L43 <span .link-url> </div>
+  L79 <span .share-icon-text> </div>
+  L85 <span .share-icon-text> </div>
+  L91 <span .share-icon-text> </div>
+
+== Undangan3Page
+  L21 <div .card-preview> <div className="card-blur blur-1"></div>
+  L22 <div .card-blur.blur-1> <div className="card-blur blur-2"></div>
+  L23 <div .card-blur.blur-2> 
+  L26 <div .card-top> <img className="card-logo" src="/images/39440af8662d463b01ab2e6c556309
+  L28 <div .badge-undangan> </div>
+  L31 <div .card-bottom> <div className="card-info">
+  L32 <div .card-info> <span className="info-label">Kode undangan</span>
+  L50 <div .link-box> <div className="link-details">
+  L51 <div .link-details> <span className="link-label">Link undangan</span>
+  L52 <span .link-label> <span className="link-url">lorem.id/r/LOREM26</span>
+  L53 <span .link-url> </div>
+  L75 <div .theme-list> <button className="theme-btn">
+  L93 <div .share-list> <button className="share-item">
+  L95 <div .share-icon-box> <span className="icon-placeholder">Ikon</span>
+  L96 <span .icon-placeholder> </div>
+  L98 <span .share-name> </button>
+  L101 <div .share-icon-box> <span className="icon-placeholder">Ikon</span>
+  L102 <span .icon-placeholder> </div>
+  L104 <span .share-name> </button>
+  L107 <div .share-icon-box> <span className="icon-placeholder">Ikon</span>
+  L108 <span .icon-placeholder> </div>
+  L110 <span .share-name> </button>
+  L113 <div .share-icon-box.alt-bg> <img src="/images/89_5423.svg" alt="More" />
+  L116 <span .share-name> </button>
+  L126 <div .bottom-actions> <button className="btn-secondary">
+
+== WebinarPage
+  L9 <span .breadcrumb-link> <img src="/images/12_26024.svg" alt=">" className="breadcrumb-icon" />
+  L15 <h1 .hero-title> <p className="hero-desc">Ikuti webinar gratis dan tanya langsung soal 
+  L22 <div .month-header> <h2 className="month-title">Februari 2027</h2>
+  L23 <h2 .month-title> <div className="month-divider"></div>
+  L26 <div .card-list> <div className="schedule-card">
+  L27 <div .schedule-card> <div className="card-date">
+  L28 <div .card-date> <span className="date-day">06</span>
+  L29 <span .date-day> <span className="date-month">FEB</span>
+  L30 <span .date-month> </div>
+  L32 <div .card-info> <h3 className="card-title">Kenalan dengan pasar komoditi</h3>
+  L34 <p .card-meta> </div>
+  L38 <div .schedule-card> <div className="card-date">
+  L39 <div .card-date> <span className="date-day">13</span>
+  L40 <span .date-day> <span className="date-month">FEB</span>
+  L41 <span .date-month> </div>
+  L43 <div .card-info> <h3 className="card-title">Membaca candlestick untuk pemula</h3>
+  L45 <p .card-meta> </div>
+  L49 <div .schedule-card> <div className="card-date">
+  L50 <div .card-date> <span className="date-day">20</span>
+  L51 <span .date-day> <span className="date-month">FEB</span>
+  L52 <span .date-month> </div>
+  L54 <div .card-info> <h3 className="card-title">Dasar analisis harga emas</h3>
+  L56 <p .card-meta> </div>
+  L60 <div .schedule-card> <div className="card-date">
+  L61 <div .card-date> <span className="date-day">27</span>
+  L62 <span .date-day> <span className="date-month">FEB</span>
+  L63 <span .date-month> </div>
+  L65 <div .card-info> <h3 className="card-title">Mengatur risiko saat berlatih di akun demo<
+  L67 <p .card-meta> </div>
+  L81 <div .contact-item> <img src="/images/115_4832.svg" alt="Location" className="contact-icon
+  L85 <div .contact-item> <img src="/images/115_4839.svg" alt="Phone" className="contact-icon" /
+  L89 <div .contact-item> <img src="/images/115_4844.svg" alt="Email" className="contact-icon" /
+  L140 <div .bottom-links> <a href="#">Kebijakan Privasi</a>
+  L146 <p .copyright> </div>

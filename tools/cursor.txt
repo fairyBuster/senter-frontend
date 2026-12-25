@@ -1,0 +1,290 @@
+
+== PAGE absen-harian (3)
+  .page-absen-harian .back-btn
+  .page-absen-harian .absen-btn
+  .page-absen-harian .nav-btn
+
+== PAGE authenticator (3)
+  .page-authenticator .back-btn
+  .page-authenticator .copy-btn
+  .page-authenticator .primary-btn
+
+== PAGE bahasa (3)
+  .page-bahasa .back-btn
+  .page-bahasa .language-item
+  .page-bahasa .save-btn
+
+== PAGE beranda (3)
+  .page-beranda button
+  .page-beranda .close-icon
+  .page-beranda .tab
+
+== PAGE berita (2)
+  .page-berita .tab
+  .page-berita .newsletter-btn
+
+== PAGE chat-bantuan (3)
+  .page-chat-bantuan .back-btn
+  .page-chat-bantuan .attach-btn
+  .page-chat-bantuan .send-btn
+
+== PAGE daftar-webinar (2)
+  .page-daftar-webinar .country-code-wrapper
+  .page-daftar-webinar .submit-btn
+
+== PAGE daftar (1)
+  .page-daftar .btn-primary
+
+== PAGE data-pribadi (4)
+  .page-data-pribadi #section-header .back-btn
+  .page-data-pribadi #section-personal-data .toggle-option
+  .page-data-pribadi #section-delete-account .btn-delete
+  .page-data-pribadi #section-footer .btn-primary
+
+== PAGE detail-berita-beranda (1)
+  .page-detail-berita-beranda .back-button
+
+== PAGE detail-komoditi (3)
+  .page-detail-komoditi .icon-btn
+  .page-detail-komoditi .time-btn
+  .page-detail-komoditi .primary-btn
+
+== PAGE detail-teman-lengkap (2)
+  .page-detail-teman-lengkap .icon-btn
+  .page-detail-teman-lengkap .filter-pill
+
+== PAGE detail-teman (3)
+  .page-detail-teman .icon-btn
+  .page-detail-teman .copy-btn
+  .page-detail-teman .invite-btn
+
+== PAGE hubungi-kami (1)
+  .page-hubungi-kami .submit-btn
+
+== PAGE ikat-bank-1 (1)
+  .page-ikat-bank-1 .back-btn
+
+== PAGE ikat-bank-2 (3)
+  .page-ikat-bank-2 .back-btn
+  .page-ikat-bank-2 .form-input-wrapper.dropdown
+  .page-ikat-bank-2 .submit-btn
+
+== PAGE ikat-bank-3 (5)
+  .page-ikat-bank-3 .icon-btn
+  .page-ikat-bank-3 .select-trigger
+  .page-ikat-bank-3 .dropdown-item
+  .page-ikat-bank-3 .view-more-btn
+  .page-ikat-bank-3 .primary-action-btn
+
+== PAGE isi-ulang-1 (2)
+  .page-isi-ulang-1 .back-btn
+  .page-isi-ulang-1 .btn-primary
+
+== PAGE isi-ulang-2 (2)
+  .page-isi-ulang-2 .back-btn
+  .page-isi-ulang-2 .primary-btn
+
+== PAGE isi-ulang-3 (4)
+  .page-isi-ulang-3 .back-btn
+  .page-isi-ulang-3 .action-btn
+  .page-isi-ulang-3 .btn-primary
+  .page-isi-ulang-3 .btn-secondary
+
+== PAGE kamus (1)
+  .page-kamus .back-btn
+
+== PAGE karir-frontend (1)
+  .page-karir-frontend button
+
+== PAGE karir-penulis (1)
+  .page-karir-penulis .btn-icon
+
+== PAGE karir-specialist (2)
+  .page-karir-specialist .btn-primary
+  .page-karir-specialist .btn-icon
+
+== PAGE karir-ui-ux (2)
+  .page-karir-ui-ux .btn-primary
+  .page-karir-ui-ux .btn-icon
+
+== PAGE karir (1)
+  .page-karir .filter-pill
+
+== PAGE keamanan (4)
+  .page-keamanan .back-btn
+  .page-keamanan .primary-btn
+  .page-keamanan .toggle-switch
+  .page-keamanan .secondary-btn
+
+== PAGE kirim-cv (3)
+  .page-kirim-cv .select-wrapper
+  .page-kirim-cv .checkbox-container
+  .page-kirim-cv .btn-submit
+
+== PAGE komoditas-saya-1 (2)
+  .page-komoditas-saya-1 .tab-item
+  .page-komoditas-saya-1 .card-footer
+
+== PAGE komoditas-saya-2 (1)
+  .page-komoditas-saya-2 .nav-item
+
+== PAGE komoditi (4)
+  .page-komoditi .btn-primary
+  .page-komoditi .btn-secondary
+  .page-komoditi .pill
+  .page-komoditi .btn-action
+
+== PAGE konfirmasi-pembayaran (3)
+  .page-konfirmasi-pembayaran .back-btn
+  .page-konfirmasi-pembayaran .step-btn
+  .page-konfirmasi-pembayaran .confirm-btn
+
+== PAGE kontak-bantuan (1)
+  .page-kontak-bantuan .back-btn
+
+== PAGE laporkan-masalah (2)
+  .page-laporkan-masalah button
+  .page-laporkan-masalah .select-box
+
+== PAGE login (3)
+  .page-login #section-login-form .cursor-pointer
+  .page-login #section-login-form .remember-me
+  .page-login #section-login-form .btn-submit
+
+== PAGE lucky-draw (2)
+  .page-lucky-draw #section-header .back-btn
+  .page-lucky-draw #section-gameboard .center-item
+
+== PAGE notif-data-tersimpan (2)
+  .page-notif-data-tersimpan .back-btn
+  .page-notif-data-tersimpan .modal-btn
+
+== PAGE notif-hapus-akun (4)
+  .page-notif-hapus-akun #section-header .back-btn
+  .page-notif-hapus-akun .modal-checkbox
+  .page-notif-hapus-akun .btn-cancel
+  .page-notif-hapus-akun .btn-delete
+
+== PAGE notifikasi (1)
+  .page-notifikasi .back-button
+
+== PAGE profil (1)
+  .page-profil button
+
+== PAGE pusat-bantuan (1)
+  .page-pusat-bantuan .back-button
+
+== PAGE rank (1)
+  .page-rank .back-btn
+
+== PAGE review (2)
+  .page-review .btn-tulis
+  .page-review .tab
+
+== PAGE riwayat-bonus (1)
+  .page-riwayat-bonus .back-btn
+
+== PAGE riwayat-isi-saldo (1)
+  .page-riwayat-isi-saldo .back-btn
+
+== PAGE riwayat-kehadiran (1)
+  .page-riwayat-kehadiran .back-button
+
+== PAGE riwayat-komoditi (1)
+  .page-riwayat-komoditi .btn-back
+
+== PAGE riwayat-lainnya (1)
+  .page-riwayat-lainnya button
+
+== PAGE riwayat-referral (1)
+  .page-riwayat-referral .back-btn
+
+== PAGE riwayat-tarik-dana (1)
+  .page-riwayat-tarik-dana .back-btn
+
+== PAGE riwayat-transaksi (1)
+  .page-riwayat-transaksi .back-button
+
+== PAGE syarat-ketentuan-profil (1)
+  .page-syarat-ketentuan-profil .back-button
+
+== PAGE tantangan (3)
+  .page-tantangan .back-btn
+  .page-tantangan .cta-button
+  .page-tantangan .btn-claim
+
+== PAGE tarik-dana-1 (3)
+  .page-tarik-dana-1 .back-btn
+  .page-tarik-dana-1 .change-account-btn
+  .page-tarik-dana-1 .submit-btn
+
+== PAGE tarik-dana-2 (2)
+  .page-tarik-dana-2 .close-btn
+  .page-tarik-dana-2 .btn
+
+== PAGE tarik-dana-4 (3)
+  .page-tarik-dana-4 .btn-close
+  .page-tarik-dana-4 .btn-primary
+  .page-tarik-dana-4 .btn-secondary
+
+== PAGE tarik-dana-5 (1)
+  .page-tarik-dana-5 .btn-close
+
+== PAGE tim-pengajar (1)
+  .page-tim-pengajar .btn-primary
+
+== PAGE tulis-review (4)
+  .page-tulis-review .btn-tulis
+  .page-tulis-review .stat-tab
+  .page-tulis-review .close-btn
+  .page-tulis-review .submit-btn
+
+== PAGE ubah-foto-profil (1)
+  .page-ubah-foto-profil button
+
+== PAGE undangan-1 (5)
+  .page-undangan-1 .back-btn
+  .page-undangan-1 .copy-btn
+  .page-undangan-1 .theme-btn
+  .page-undangan-1 .share-btn
+  .page-undangan-1 .btn-secondary, .page-undangan-1 .btn-primary
+
+== PAGE undangan-2 (6)
+  .page-undangan-2 .back-btn
+  .page-undangan-2 .copy-btn
+  .page-undangan-2 .theme-btn
+  .page-undangan-2 .share-btn
+  .page-undangan-2 .btn-secondary
+  .page-undangan-2 .btn-primary
+
+== PAGE undangan-3 (1)
+  .page-undangan-3 button
+
+== PAGE webinar (1)
+  .page-webinar #section-schedule .card-btn
+
+##### OVERLAYS #####
+
+== OVERLAY absen-berhasil (1)
+  .overlay-absen-berhasil #section-modal .modal-btn
+
+== OVERLAY lamaran-terkirim (1)
+  .overlay-lamaran-terkirim .btn
+
+== OVERLAY login-berhasil (1)
+  .overlay-login-berhasil .modal-button
+
+== OVERLAY logout (1)
+  .overlay-logout .btn
+
+== OVERLAY lucky-draw (1)
+  .overlay-lucky-draw .btn
+
+== OVERLAY popup-beranda (1)
+  .overlay-popup-beranda .btn-close
+
+== OVERLAY register-gagal (1)
+  .overlay-register-gagal .modal-button
+
+== OVERLAY tantangan-sukses (1)
+  .overlay-tantangan-sukses .btn-primary

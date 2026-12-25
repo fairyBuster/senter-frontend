@@ -1,0 +1,139 @@
+/* =====================================================================
+   Paket animasi (dari paket ekspor Figma):
+   - spiral berputar (Beranda)
+   - hero animasi (Landing)
+   - hero kaca (Login)
+   - banner koin (Komoditi) & banner ulasan (Review)
+   - ikon status (Tarik dana 2/4/5)
+   - ikon 3D kaca (Riwayat transaksi)
+   - popup setelah login
+   Semua ukuran mengikuti file paket aslinya.
+   ===================================================================== */
+
+/* ===== Spiral berputar - Beranda ===== */
+/* Gambar: spiral-tile-transparan.png (434x436, repeat-x mulus), tinggi 160px */
+.spiral{
+  width:100%;
+  max-width:412px;
+  height:160px;
+  background:url('/images/spiral-tile-transparan.png') repeat-x 0 0 / auto 100%;
+  animation:pk-putar 4s linear infinite;
+}
+@keyframes pk-putar{ to{ background-position-x:-159.3px } } /* 1 lebar ubin = 160 x 0.995 */
+@media (prefers-reduced-motion:reduce){ .spiral{ animation:none } }
+/* Section dekoratif memang menumpuk ke section sebelah (margin negatif); biarkan
+   spiralnya meluap agar .app-container (overflow-x:hidden) tidak memunculkan scrollbar dalam. */
+.page-beranda #section-decorative .app-container{ overflow:visible; }
+
+/* Header Beranda menyatu dengan kartu saldo (Isi ulang, margin open, dst.):
+   satu kanvas #f5f7fa di belakang header + search + saldo (bukan abu-abu body),
+   glow blob saldo tidak terpotong di batas section, header tetap ikut scroll (static). */
+.page-beranda{ position:relative; isolation:isolate; }
+.page-beranda::before{
+  content:'';
+  position:absolute;
+  top:0; bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:412px;
+  max-width:100%;
+  background:var(--bg-main);
+  z-index:-1;
+  pointer-events:none;
+}
+.page-beranda #section-header,
+.page-beranda #section-search{ position:relative; z-index:11; }
+/* overflow-x clip (bukan hidden) agar tidak jadi scroll container; glow bebas meluap vertikal. */
+.page-beranda #section-balance .app-container{ overflow-x:clip; overflow-y:visible; }
+
+/* ===== Hero animasi landing page ===== */
+.hero-anim{position:relative;width:100%;aspect-ratio:703/424;overflow:hidden;background:#F5F7FA;container-type:inline-size}
+.hero-anim .bw{position:absolute;width:15.363%;height:179.245%;transform-origin:50% 100%;transform:rotate(32.13deg) translateY(-45%);opacity:0;animation:pk-siklus 9s cubic-bezier(.45,0,.25,1) infinite;animation-delay:calc(var(--i)*.3s)}
+.hero-anim .bmx{position:absolute;inset:0;border-radius:0 0 999px 999px;display:block;
+background:linear-gradient(90deg,rgba(147,197,253,.55) 0%,rgba(59,130,246,0) 22%,rgba(2,6,23,0) 70%,rgba(96,165,250,.35) 100%),linear-gradient(to top,#3B82F6 0%,#2563EB 7%,#1D4ED8 15%,#1E3A8A 24%,#0B1E5B 34%,#050B1F 46%,#050B1F 100%);
+box-shadow:0 0 10px rgba(59,130,246,.25)}
+.hero-anim .cw{position:absolute;opacity:0;transform:translate(129.1%,-205.5%);animation:pk-siklusc 9s cubic-bezier(.45,0,.25,1) infinite;animation-delay:calc(var(--i)*.3s)}
+.hero-anim .cn{display:block;width:100%}
+@keyframes pk-siklus{0%{opacity:0;transform:rotate(32.13deg) translateY(-45%)}10%{opacity:1;transform:rotate(32.13deg) translateY(0)}30%{opacity:1;transform:rotate(32.13deg) translateY(-1.4%)}50%{opacity:1;transform:rotate(32.13deg) translateY(0)}70%{opacity:1;transform:rotate(32.13deg) translateY(-1.4%)}82%{opacity:1;transform:rotate(32.13deg) translateY(0)}94%,100%{opacity:0;transform:rotate(32.13deg) translateY(-45%)}}
+@keyframes pk-siklusc{0%{opacity:0;transform:translate(129.1%,-205.5%)}10%{opacity:1;transform:translate(0,0)}30%{opacity:1;transform:translate(4.15%,-6.60%)}50%{opacity:1;transform:translate(0,0)}70%{opacity:1;transform:translate(4.15%,-6.60%)}82%{opacity:1;transform:translate(0,0)}94%,100%{opacity:0;transform:translate(129.1%,-205.5%)}}
+@media (prefers-reduced-motion:reduce){.hero-anim .bw,.hero-anim .cw{animation:none;opacity:1}.hero-anim .bw{transform:rotate(32.13deg)}.hero-anim .cw{transform:none}}
+
+/* ===== Hero kaca bergerak (halaman Login) ===== */
+.hero-kaca{position:relative;height:200px;overflow:hidden}
+.hero-kaca .kaca{position:absolute;left:-50px;top:-48px;width:450px;aspect-ratio:1200/656;
+  animation:pk-kacaMelayang 8s ease-in-out infinite;transform-origin:55% 60%;will-change:transform}
+.hero-kaca .kaca img{display:block;width:100%;height:100%}
+.hero-kaca .kilau{position:absolute;inset:0;pointer-events:none;
+  -webkit-mask:url('/images/kaca-hero.webp') center/100% 100% no-repeat;mask:url('/images/kaca-hero.webp') center/100% 100% no-repeat;
+  background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.75) 50%,transparent 58%) no-repeat;
+  background-size:300% 100%;background-position:120% 0;mix-blend-mode:screen;
+  animation:pk-kacaKilau 6s ease-in-out infinite}
+@keyframes pk-kacaMelayang{
+  0%,100%{transform:translate(0,0) rotate(0deg) scale(1)}
+  50%{transform:translate(-8px,10px) rotate(-3deg) scale(1.02)}}
+@keyframes pk-kacaKilau{
+  0%{background-position:120% 0}
+  35%{background-position:-20% 0}
+  100%{background-position:-20% 0}}
+@media (prefers-reduced-motion:reduce){.hero-kaca .kaca,.hero-kaca .kilau{animation:none}}
+
+/* ===== Banner koin (Komoditi) & banner ulasan (Review) ===== */
+/* Slot 320x120, file dibuat 2x (640x240) */
+.banner-koin-wrap{width:100%}
+.banner-koin{display:block;width:100%;height:120px;object-fit:contain}
+.banner-ulasan-wrap{width:320px;max-width:100%;margin:0 auto}
+.banner-ulasan{display:block;width:100%;height:120px;object-fit:contain}
+
+/* ===== Ikon status (Tarik dana 2 / 4 / 5) ===== */
+/* Ukuran tampil di aplikasi: 54x52 (class halaman boleh menimpa) */
+.paket-status{display:block;width:54px;height:52px;object-fit:contain}
+
+/* ===== Ikon 3D kaca Riwayat transaksi ===== */
+/* Ukuran tampil 64x64 di pojok kanan bawah kartu; cahaya mengikuti warna kartu (--g) */
+.rt-big{position:absolute;right:6px;bottom:4px;width:64px;height:64px}
+.rt-big::before{content:"";position:absolute;left:50%;top:52%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:radial-gradient(circle,var(--g) 0%,transparent 70%);opacity:.55;filter:blur(10px);transition:opacity .6s,transform .6s}
+.rt-big::after{content:"";position:absolute;left:50%;top:60%;width:40px;height:22px;margin:-11px 0 0 -20px;border-radius:50%;background:var(--g);opacity:.25;filter:blur(8px)}
+.rt-big.on::before{opacity:.85;transform:scale(1.15)}
+.rt-big img{position:relative;z-index:1;display:block;width:64px;height:64px}
+
+/* ===== Popup setelah login ===== */
+.popup-login-anim{position:relative;width:320px;max-width:100%;margin:0 auto;font-family:'Noto Sans',sans-serif}
+.popup-login-anim .pp{position:relative;box-sizing:border-box;width:100%;border-radius:28px;padding:0 18px 14px;text-align:center;overflow:hidden;
+ background:rgba(255,255,255,.86);border:1px solid rgba(255,255,255,.95);box-shadow:inset 0 1px 0 #fff,0 24px 60px rgba(15,23,42,.28);backdrop-filter:blur(20px) saturate(140%);-webkit-backdrop-filter:blur(20px) saturate(140%);
+ animation:pk-ppIn .5s cubic-bezier(.2,1.3,.4,1) both}
+.popup-login-anim .pbg{position:absolute;inset:0;z-index:0;pointer-events:none}
+.popup-login-anim .pbg i{position:absolute;border-radius:50%;filter:blur(36px)}
+.popup-login-anim .pbg i:nth-child(1){width:200px;height:200px;left:-60px;top:-70px;background:#93C5FD;opacity:.55}
+.popup-login-anim .pbg i:nth-child(2){width:180px;height:180px;right:-60px;top:-40px;background:#CBD5E1;opacity:.9}
+.popup-login-anim .pbg i:nth-child(3){width:160px;height:160px;left:80px;top:40px;background:#BAE6FD;opacity:.45}
+.popup-login-anim .pp>*:not(.pbg){position:relative;z-index:1}
+.popup-login-anim .phero{height:132px;display:flex;align-items:center;justify-content:center;position:relative}
+.popup-login-anim .bell{width:84px;height:84px;object-fit:contain;transform-origin:50% 12%;animation:pk-bellRing 2.4s ease-in-out infinite;filter:drop-shadow(0 10px 14px rgba(217,119,6,.28))}
+.popup-login-anim .rg{position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:2px solid rgba(147,197,253,.9);animation:pk-ring 2.4s ease-out infinite}
+.popup-login-anim .rg.r2{animation-delay:1.2s}
+.popup-login-anim .pp h3{margin:0;font-size:18px;line-height:24px;font-weight:700;color:#0F172A}
+.popup-login-anim .pp>p{margin:8px 0 0;font-size:12.5px;line-height:19px;color:#64748B}
+.popup-login-anim .sbs{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.popup-login-anim .sb{position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;padding:10px 12px 10px 10px;border-radius:16px;text-align:left;text-decoration:none;
+ background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.95);box-shadow:inset 0 1px 0 #fff,0 6px 16px rgba(15,23,42,.07);
+ animation:pk-btnIn .45s ease-out both,pk-btnFloat 3s ease-in-out infinite;animation-delay:calc(.35s + var(--d)),calc(.9s + var(--d))}
+.popup-login-anim .si{width:42px;height:42px;border-radius:13px;flex:none;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 6px 12px var(--sc);animation:pk-iconPop 3s ease-in-out infinite;animation-delay:calc(1s + var(--d))}
+.popup-login-anim .wa .si{background:linear-gradient(135deg,#4ADE80,#16A34A);--sc:rgba(22,163,74,.3)}
+.popup-login-anim .tg .si{background:linear-gradient(135deg,#60A5FA,#2563EB);--sc:rgba(37,99,235,.3)}
+.popup-login-anim .ch .si{position:relative;background:linear-gradient(135deg,#3B82F6,#1E3A8A);--sc:rgba(30,58,138,.3)}
+.popup-login-anim .si .bd{position:absolute;right:-4px;bottom:-4px;width:19px;height:19px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(15,23,42,.2)}
+.popup-login-anim .st2{flex:1;min-width:0}
+.popup-login-anim .st2 b{display:block;font-size:14px;color:#0F172A}
+.popup-login-anim .st2 small{display:block;margin-top:1px;font-size:11px;color:#94A3B8}
+.popup-login-anim .ar{flex:none;display:flex;animation:pk-arNudge 1.6s ease-in-out infinite;animation-delay:var(--d)}
+.popup-login-anim .sh{position:absolute;top:0;bottom:0;left:-40%;width:35%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.85),transparent);transform:skewX(-18deg);animation:pk-shine 4s ease-in-out infinite;animation-delay:calc(1.2s + var(--d));pointer-events:none}
+.popup-login-anim .pcl{margin-top:12px;width:100%;height:46px;padding:0;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#475569;background:rgba(241,245,249,.85);border:1px solid rgba(226,232,240,.9);font-family:inherit;cursor:pointer}
+@keyframes pk-ppIn{from{opacity:0;transform:translateY(24px) scale(.92)}to{opacity:1;transform:none}}
+@keyframes pk-bellRing{0%,55%,100%{transform:rotate(0)}5%{transform:rotate(14deg)}12%{transform:rotate(-12deg)}19%{transform:rotate(9deg)}26%{transform:rotate(-6deg)}33%{transform:rotate(3deg)}40%{transform:rotate(0)}}
+@keyframes pk-ring{0%{transform:scale(.7);opacity:.9}100%{transform:scale(1.55);opacity:0}}
+@keyframes pk-btnIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pk-btnFloat{0%,100%{translate:0 0}50%{translate:0 -2px}}
+@keyframes pk-iconPop{0%,80%,100%{transform:scale(1) rotate(0)}86%{transform:scale(1.12) rotate(-8deg)}92%{transform:scale(1.05) rotate(5deg)}}
+@keyframes pk-arNudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+@keyframes pk-shine{0%{left:-40%}35%,100%{left:120%}}
+@media (prefers-reduced-motion:reduce){.popup-login-anim .pp *,.popup-login-anim .pp{animation:none !important}}

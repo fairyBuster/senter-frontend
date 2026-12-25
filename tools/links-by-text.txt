@@ -1,0 +1,89 @@
+"" (1) -> kebijakan-privasi-profil [#] .back-btn
+"1. Data yang kami kumpulkan" (1) -> kebijakan-privasi [#content-1] .toc-item
+"1. Konten dari Lorem" (1) -> kebijakan-konten [#article-1] .toc-item
+"1. Tentang layanan" (2) -> syarat-ketentuan-profil [#article-1] | syarat-ketentuan [#content-1]
+"2. Akun pengguna" (2) -> syarat-ketentuan-profil [#article-2] | syarat-ketentuan [#content-2]
+"2. Cara kami menggunakan data" (1) -> kebijakan-privasi [#content-2] .toc-item
+"2. Konten dari pengguna" (1) -> kebijakan-konten [#article-2] .toc-item
+"3. Akun demo" (2) -> syarat-ketentuan-profil [#article-3] | syarat-ketentuan [#content-3]
+"3. Berbagi data dengan pihak lain" (1) -> kebijakan-privasi [#content-3] .toc-item
+"3. Konten yang tidak diperbolehkan" (1) -> kebijakan-konten [#article-3] .toc-item
+"4. Hak cipta" (1) -> kebijakan-konten [#article-4] .toc-item
+"4. Keamanan data" (1) -> kebijakan-privasi [#content-4] .toc-item
+"4. Penggunaan yang dilarang" (2) -> syarat-ketentuan-profil [#article-4] | syarat-ketentuan [#content-4]
+"5. Batasan tanggung jawab" (2) -> syarat-ketentuan-profil [#article-5] | syarat-ketentuan [#content-5]
+"5. Hak kamu" (1) -> kebijakan-privasi [#content-5] .toc-item
+"5. Pelaporan konten" (1) -> kebijakan-konten [#article-5] .toc-item
+"6. Penghentian akun" (2) -> syarat-ketentuan-profil [#article-6] | syarat-ketentuan [#content-6]
+"6. Perubahan kebijakan" (1) -> kebijakan-privasi [#content-6] .toc-item
+"Akun demo" (1) -> disclaimer [#article-3] .toc-link.text-body
+"Akun Demo" (24) -> berita [#] .footer-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#] | hubungi-kami [#] .link-item | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Apa itu cookie?" (1) -> kebijakan-cookie [#section-1] .toc-link
+"Artikel lain →" (1) -> detail-berita-beranda [#] .more-articles-link
+"Beranda" (16) -> beranda [#] .nav-item.active | berita [#] .crumb | karir-frontend [#] .text-slate-400.text-sm | karir-penulis [#] .breadcrumb-link | karir-ui-ux [#] | disclaimer [#] .breadcrumb-link.text-light | hubungi-kami [#] .breadcrumb-link | karir [#] .text-gray | kebijakan-cookie [#] .text-gray | kebijakan-privasi [#] .home | komoditas-saya-1 [#] .nav-item.active | komoditi [#section-header] .nav-item.active | laporkan-masalah [#] .text-muted | profil [#] .nav-item.active | review [#] .nav-item.active | tim-pengajar [#] .breadcrumb-link
+"Berita" (24) -> berita [#] .footer-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#] | hubungi-kami [#] .link-item | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Bonus Lihat riwayat" (1) -> riwayat-transaksi [#] .category-card.card-yellow
+"Bukan pialang atau penasihat investasi" (1) -> disclaimer [#article-1] .toc-link.text-body
+"Community Specialist Komunitas · Jakarta · Penuh waktu" (2) -> karir-frontend [#] .job-card | karir-penulis [#] .job-card
+"Cookie pihak ketiga" (1) -> kebijakan-cookie [#section-3] .toc-link
+"CS online Balasan rata-rata 2 menit" (1) -> kontak-bantuan [#] .list-item
+"CS Telegram @lorem_cs" (1) -> kontak-bantuan [#] .list-item
+"Daftar sekarang" (1) -> login [#] .text-blue
+"Disclaimer" (24) -> berita [#] .footer-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#] | hubungi-kami [#] .link-item | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Email cs@lorem.co.id" (1) -> kontak-bantuan [#] .list-item
+"FAQ" (24) -> berita [#] .footer-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#section-faq] | hubungi-kami [#] .link-item | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Frontend Engineer Teknologi · Jakarta · Hybrid · Penuh waktu" (1) -> karir-specialist [#] .job-card
+"Frontend Engineer Teknologi · Jakarta · Hybrid · Penuh waktu ">" (1) -> karir-ui-ux [#] .job-card
+"Ganti" (1) -> kirim-cv [#] .btn-ganti
+"Harga dan data" (1) -> disclaimer [#article-5] .toc-link.text-body
+"Hasil komoditi Lihat riwayat" (1) -> riwayat-transaksi [#] .category-card.card-green
+"Hubungi Kami" (24) -> berita [#] .footer-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#] | hubungi-kami [#section-hero] .link-item | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Isi saldo Lihat riwayat" (1) -> riwayat-transaksi [#] .category-card.card-blue
+"Jenis cookie yang kami gunakan" (1) -> kebijakan-cookie [#section-2] .toc-link
+"Kamus Istilah" (24) -> berita [#] .footer-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#] | hubungi-kami [#] .link-item | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Karier" (28) -> berita [#] .footer-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-400.text-sm | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .breadcrumb-link | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#] | hubungi-kami [#] .link-item | kamus-istilah [#] | karir [#section-hero] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Kebijakan Cookie" (25) -> berita [#] | daftar-webinar [#] | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .text-small-dark | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .bottom-link.text-footer-link | faq [#] | hubungi-kami [#] | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] .text-blue | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Kebijakan Konten" (24) -> berita [#] .footer-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#] | hubungi-kami [#] .link-item | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Kebijakan Privasi" (49) -> berita [#] .footer-link | berita [#] | daftar-webinar [#] .footer-link | daftar-webinar [#] | daftar [#] | daftar [#] | daftar [#] | detail-berita [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-penulis [#] .text-small-dark | karir-specialist [#] | karir-specialist [#] | karir-ui-ux [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | disclaimer [#] .bottom-link.text-footer-link | faq [#] | faq [#] | hubungi-kami [#] .link-item | hubungi-kami [#] | kamus-istilah [#] | kamus-istilah [#] | karir [#] | karir [#] | kebijakan-cookie [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kebijakan-privasi [#] | kirim-cv [#] | kirim-cv [#] | landing [#] | landing [#] | laporkan-masalah [#] | laporkan-masalah [#] | login [#] | login [#] | syarat-ketentuan [#] | syarat-ketentuan [#] | tentang-kami [#] | tentang-kami [#] | tim-pengajar [#] | tim-pengajar [#] | webinar [#] | webinar [#]
+"Kehadiran Lihat riwayat" (1) -> riwayat-transaksi [#] .category-card.card-teal
+"Kirim CV" (1) -> karir [#] .cta-button
+"Kirim pesan" (1) -> landing [#] .btn-primary
+"Komoditas saya" (5) -> beranda [#] .nav-item | komoditas-saya-1 [#] .nav-item | komoditi [#section-instruments] .nav-item | profil [#] .nav-item | review [#] .nav-item
+"Konten untuk edukasi" (1) -> disclaimer [#article-2] .toc-link.text-body
+"Lainnya Lihat riwayat" (1) -> riwayat-transaksi [#] .category-card.card-grey.card-offset
+"Lamar Sekarang" (1) -> karir-penulis [#] .btn-primary
+"Laporkan Masalah" (24) -> berita [#] .footer-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#] | hubungi-kami [#] .link-item | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Laporkan masalah Kirim laporan error atau bug" (1) -> kontak-bantuan [#] .list-item
+"Lihat detail" (1) -> profil [#] .link-text.flex-row.items-center.gap-1
+"Lihat detail ">" (4) -> karir [#] .job-link | karir [#] .job-link | karir [#] .job-link | karir [#] .job-link
+"Lihat rank" (1) -> profil [#] .link-text.flex-row.items-center.gap-1
+"Lihat riwayat transaksi" (1) -> beranda [#] .history-link
+"Lihat semua" (1) -> lucky-draw [#] .see-all
+"Lupa kata sandi?" (1) -> login [#] .forgot-password
+"Masuk" (1) -> daftar [#]
+"Materi Edukasi" (24) -> berita [#] .footer-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#] | hubungi-kami [#] .link-item | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Mengatur cookie" (1) -> kebijakan-cookie [#section-4] .toc-link
+"Mulai Belajar Gratis" (1) -> tentang-kami [#] .btn-primary
+"Pasar" (5) -> beranda [#] .nav-item | komoditas-saya-1 [#] .nav-item | komoditi [#section-categories] .nav-item | profil [#] .nav-item | review [#] .nav-item
+"Penulis Materi Edukasi Konten · Remote · Kontrak" (1) -> karir-frontend [#] .job-card
+"Penulis Materi Edukasi Konten · Remote · Kontrak ">" (1) -> karir-ui-ux [#] .job-card
+"Peta Situs" (24) -> berita [#] | daftar-webinar [#] | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .text-small-dark | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .bottom-link.text-footer-link | faq [#] | hubungi-kami [#] | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Profil" (5) -> beranda [#] .nav-item | komoditas-saya-1 [#] .nav-item | komoditi [#section-header] .nav-item | profil [#] .nav-item | review [#] .nav-item
+"Pusat Bantuan" (24) -> berita [#] .footer-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#] | hubungi-kami [#] .link-item | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Pusat bantuan Cari jawaban sendiri" (1) -> kontak-bantuan [#] .list-item
+"Referral Lihat riwayat" (1) -> riwayat-transaksi [#] .category-card.card-orange
+"Review" (5) -> beranda [#] .nav-item | komoditas-saya-1 [#] .nav-item | komoditi [#section-wallet] .nav-item | profil [#] .nav-item | review [#] .nav-item
+"Risiko perdagangan" (1) -> disclaimer [#article-4] .toc-link.text-body
+"Riwayat" (2) -> absen-harian [#] .history-link | tarik-dana-1 [#section-history] .history-link
+"Saluran Telegram Info, materi, dan jadwal webinar" (1) -> kontak-bantuan [#] .list-item
+"Saluran WhatsApp Kabar terbaru langsung di WhatsApp" (1) -> kontak-bantuan [#] .list-item
+"Syarat & Ketentuan" (48) -> berita [#] .footer-link | berita [#] | daftar-webinar [#] .footer-link | daftar-webinar [#] | daftar [#] | daftar [#] | detail-berita [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-penulis [#] .text-small-dark | karir-specialist [#] | karir-specialist [#] | karir-ui-ux [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | disclaimer [#] .bottom-link.text-footer-link | faq [#] | faq [#] | hubungi-kami [#] .link-item | hubungi-kami [#] | kamus-istilah [#] | kamus-istilah [#] | karir [#] | karir [#] | kebijakan-cookie [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kebijakan-privasi [#] | kirim-cv [#] | kirim-cv [#] | landing [#] | landing [#] | laporkan-masalah [#] | laporkan-masalah [#] | login [#] | login [#] | syarat-ketentuan [#] | syarat-ketentuan [#] | tentang-kami [#] | tentang-kami [#] | tim-pengajar [#] | tim-pengajar [#] | webinar [#] | webinar [#]
+"Syarat Penggunaan" (1) -> daftar [#]
+"Tarik dana Lihat riwayat" (1) -> riwayat-transaksi [#] .category-card.card-purple
+"Telepon (021) 0000 0000" (1) -> kontak-bantuan [#] .list-item
+"Tentang Kami" (24) -> berita [#] .footer-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#] | hubungi-kami [#] .link-item | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Tim Pengajar" (24) -> berita [#] .footer-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#] | hubungi-kami [#] .link-item | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]
+"Ubah" (1) -> isi-ulang-2 [#section-deposit] .deposit-change
+"UI/UX Designer" (1) -> kirim-cv [#]
+"UI/UX Designer Desain · Jakarta · Hybrid · Penuh waktu" (2) -> karir-penulis [#] .job-card | karir-specialist [#] .job-card
+"Webinar" (25) -> berita [#] .footer-link | daftar-webinar [#] .breadcrumb-link | daftar-webinar [#] .footer-link | daftar [#] | detail-berita [#] | karir-frontend [#] .text-slate-500.text-sm | karir-penulis [#] .footer-link | karir-specialist [#] | karir-ui-ux [#] | disclaimer [#] .footer-link.text-gray | faq [#] | hubungi-kami [#] .link-item | kamus-istilah [#] | karir [#] | kebijakan-cookie [#] | kebijakan-konten [#] | kebijakan-privasi [#] | kirim-cv [#] | landing [#] | laporkan-masalah [#] | login [#] | syarat-ketentuan [#] | tentang-kami [#] | tim-pengajar [#] | webinar [#]

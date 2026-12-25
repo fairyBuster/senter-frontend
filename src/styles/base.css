@@ -1,0 +1,683 @@
+/* Base reset + global shell (overlay host, toast host, shared interactive states) */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #e5e9f0;
+  font-family: 'Noto Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#root > .page {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Each page behaves like a Figma frame: it is its own stacking context (so
+   negative z-index fixed backgrounds paint above the scoped page background)
+   and clips horizontal overflow at the frame edge. */
+.page {
+  isolation: isolate;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+button:focus,
+button:focus-visible,
+button:active {
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+a:focus,
+a:focus-visible,
+a:active {
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+input,
+textarea,
+select,
+[contenteditable='true'] {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+/* ---------- Overlay host (popups / notifications) ---------- */
+.overlay-shell {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.overlay-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  animation: ovFadeIn 0.2s ease;
+}
+
+.overlay-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 400px;
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  scrollbar-width: none;
+  animation: ovIn 0.28s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+.overlay-content::-webkit-scrollbar {
+  display: none;
+}
+
+/* The generated overlay wrappers were full-page Figma frames; inside the host
+   they become transparent, auto-sized card holders so the card floats. */
+.overlay-shell .overlay-page {
+  width: 100% !important;
+  min-height: 0 !important;
+  height: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  display: block !important;
+}
+
+.overlay-shell .overlay-page > section {
+  min-height: 0 !important;
+  height: auto !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.overlay-shell .overlay-page > section > * {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+@keyframes ovFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ovIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Toast host ---------- */
+.toast-host {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  z-index: 400;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  pointer-events: none;
+  width: max-content;
+  max-width: calc(100vw - 32px);
+}
+
+.toast-item {
+  background: rgba(15, 23, 42, 0.92);
+  color: #fff;
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.3);
+  animation: toastIn 0.25s ease;
+  max-width: 320px;
+  text-align: center;
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Global refresh button (top-right of the app frame) ---------- */
+.sntr-refresh-wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 250;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.sntr-refresh-inner {
+  position: relative;
+  width: 100%;
+  max-width: 412px;
+  height: 0;
+}
+
+.sntr-refresh-btn {
+  position: absolute;
+  top: calc(env(safe-area-inset-top, 0px) + 12px);
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(255, 255, 255, 0.92);
+  color: #2563eb;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  pointer-events: auto;
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.sntr-refresh-btn:active {
+  transform: scale(0.92);
+  background: #ffffff;
+}
+
+.sntr-refresh-btn:disabled {
+  cursor: default;
+}
+
+.sntr-refresh-btn svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.sntr-refresh-btn.is-spinning svg {
+  animation: sntrRefreshSpin 0.6s linear infinite;
+}
+
+@keyframes sntrRefreshSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- Lazy route fallback (loading overlay) ---------- */
+.page-loading {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  animation: ovFadeIn 0.2s ease;
+}
+
+.page-loading-card {
+  width: 100%;
+  max-width: 300px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 28px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.page-loading-spinner {
+  width: 64px;
+  height: 64px;
+  display: block;
+  animation: pageLoadingSpin 1s linear infinite;
+}
+
+.page-loading-texts {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.page-loading-title {
+  margin: 0;
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.page-loading-desc {
+  margin: 8px 0 0;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.page-loading-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #002274 0%, #808080 100%);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+@keyframes pageLoadingSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- Shared interactive states toggled by the flow engine ---------- */
+.custom-checkbox.checked {
+  background-color: #2563eb !important;
+  border-color: #2563eb !important;
+  position: relative;
+}
+
+.custom-checkbox.checked::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: 5px;
+  height: 9px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: translate(-50%, -55%) rotate(45deg);
+}
+
+.modal-checkbox.checked .checkbox-box {
+  background: #dc2626 !important;
+  border-color: #dc2626 !important;
+  position: relative;
+}
+
+.modal-checkbox.checked .checkbox-box::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: 4px;
+  height: 8px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: translate(-50%, -55%) rotate(45deg);
+}
+
+.checkbox-item input[type='checkbox'] {
+  pointer-events: none;
+}
+
+.balance-hidden .main-amount,
+.balance-hidden .balance-value {
+  filter: blur(9px);
+  transition: filter 0.2s;
+}
+
+.verification-box.verified .slider-handle {
+  left: calc(100% - 44px);
+}
+
+.verification-box.verified .verification-text {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.paket-hidden {
+  display: none !important;
+}
+
+.faq-card.expanded .faq-answer {
+  display: block;
+}
+
+.faq-card .faq-answer {
+  display: none;
+}
+
+/* Highlight for picked/active elements when the export only styled some states */
+.pill.active,
+.filter-pill.active,
+.tab.active,
+.tab-item.active {
+  cursor: pointer;
+}
+
+/* ---- Backend integration helpers ---- */
+.sntr-inline-input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: inherit;
+  font: inherit;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  min-width: 0;
+  display: block;
+}
+
+textarea.sntr-inline-input {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+input.sntr-inline-input::placeholder,
+textarea.sntr-inline-input::placeholder {
+  color: inherit;
+  opacity: 0.5;
+}
+
+.sntr-busy {
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.sntr-empty {
+  padding: 24px 16px;
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.sntr-hidden {
+  display: none !important;
+}
+
+/* ---------- Riwayat pagination (20 transaksi per halaman) ---------- */
+.page .sntr-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  max-width: 412px;
+  margin: 18px auto 8px;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+.page .sntr-pager .sntr-pager-btn {
+  appearance: none;
+  border: 1px solid rgba(22, 163, 74, 0.35);
+  background: #f0fdf4;
+  color: #15803d;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 7px 9px;
+  border-radius: 10px;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease, opacity 0.15s ease;
+}
+.page .sntr-pager .sntr-pager-btn:hover:not(:disabled) {
+  background: #dcfce7;
+}
+.page .sntr-pager .sntr-pager-btn:disabled {
+  background: #f8fafc;
+  border-color: rgba(148, 163, 184, 0.3);
+  color: #94a3b8;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+.page .sntr-pager .sntr-pager-info {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  font-size: 11px;
+  line-height: 1.45;
+  color: #64748b;
+}
+.page .sntr-pager .sntr-pager-info strong {
+  color: #0f172a;
+  font-weight: 700;
+}
+.page.page-riwayat-komoditi .sntr-pager {
+  max-width: none;
+  margin: 18px 16px 8px;
+}
+.page.page-riwayat-isi-saldo .sntr-pager,
+.page.page-riwayat-kehadiran .sntr-pager {
+  max-width: none;
+  margin: 18px 25px 24px;
+}
+.page.page-riwayat-referral .sntr-pager {
+  max-width: none;
+  margin: 18px 16px 8px;
+}
+.page.page-riwayat-tarik-dana .sntr-pager {
+  max-width: none;
+  margin: 18px 23px 8px;
+}
+
+/* Riwayat pages hide their mock content behind the loading overlay until data resolves. */
+.sntr-loading-root > *:not(style) {
+  visibility: hidden !important;
+}
+/* Setelah daftar utama tampil, bagian yang datanya belum tiba tetap tersembunyi
+   sampai binding menulis isinya (atau di-settle oleh skeleton). */
+.sntr-wait {
+  visibility: hidden !important;
+}
+
+/* ---------- Skeleton placeholders (replace dummy data while loading / on failure) ---------- */
+@keyframes sntr-skel-shimmer {
+  0% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.sntr-skel {
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  text-shadow: none !important;
+  background-color: rgba(148, 163, 184, 0.24) !important;
+  background-image: linear-gradient(
+    90deg,
+    rgba(148, 163, 184, 0.18) 25%,
+    rgba(148, 163, 184, 0.4) 37%,
+    rgba(148, 163, 184, 0.18) 63%
+  ) !important;
+  background-size: 400% 100% !important;
+  background-repeat: no-repeat !important;
+  animation: sntr-skel-shimmer 1.4s ease infinite !important;
+  border-radius: 6px;
+  user-select: none;
+  cursor: default;
+}
+
+.sntr-skel > * {
+  visibility: hidden !important;
+}
+
+.sntr-skel-block,
+.sntr-skel-item {
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  background-color: rgba(148, 163, 184, 0.16) !important;
+  background-image: linear-gradient(
+    90deg,
+    rgba(148, 163, 184, 0.14) 25%,
+    rgba(148, 163, 184, 0.32) 37%,
+    rgba(148, 163, 184, 0.14) 63%
+  ) !important;
+  background-size: 400% 100% !important;
+  background-repeat: no-repeat !important;
+  animation: sntr-skel-shimmer 1.4s ease infinite !important;
+  user-select: none;
+  cursor: default;
+}
+
+.sntr-skel-block {
+  border-radius: 12px;
+}
+
+.sntr-skel-block > *,
+.sntr-skel-item > * {
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+.sntr-skel-media {
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  background-color: rgba(148, 163, 184, 0.2) !important;
+  background-image: linear-gradient(
+    90deg,
+    rgba(148, 163, 184, 0.14) 25%,
+    rgba(148, 163, 184, 0.34) 37%,
+    rgba(148, 163, 184, 0.14) 63%
+  ) !important;
+  background-size: 400% 100% !important;
+  background-repeat: no-repeat !important;
+  animation: sntr-skel-shimmer 1.4s ease infinite !important;
+  user-select: none;
+}
+
+.sntr-skel-media > * {
+  visibility: hidden !important;
+}
+
+img.sntr-skel-media {
+  object-position: -9999px -9999px !important;
+}
+
+.sntr-skel-media-done {
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  background-color: rgba(148, 163, 184, 0.18) !important;
+  background-image: none !important;
+  animation: none !important;
+  user-select: none;
+}
+
+.sntr-skel-media-done > * {
+  visibility: hidden !important;
+}
+
+img.sntr-skel-media-done {
+  object-position: -9999px -9999px !important;
+}
+
+.sntr-neutral {
+  opacity: 0.55 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sntr-skel,
+  .sntr-skel-block,
+  .sntr-skel-item,
+  .sntr-skel-media {
+    animation: none !important;
+  }
+
+  .sntr-refresh-btn,
+  .sntr-refresh-btn svg {
+    transition: none;
+    animation: none !important;
+  }
+}

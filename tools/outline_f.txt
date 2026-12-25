@@ -1,0 +1,128 @@
+﻿## data-pribadi
+<button className="back-btn">
+</button>
+<div className="toggle-group">
+<div className="toggle-option active">Laki-laki</div>
+<div className="toggle-option">Perempuan</div>
+<div className="icon"><img src=es/83_3526.svg alt="Dropdown" /></div>
+<div className="icon"><img src=es/83_3551.svg alt="Dropdown" /></div>
+<div className="icon"><img src=es/83_3559.svg alt="Dropdown" /></div>
+<div className="icon"><img src=es/83_3569.svg alt="Dropdown" /></div>
+<div className="icon"><img src=es/83_3583.svg alt="Dropdown" /></div>
+<button className="btn-delete">Hapus</button>
+## keamanan
+<button className="back-btn">
+</button>
+<label>Kata sandi lama</label>
+<input type="password" value="••••••••••" readOnly />
+<label>Kata sandi baru</label>
+<input type="password" placeholder="Masukkan kata sandi baru" />
+<label>Ulangi kata sandi baru</label>
+<input type="password" placeholder="Ulangi kata sandi baru" />
+<button className="primary-btn">Simpan Kata Sandi</button>
+<div className="toggle-switch">
+<div className="toggle-knob"></div>
+<div className="toggle-switch active">
+<div className="toggle-knob"></div>
+<button className="secondary-btn">Hubungkan</button>
+## notif-hapus-akun
+<button className="back-btn">
+</button>
+<label className="info-label">Username</label>
+<label className="info-label">Nama lengkap</label>
+<label className="info-label">Email</label>
+<label className="info-label">Nomor HP</label>
+<label className="modal-checkbox">
+<div className="checkbox-box">
+<span className="checkbox-text">Saya mengerti semua data akan dihapus permanen.</span>
+<button className="btn-cancel">Batal</button>
+<button className="btn-delete">Ya, Hapus</button>
+## notif-data-tersimpan
+<div className="back-btn">
+<label>Username</label>
+<label>Nama lengkap</label>
+<label>Email</label>
+<label>Nomor HP</label>
+<button className="modal-btn">Oke, Mengerti</button>
+## detail-teman
+<button className="icon-btn">
+</button>
+<button className="icon-btn">
+</button>
+<button className="copy-btn">
+</button>
+<button className="invite-btn">
+</button>
+## detail-teman-lengkap
+<button className="icon-btn">
+</button>
+<button className="icon-btn">
+</button>
+<div className="filter-pill active">
+<div className="filter-pill">
+<div className="filter-pill">
+## daftar-webinar
+<a href="#" className="breadcrumb-link">Webinar</a>
+<label className="form-label">Nama lengkap <span className="required">*</span></label>
+<input type="text" className="form-input" placeholder="Nama kamu" />
+<label className="form-label">Email <span className="required">*</span></label>
+<input type="email" className="form-input" placeholder="Masukkan email aktif" />
+<label className="form-label">Kode negara</label>
+<img src=s/11_25705.svg alt="dropdown" className="dropdown-icon" />
+<label className="form-label">Nomor ponsel <span className="required">*</span></label>
+<input type="tel" className="form-input" placeholder="812 3456 7890" />
+<button type="button" className="submit-btn">Daftar Sekarang</button>
+## webinar
+<button className="card-btn">Daftar</button>
+<button className="card-btn">Daftar</button>
+<button className="card-btn">Daftar</button>
+<button className="card-btn">Daftar</button>
+## berita
+<a href="#" className="crumb">Beranda</a>
+<div className="tab active">
+<div className="tab">
+<div className="tab">
+<div className="tab">
+<div className="tab">
+<input type="email" className="newsletter-input" placeholder="Alamat email kamu" />
+<button className="newsletter-btn">Langganan</button>
+## review
+<button className="btn-tulis">
+</button>
+<div className="tab active">
+<div className="tab inactive">
+## tarik-dana-1
+<button className="back-btn" aria-label="Go back">
+</button>
+<a href="#section-history" className="history-link">
+<button className="change-account-btn">Ganti rekening</button>
+<button className="submit-btn">Tarik Sekarang</button>
+## detail-komoditi
+<button className="icon-btn">
+</button>
+<button className="icon-btn">
+</button>
+<button className="time-btn">1J</button>
+<button className="time-btn active">1H</button>
+<button className="time-btn">1M</button>
+<button className="time-btn">1B</button>
+<button className="time-btn">1T</button>
+<button className="time-btn">Semua</button>
+## hubungi-kami
+<a href="#" className="breadcrumb-link">Beranda</a>
+<label className="form-label">Nama lengkap *</label>
+<input type="text" className="form-input" placeholder="Nama kamu" />
+<label className="form-label">Email *</label>
+<input type="email" className="form-input" placeholder="Masukkan email aktif" />
+<label className="form-label">Topik *</label>
+<select className="form-input form-select">
+<option value="" disabled selected>Pilih topik</option>
+<option value="1">Pertanyaan Umum</option>
+<option value="2">Dukungan Teknis</option>
+<option value="3">Kemitraan</option>
+<label className="form-label">Pesan *</label>
+<textarea className="form-textarea" placeholder="Tulis pesanmu di sini"></textarea>
+<button type="submit" className="submit-btn">Kirim Pesan</button>
+## notifikasi
+<button className="back-button" aria-label="Go back">
+</button>
