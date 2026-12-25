@@ -5,7 +5,7 @@ import { norm } from './flowUtils.js';
 import { api as http, apiErrorMessage, buildQuery } from '../lib/api.js';
 import { getRefresh, getUser, setSession, setUser, clearSession, isLoggedIn } from '../lib/session.js';
 import { flowStore, flowScratch } from '../lib/store.js';
-import { referralLink } from '../lib/referral.js';
+import { referralLink, resolveReferralLink, isReferralBaseLoaded } from '../lib/referral.js';
 import { callHook } from './pageHooks.js';
 import { isAllowedReviewImage } from './bindings/content.js';
 import { signedRupiah, rupiah, digitsOf } from '../lib/format.js';
@@ -770,8 +770,9 @@ export function runCustomAction(name, arg, el, api) {
           showToast('Kode referral belum tersedia');
           break;
         }
-        const link = referralLink(code);
-        copyText(link, showToast, link);
+        const copyLink = (link) => copyText(link, showToast, link);
+        if (isReferralBaseLoaded()) copyLink(referralLink(code));
+        else resolveReferralLink(code).then(copyLink);
         break;
       }
       if (arg === 'invite') {
@@ -781,8 +782,10 @@ export function runCustomAction(name, arg, el, api) {
           showToast('Kode referral belum tersedia');
           break;
         }
-        const link = code ? referralLink(code) : savedLink;
-        copyText(link, showToast, link);
+        const copyLink = (link) => copyText(link, showToast, link);
+        if (!code) copyLink(savedLink);
+        else if (isReferralBaseLoaded()) copyLink(referralLink(code));
+        else resolveReferralLink(code).then(copyLink);
         break;
       }
       if (arg === 'authenticator') {
@@ -1027,29 +1030,38 @@ export function runCustomAction(name, arg, el, api) {
     }
 
     case 'share': {
-      const invite = flowStore.get('inviteLink');
       const isInvite = Boolean(el.closest('.page-undangan-1, .page-undangan-2, .page-undangan-3'));
-      if (isInvite && invite) {
-        const t = norm(el.textContent);
+      if (isInvite) {
         const code = flowStore.get('referralCode') || getUser()?.referral_code || '';
-        const text = `Yuk gabung Sentra lewat kode referral ${code}! ${invite}`;
-        if (t.includes('whatsapp')) {
-          window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+        const savedLink = flowStore.get('inviteLink') || '';
+        if (!code && !savedLink) {
+          showToast('Kode referral belum tersedia');
           break;
         }
-        if (t.includes('telegram')) {
-          window.open(
-            `https://t.me/share/url?url=${encodeURIComponent(invite)}&text=${encodeURIComponent(`Gabung Sentra, kode referral ${code}`)}`,
-            '_blank',
-            'noopener',
-          );
-          break;
-        }
-        if (navigator.share) {
-          navigator.share({ title: 'Undangan Sentra', text: `Gabung lewat kode referral ${code}`, url: invite }).catch(() => {});
-          break;
-        }
-        copyText(invite, showToast, invite);
+        const t = norm(el.textContent);
+        const launch = (invite) => {
+          const text = `Yuk gabung Sentra lewat kode referral ${code}! ${invite}`;
+          if (t.includes('whatsapp')) {
+            window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+            return;
+          }
+          if (t.includes('telegram')) {
+            window.open(
+              `https://t.me/share/url?url=${encodeURIComponent(invite)}&text=${encodeURIComponent(`Gabung Sentra, kode referral ${code}`)}`,
+              '_blank',
+              'noopener',
+            );
+            return;
+          }
+          if (navigator.share) {
+            navigator.share({ title: 'Undangan Sentra', text: `Gabung lewat kode referral ${code}`, url: invite }).catch(() => {});
+            return;
+          }
+          copyText(invite, showToast, invite);
+        };
+        if (!code) launch(savedLink);
+        else if (isReferralBaseLoaded()) launch(referralLink(code));
+        else resolveReferralLink(code).then(launch);
         break;
       }
       if (el.closest('.page-isi-ulang-3')) {

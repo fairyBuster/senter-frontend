@@ -2,6 +2,7 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { HashRouter } from 'react-router-dom';
 import App from './App.jsx';
+import { loadReferralBase } from './lib/referral.js';
 import './styles/base.css';
 import './components/paket/paket.css';
 
@@ -13,6 +14,9 @@ if (!window.location.hash) {
   const routePath = pathname === '/index.html' ? '/' : pathname;
   window.history.replaceState(null, '', `/#${routePath}${search}`);
 }
+
+// Link referral memakai domain dari admin (GeneralSetting.frontend_url).
+loadReferralBase();
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>

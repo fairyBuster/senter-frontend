@@ -4,7 +4,7 @@ import { api } from '../../lib/api.js';
 import { qs, qsa, on, esc } from '../../lib/dom.js';
 import { getUser } from '../../lib/session.js';
 import { flowStore } from '../../lib/store.js';
-import { referralLink } from '../../lib/referral.js';
+import { referralLink, loadReferralBase } from '../../lib/referral.js';
 import { qrDataUrl } from '../../lib/qr.js';
 import {
   toNumber, numberID, rupiah, signedRupiah, digitsOf, localPhone,
@@ -854,11 +854,14 @@ export function bindDetailTeman(root, ctx) {
     const [stats, account] = await Promise.all([
       safe(() => api.get('/api/auth/downline-stats/', { signal }), null, 'detail-teman:stats'),
       safe(() => api.get('/api/auth/account-info/', { signal }), null, 'detail-teman:account'),
+      loadReferralBase(),
     ]);
     if (signal.aborted) return;
     if (account && typeof account === 'object') {
       syncUser(account);
       applyCode(account.referral_code || (getUser() || {}).referral_code || '');
+    } else {
+      applyCode((getUser() || {}).referral_code || user.referral_code || '');
     }
     if (stats) renderStats(stats);
   })();
@@ -1143,19 +1146,26 @@ function applyCardTheme(root, name) {
 function bindUndangan(root, ctx, { multiline }) {
   brandCopy(root);
   const user = getUser() || {};
-  const initial = applyInviteData(root, {
-    code: user.referral_code || '',
-    username: user.username || '',
-    multiline,
-  });
-  if (initial.clean) {
-    flowStore.set('referralCode', initial.clean);
-    flowStore.set('inviteLink', initial.link);
-  } else {
-    flowStore.remove('referralCode');
-    flowStore.remove('inviteLink');
-  }
+  const storeInvite = (out) => {
+    if (out.clean) {
+      flowStore.set('referralCode', out.clean);
+      flowStore.set('inviteLink', out.link);
+    } else {
+      flowStore.remove('referralCode');
+      flowStore.remove('inviteLink');
+    }
+  };
   (async () => {
+    // Link undangan wajib memakai domain dari admin frontend_url.
+    await loadReferralBase();
+    if (ctx.signal.aborted) return;
+    storeInvite(
+      applyInviteData(root, {
+        code: user.referral_code || '',
+        username: user.username || '',
+        multiline,
+      }),
+    );
     const account = await safe(
       () => api.get('/api/auth/account-info/', { signal: ctx.signal }),
       null,
@@ -1164,18 +1174,13 @@ function bindUndangan(root, ctx, { multiline }) {
     if (ctx.signal.aborted || !account || typeof account !== 'object') return;
     syncUser(account);
     const merged = { ...user, ...account };
-    const out = applyInviteData(root, {
-      code: merged.referral_code || '',
-      username: merged.username || '',
-      multiline,
-    });
-    if (out.clean) {
-      flowStore.set('referralCode', out.clean);
-      flowStore.set('inviteLink', out.link);
-    } else {
-      flowStore.remove('referralCode');
-      flowStore.remove('inviteLink');
-    }
+    storeInvite(
+      applyInviteData(root, {
+        code: merged.referral_code || '',
+        username: merged.username || '',
+        multiline,
+      }),
+    );
   })();
 
   return {
